@@ -68,9 +68,9 @@ Additionally:
 
 Actually module structure is very similar to the module structure in Dolphin 7, with the following main differences:
 
-1. Module may not store any files in own folder, instead module should use system folders `/tmp/`, `/logs/`, `/cache/`, `/cache_public/`, `/storage/`; please note that `/storage/` folder may not be accessible directly, it should be used using **Storage** object class.
+1. Module may not store any files in own folders, instead module should use system folders `/tmp/`, `/logs/`, `/cache/`, `/cache_public/`, `/storage/`; please note that `/storage/` folder may not be used directly, it should be used using **Storage** object class only.
 2. Template and language are now modules as well
-3. There are base modules: `modules/base/profile` - for profile based modules, `modules/base/text` - for text based modules, `modules/base/general` - general classes for other base modules or any module
+3. There are base modules: `/modules/base/profile` - for profile based modules, `/modules/base/text` - for text based modules, `/modules/base/general` - general classes for other base modules or any module
 4. There are 4 SQL files in each module for install/uninstall and activation/deactivation, upon module deactivation/activation - module content is preserved, but all other settings and data is reset
 5. Module template contains only base template files, so folder was renamed from `/templates/` to `/template/` and no `/base/` folder inside
 6. Languages are now in XML format
