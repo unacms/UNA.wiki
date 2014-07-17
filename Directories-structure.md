@@ -1,4 +1,4 @@
-## Dolphin 8 directories structure
+## Dolphin U directories structure
 
 `/cache/` - cache files which should be unaccessible from the web (DB queries cache, language files cache, etc)  
 
