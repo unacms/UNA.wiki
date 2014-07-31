@@ -58,4 +58,18 @@ These functions make service call (if necessary) to the profile based module to 
 
 If `getInstance*` method returns `null`, then most probably profile doesn't exists, you can check result for `null` in the code and perform some custom behaviour or you can use singleton instance of `BxDolProfileUndefined` class to use as regular profile class instance - it will return some 'anonymous' or 'undefined' values for the requested data.
 
+### Example
 
+The following example get profile id from query string and prints link to the profile associated with this id.
+
+```php
+bx_import('BxDolProfile');
+$oProfile = BxDolProfile::getInstance(bx_process_input(bx_get('id'), BX_DATA_INT));
+if (!$oProfile) {
+    bx_import('BxDolProfileUndefined');
+    $oProfile = BxDolProfileUndefined::getInstance();
+}
+
+echo '<a href="' . $oProfile->getUrl() . '">' . $oProfile->getDisplayName() . '</a>';
+
+```
