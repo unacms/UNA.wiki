@@ -15,6 +15,24 @@ Here is profiles related tables diagram:
 [[/images/profiles-db-diagram.png|alt=Dolphin U profiles related tables diagram]]
 
 
+`sys_profiles` table fields:
+
+- `id`: it is main profile identification, `bx_get_logged_profile_id ()` function returns it for currently logged-in profile
+- `account_id`: account ID the profile belongs to
+- `type`: profile type, actually module name, or `system` for hidden system account profile
+- `content_id`: ID of profile from module table with profile data
+- `status`: profile status - active, pending or suspended
+
+
+`sys_account` table fields:
+
+- `id`: it is account identification, `getLoggedId ()` function returns it for currently logged-in account
+- `profile_id`: current profile ID for the account, when you switch profile in user interface - this field is changed
+- `name`, `email`, etc: account data fields needed for authentication and some basic info
+
+
+`bx_persons_data` and `bx_organizations_data` are tables with actual profile info.
+
 
 
 
