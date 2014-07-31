@@ -56,6 +56,6 @@ To get general info about profile there are the following functions:
 
 These functions make service call (if necessary) to the profile based module to get the data. Since profile modules can be different then representation of profile unit can be different as well. So you don't need to worry of what is profile type and module it is referring to, just use this class to get basic profile info. 
 
-If `getInstance*` method returns `null`, then most probably profile isn't exists, you can check result for `null` in the code and perform some custom behaviour or you can use singleton instance of `BxDolProfileUndefined` class to use as regular profile class instance - it will return some 'anonymous' or 'undefined' values for the requested data.
+If `getInstance*` method returns `null`, then most probably profile doesn't exists, you can check result for `null` in the code and perform some custom behaviour or you can use singleton instance of `BxDolProfileUndefined` class to use as regular profile class instance - it will return some 'anonymous' or 'undefined' values for the requested data.
 
 
