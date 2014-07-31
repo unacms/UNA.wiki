@@ -11,7 +11,7 @@ bx_get_logged_profile_id ()
 Usually there is no need to get account id (which can be associated with multiple profiles), unless some very custom behaviour, so please avoid using `getLoggedId()` function.
 
 
-## Profiles DB structure
+### Profiles DB structure
 
 Here is profiles related tables diagram:
 
@@ -36,7 +36,7 @@ Here is profiles related tables diagram:
 `bx_persons_data` and `bx_organizations_data` are tables with actual profile info.
 
 
-## Using profiles
+### Profile class
 
 There is `BxDolProfile` class to help with some operations with profiles. There are different `getInstance*` static methods to get profile class instance, most common one is `getInstance($iProfileId)` to get it by profile ID. 
 
