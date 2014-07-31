@@ -10,6 +10,11 @@ bx_get_logged_profile_id ()
 
 Usually there is no need to get account id (which can be associated with multiple profiles), unless some very custom behaviour, so please avoid using `getLoggedId()` function.
 
+Here is profiles related tables diagram:
+
+[[/images/profiles-db-diagram.png|alt=Dolphin U profiles related tables diagram]]
+
+
 
 
 
