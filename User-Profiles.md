@@ -10,6 +10,9 @@ bx_get_logged_profile_id ()
 
 Usually there is no need to get account id (which can be associated with multiple profiles), unless some very custom behaviour, so please avoid using `getLoggedId()` function.
 
+
+## Profiles DB structure
+
 Here is profiles related tables diagram:
 
 [[/images/profiles-db-diagram.png|alt=Dolphin U profiles related tables diagram]]
@@ -30,9 +33,29 @@ Here is profiles related tables diagram:
 - `profile_id`: current profile ID for the account, when you switch profile in user interface - this field is changed
 - `name`, `email`, etc: account data fields needed for authentication and some basic info
 
-
 `bx_persons_data` and `bx_organizations_data` are tables with actual profile info.
 
 
+## Using profiles
+
+There is `BxDolProfile` class to help with some operations with profiles. There are different `getInstance*` static methods to get profile class instance, most common one is `getInstance($iProfileId)` to get it by profile ID. 
+
+To get general info about profile there are the following functions:
+
+```php
+    public function id();
+    public function getDisplayName();
+    public function getUrl();
+    public function getUnit();
+    public function getAvatar();
+    public function getThumb();
+    public function getIcon();
+    public function getEditUrl();
+    public function isActive();
+```
+
+These functions make service call (if necessary) to the profile based module to get the data. Since profile modules can be different then representation of profile unit can be different as well. So you don't need to worry of what is profile type and module it is referring to, just use this class to get basic profile info. 
+
+If `getInstance*` method returns `null`, then most probably profile isn't exists, you can check result for `null` in the code and perform some custom behaviour or you can use singleton instance of `BxDolProfileUndefined` class to use as regular profile class instance - it will return some 'anonymous' or 'undefined' values for the requested data.
 
 
