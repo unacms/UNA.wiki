@@ -1,4 +1,4 @@
-# Dolphin 8 Wiki
+# Dolphin U Wiki
 
 
 ## For Studio Operators
