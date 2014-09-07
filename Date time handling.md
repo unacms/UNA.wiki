@@ -7,7 +7,7 @@ Dolphin U is using different approach for storing and displaying date and time. 
 - HTML5 time support 
 - allow search engines to understand the date/time
 
-When time is displayed it is wrapped in `<time>` HTML5 tag, then it is formatted according to current settings using JS. As the result current user timezone (which is set in the OS) is used - no need to set timezone in Dolphin U. Since JS is used it updates relative time in real time, so `2 minutes ago` changes to `3 minutes ago` and so on. The use of `<time>` tag allows search engines to know the exact date and time.
+When time is displayed it is wrapped in `<time>` HTML5 tag, then it is formatted according to the current settings using JS. As the result current user timezone (which is set in the OS) is used - no need to set timezone in Dolphin U. Since JS is used it updates relative time in real time, so `2 minutes ago` changes to `3 minutes ago` and so on. The use of `<time>` tag allows search engines to know the exact date and time.
 
 To take advantages of new date/time system in Dolphin U, developers need to do the following simple things:
 - store date/time values as unix timestamp only
@@ -15,8 +15,7 @@ To take advantages of new date/time system in Dolphin U, developers need to do t
 
 Date/time related settings are in **Dolphin U Studio > Polyglot**. [Date/time format for Dolphin U](http://momentjs.com/docs/#/parsing/string-format/) is powered by [Moment.js](http://momentjs.com)
 
-![Dolphin U date/time format settings](datetime-settings.png)
-
+![Dolphin U date/time format settings](images/datetime-settings.png)
 
 
 
