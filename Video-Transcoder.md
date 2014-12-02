@@ -45,6 +45,7 @@ Video conversion can be performed on separate server or multiple servers, to do 
 ## Example of usage
 
 ```php
+bx_import('BxTemplFunctions');
 bx_import('BxDolTranscoder');
 
 // transcoder objects which generate .mp4, .webm videos and image poster
@@ -62,9 +63,6 @@ $sUrlMp4 = $oTranscoder->getFileUrl(33);
 $sUrlWebM = $oTranscoder->getFileUrl(33);
 $sUrlPoster = $oTranscoder->getFileUrl(33);
 
-echo 'My cat:
-    <video poster="' . $sUrlPoster . '">
-        <source type="video/webm; codecs="vp8, vorbis" src="' . $sUrlWebM . '" />
-        <source type="video/mp4" src="' . $sUrlMp4 . '" />
-    </video>'; 
+echo 'My cat:' . BxTemplFunctions::getInstance()->videoPlayer($sUrlPoster, $sUrlMP4, $sUrlWebM);
+
 ```
