@@ -7,7 +7,7 @@
 
 ## For Developers
 - [[Directories structure|Directories-structure]]
-- [[Your first module|https://github.com/boonex/dolphin-vendor-test/wiki]]
+- [[Your first module|https://github.com/boonex/trident-vendor-test/wiki]]
 - [[User Profiles|User-Profiles]]
 - [[Date time handling|Date-time-handling]]
 - [[Images transcoder|Images-Transcoder]]
