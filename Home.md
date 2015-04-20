@@ -1,4 +1,4 @@
-# Dolphin U Wiki
+# Trident Wiki
 
 
 ## For Studio Operators
