@@ -12,3 +12,4 @@
 - [[Date time handling|Date-time-handling]]
 - [[Images transcoder|Images-Transcoder]]
 - [[Video transcoder|Video-Transcoder]]
+- [[Auto generated documentation|http://ci.boonex.com/docs]]
