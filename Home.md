@@ -6,6 +6,7 @@
 
 
 ## For Developers
+- [[Architecture structure|Architecture]]
 - [[Directories structure|Directories-structure]]
 - [[Your first module|https://github.com/boonex/trident-vendor-test/wiki]]
 - [[User Profiles|User-Profiles]]
