@@ -8,6 +8,8 @@
 [[/images/architecture-diagram.png|alt=Trident architecture diagram]]
 
 
-**M** - Model, *Db classes
-**C** - Controller, *Module classes
-**V** - View, *Templ* classes and files in `/template/` folder.
+**M** - Model, `*Db` classes
+
+**C** - Controller, `*Module` classes
+
+**V** - View, `*Templ*` classes and files in `/template/` folder.
