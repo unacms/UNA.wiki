@@ -3,7 +3,7 @@
 
 ## For Studio Operators
 - [[Launcher|Studio:-Launcher]]
-
+- [[Studio Apps|https://github.com/boonex/trident/wiki/How-to-work-with-Studio-Apps]]
 
 ## For Developers
 - [[Architecture structure|Architecture]]
