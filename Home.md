@@ -15,7 +15,6 @@
 - [[Date time handling|Date-time-handling]]
 - [[Images transcoder|Images-Transcoder]]
 - [[Video transcoder|Video-Transcoder]]
-
 - [Menus](https://www.boonex.com/n/dolphin-8-menus)
 - [Pages](https://www.boonex.com/n/dolphin-8-pages)
 - [Forms](https://www.boonex.com/n/dolphin-8-form)
@@ -23,5 +22,4 @@
 - [Paginate](https://www.boonex.com/n/dolphin-8-paginate)
 - [Uploaders](https://www.boonex.com/n/dolphin-8-uploaders)
 - [Storage](https://www.boonex.com/n/dolphin-8-storage-objects)
-
 - [[Auto generated documentation|http://ci.boonex.com/docs]]
