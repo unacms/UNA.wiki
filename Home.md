@@ -5,6 +5,7 @@
 ## For Studio Operators
 - [[Launcher|Studio:-Launcher]]
 - [[Studio Apps|https://github.com/boonex/trident/wiki/How-to-work-with-Studio-Apps]]
+- [[Content management (Administration/Moderation)|Content-management-(Administration-Moderation)]]
 
 ## For Developers
 - [Code convention](https://www.boonex.com/n/dolphin-8-new-programming-approaches)
