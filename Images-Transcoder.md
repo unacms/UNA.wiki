@@ -68,3 +68,7 @@ $oTranscoder->registerHandlers(); // make sure to call it only once! before the 
 $sTranscodedImageUrl = $oTranscoder->getImageUrl('my_dog.jpg'); // the name of file, in the case of 'Folder' storage type this is filename
 echo 'My dog : <img src="' . $sUrl . '" />'; // transcoded(resized and/or grayscaled) image will be shown, according to the specified filters
 ```
+
+## Demo
+
+https://www.youtube.com/watch?v=nlem3b10N9c
