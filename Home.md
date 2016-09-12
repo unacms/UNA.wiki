@@ -3,7 +3,7 @@
 - [Security and code quality](https://www.boonex.com/n/security-and-code-quality-enhancements-in-dolphin)
 
 ## For Studio Operators
-- [[Launcher|Studio:-Launcher]]
+- [[Studio Launcher|Studio:-Launcher]]
 - [[Studio Apps|https://github.com/boonex/trident/wiki/How-to-work-with-Studio-Apps]]
 - [[Content management (Administration/Moderation)|Content-management-(Administration-Moderation)]]
 - [[Hashtags|Hashtags]]
