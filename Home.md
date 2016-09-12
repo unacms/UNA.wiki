@@ -9,6 +9,7 @@
 - [[Hashtags|Hashtags]]
 - [[Forms Builder|Forms-Builder]]
 - [[Pages Builder|Pages-Builder]]
+- [[Navigation Builder|Navigation-Builder]]
 
 
 ## For Developers
