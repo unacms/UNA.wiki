@@ -10,6 +10,7 @@
 - [[Forms Builder|Forms-Builder]]
 - [[Pages Builder|Pages-Builder]]
 - [[Navigation Builder|Navigation-Builder]]
+- [[Permissions Builder|Permissions-Builder]]
 
 
 ## For Developers
