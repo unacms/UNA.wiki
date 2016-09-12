@@ -8,6 +8,8 @@
 - [[Content management (Administration/Moderation)|Content-management-(Administration-Moderation)]]
 - [[Hashtags|Hashtags]]
 - [[Forms Builder|Forms-Builder]]
+- [[Pages Builder|Pages-Builder]]
+
 
 ## For Developers
 - [Code convention](https://www.boonex.com/n/dolphin-8-new-programming-approaches)
