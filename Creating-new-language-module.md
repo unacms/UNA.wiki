@@ -29,6 +29,7 @@ By default UNA supports English and Russian languages. If you want to translate 
     - `boonex/russian/` to `vendor/french/` - the `home_dir` value from the point 1
     - `Russian` to `French` - the `title` value from the point 1
     - `'ru'` to `'fr'` - the `home_uri` value from point 1
+    - `_bx_rsn_` to `_vend_fr_` - like in point 4
 
 6. Change images in `modules/vendor/french/template/images/icons/` folder, use the following guide and PSD template to create new one, please use flag picture - [instructions on how to create module icon](https://github.com/unaio/una-vendor-test/wiki/Module-Icon)
 
