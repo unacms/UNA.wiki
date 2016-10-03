@@ -18,6 +18,7 @@
 - [[Architecture structure|Architecture]]
 - [[Directories structure|Directories-structure]]
 - [[Your first module|https://github.com/boonex/trident-vendor-test/wiki]]
+- [[Creating new language module|Creating-new-language-module]]
 - [[User Profiles|User-Profiles]]
 - [[Date time handling|Date-time-handling]]
 - [[Images transcoder|Images-Transcoder]]
