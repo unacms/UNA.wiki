@@ -1,6 +1,38 @@
+## Overview
+- [[Introduction|Introduction]]
+- [[Glossary|Glossary]]
+- [[Principles|Principles]]
+
+## Getting Started
+- [[Requirements|Requirements]]
+- [[Installation|Installation]]
+
+## Configuration
+- [[Studio Overview|Studio]]
+- [[Installing UNA Apps|Add-Apps]]
+- [[Design|Design]]
+- [[Pages|Pages]]
+- [[Forms|Forms]]
+- [[Texts|Texts]]
+- [[Navigation|Navigation]]
+- [[Permissions|Permissions]]
+- [[Dashboard|Dashboard]]
+
+## Administration
+- [[Accounts|Accounts]]
+- [[Profiles|Profiles]]
+- [[Content|Content]]
+
+## Development
+- [[Code Convention|Convention]]
+- [[Architechture|Architechture]]
+- [[Directories|Directories]]
+- [[Directories|Directories]]
+- [[Directories|Directories]]
 
 
-## For Studio Operators
+
+## old-op
 - [[Studio Launcher|Studio:-Launcher]]
 - [[Studio Apps|https://github.com/boonex/trident/wiki/How-to-work-with-Studio-Apps]]
 - [[Content management (Administration/Moderation)|Content-management-(Administration-Moderation)]]
@@ -10,8 +42,7 @@
 - [[Navigation Builder|Navigation-Builder]]
 - [[Permissions Builder|Permissions-Builder]]
 
-
-## For Developers
+## old-dev
 - [Code convention](https://www.boonex.com/n/dolphin-8-new-programming-approaches)
 - [[Architecture structure|Architecture]]
 - [[Directories structure|Directories-structure]]
