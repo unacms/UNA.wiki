@@ -2,6 +2,9 @@
 - [[Introduction|Introduction]]
 - [[Glossary|Glossary]]
 - [[Principles|Principles]]
+- [[System Apps|System-Apps]]
+- [[Core Apps|Core-Apps]]
+- [[Premium Apps|Premium-Apps]]
 
 ## Getting Started
 - [[Requirements|Requirements]]
