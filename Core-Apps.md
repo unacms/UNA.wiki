@@ -1,4 +1,4 @@
-Core Apps cover most common use-cases in a community site. They serve as prototypes for various custom applications and niche apps. 
+Core Apps cover most common use-cases in a community site. They serve as prototypes for vatious Premium and Tailored Apps. 
 
 ##People
 _Members, Customers, Profiles._
