@@ -13,7 +13,12 @@ Profile App. Individual profiles, working as an on-site identification, informat
 ##Groups
 _Teams, Clubs, Departments._
 
-Groups work as content aggregators and communication channels for Groups members. Profiles like People or Orgs can join Groups. Groups can be public, private or secret. In public Groups, content is visible to everyone. In private Groups content is visible to Group members only. Secret groups are private and can not be seen in browsing pages. Invitation from Groups admin is required to see and join a secret group. Groups don't work as site profiles (IDs), but they can be used by different apps to address or reference groups of profiles. Groups may have open registration or may require admin approval of registration regquests.
+Groups work as content aggregators and communication channels for Groups members. Profiles like People or Orgs can join Groups. Groups can be public, private or secret. In public Groups, content is visible to everyone. In private Groups content is visible to Group members only. Secret groups are private and can not be seen in browsing pages. Invitation from Groups admin is required to see and join a secret group. Groups don't work as site profiles (IDs), but they can be used by different apps to address or reference groups of profiles. Groups may have open registration or may require admin approval of registration requests.
+
+##Events
+_Milestones, Projects._
+
+Events are information and communication aggregators linked to a specific period of time, scheduled, recurring, one-time or periodic. Events can be public, private or secret. In public Events, content is visible to everyone. In private Events content is visible to Event participants only. Secret Events are private and can not be seen in browsing pages. Invitation from Event organiser is required to see and join a secret Event. Events don't work as site profiles (IDs), but they can be used by different apps to address or reference groups of profiles. Events may have open registration or may require admin approval of registration requests. Events Calendar shows events timeline for public and private Events.
 
 ##Posts
 _Blogs, News, Articles._
@@ -29,3 +34,8 @@ Asynchronous public communication channels. Original postings define topics of d
 _Pictures, Photos, Video, Music, Files._
 
 Postings with attached media files. Each attached file has its own page. Pages within an Album can have their own comments and can be browsed in succession via on-page paginate or Gallery plugin. Album page may have its own comments and other blocks. Browsing pages show albums by date of publishing or by date of latest file upload, most recent first. Categories are pre-defined by Operator. Hashtags are used for ad-hoc labelling.
+
+##Conversations
+_Messages, Mail._
+
+Private communication between two or more participants. Conversations can only be visible to participants defined by conversation starter, or new participants invited by existing participants. Conversations are sorted by date of last reply, latest first. 
