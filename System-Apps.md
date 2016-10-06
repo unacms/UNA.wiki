@@ -22,7 +22,7 @@ Pages provide a powerful way to control what is displayed on your site, to whom 
 
 ##Forms
 
-description.
+Forms app gives control over the composition of forms and form displays created by other apps. One form (i.e. Account) can have multiple displays (i.e. Create Account, Edit Account, Delete Account, etc). Each display may include all or some of the form fields. Data lists (i.e. Countries, Categories, Languages) are collections of Data Items, which can be edited directly and reused in different forms. 
 
 ##Polyglot
 
