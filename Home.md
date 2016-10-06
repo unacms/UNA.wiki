@@ -5,6 +5,7 @@
 - [[System Apps|System-Apps]]
 - [[Core Apps|Core-Apps]]
 - [[Premium Apps|Premium-Apps]]
+- [[Tailored Apps|Premium-Apps]]
 
 ## Getting Started
 - [[Requirements|Requirements]]
