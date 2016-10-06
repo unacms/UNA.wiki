@@ -13,8 +13,7 @@ Profile App. Individual profiles, working as an on-site identification, informat
 ##Groups
 _Teams, Clubs, Departments._
 
-
-
+Groups work as content aggregators and communication channels for Groups members. Profiles like People or Orgs can join Groups. Groups can be public, private or secret. In public Groups, content is visible to everyone. In private Groups content is visible to Group members only. Secret groups are private and can not be seen in browsing pages. Invitation from Groups admin is required to see and join a secret group. Groups don't work as site profiles (IDs), but they can be used by different apps to address or reference groups of profiles. Groups may have open registration or may require admin approval of registration regquests.
 
 ##Posts
 _Blogs, News, Articles._
