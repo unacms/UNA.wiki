@@ -1,5 +1,21 @@
 Core Apps cover most common use-cases in a community site. They serve as prototypes for various custom applications and niche apps. 
 
+##People
+_Members, Customers, Profiles._
+
+Profile App. Individual profiles, working as an on-site identification, member information page and aggregator or the user content. Only one session can be established for a Person profile at any given time (one logged-in user). People can establish social connections with other profiles, groups or content (become friends, subscribe, join, sign up, buy, etc). People can be given membership levels and assigned permissions for various actions.
+
+##Orgs
+_Companies, Brands, Celebrities._
+
+Profile App. Individual profiles, working as an on-site identification, information page and aggregator or the user content. Multiple sessions can be established for an Org profile at any given time (many logged-in users acting as one Organisation). Orgs can establish social connections with other profiles, groups or content (become friends, subscribe, join, sign up, buy, etc). Orgs can be given membership levels and assigned permissions for various actions. Publicly all logged-in users are presented as a single entity and they share same login credentials.
+
+##Groups
+_Teams, Clubs, Departments._
+
+
+
+
 ##Posts
 _Blogs, News, Articles._
 
