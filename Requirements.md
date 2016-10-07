@@ -1,3 +1,9 @@
 - PHP 5.4
+    - allow_url_fopen must be on
+    - 
+    - 
+    - 
+    - 
+    - 
 - MySQL 5.1
 - Apache compatible or Nginx web-server (other web-servers may require special setup for rewrite rules)
