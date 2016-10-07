@@ -56,7 +56,7 @@
 
 
 ## old-op
-- [[Studio Launcher|Studio:-Launcher]]
+- [[Studio Launcher|Studio:-Launcher]] - transferred to [[Studio Overview|Studio]]
 - [[Studio Apps|https://github.com/boonex/trident/wiki/How-to-work-with-Studio-Apps]]
 - [[Content management (Administration/Moderation)|Content-management-(Administration-Moderation)]]
 - [[Hashtags|Hashtags]]
