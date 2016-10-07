@@ -1,0 +1,3 @@
+- PHP 5.4
+- MySQL 5.1
+- Apache compatible or Nginx web-server (other web-servers may require special setup for rewrite rules)
