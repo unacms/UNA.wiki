@@ -43,6 +43,9 @@ Private communication between two or more participants. Conversations can only b
 ##Timeline
 _Feed, Wall._
 
+Timeline is a content posting, sharing and aggregating app, associated with a Person or Org profile. Timeline can be displayed for one specific profile, as a feed for updates from connected profiles (friends, subscriptions, joined groups, etc) or as a site-wide feed of all public updates from different profiles. 
+
+
 ##Notifications
 
 ##Invitations
