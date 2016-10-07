@@ -8,7 +8,7 @@
 - [[Template Apps|Template-Apps]]
 - [[Language Apps|Language-Apps]]
 - [[Integration Apps|Integration-Apps]]
-- [[Tailored Apps|Premium-Apps]]
+- [[Tailored Apps|Tailored-Apps]]
 
 ## Getting Started
 - [[Requirements|Requirements]]
