@@ -16,7 +16,7 @@
 
 ## Configuration
 - [[Studio Overview|Studio]]
-- [[Installing UNA Apps|Add-Apps]]
+- [[Adding Apps|Add-Apps]]
 - [[Design|Design]]
 - [[Pages|Pages]]
 - [[Forms|Forms]]
