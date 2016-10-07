@@ -26,16 +26,15 @@ Forms app gives control over the composition of forms and form displays created 
 
 ##Polyglot
 
-description.
+
 
 ##Navigation
 
-description.
+
 
 ##Permissions
 
-description.
+
 
 ##Accounts
 
-description.
