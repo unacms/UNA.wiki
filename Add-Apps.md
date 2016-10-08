@@ -9,7 +9,7 @@ This page shows the Latest modules by default but you can enlarge this list by c
 You will see both available and downloaded modules here.  
 On the Storefront page you can download free modules or buy paid ones.  
 Paid modules can be bought by clicking the button with the module's price on it.  
-After you click this button, the module will be added to your shopping cart that can be found on the **Checkout **page.  
+After you click this button, the module will be added to your shopping cart that can be found on the **Checkout** page.  
 After successful purchase, the button with the module's price will be substituted with the button **Download**.  
 A downloaded module will appear on the page **Downloaded**.  
 
