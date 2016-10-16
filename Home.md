@@ -28,7 +28,7 @@
 ## Administration
 - [[Accounts|Accounts]]
 - [[Profiles|Profiles]]
-- [[Content|Content-management-%28Administration-Moderation%29]]
+- [[Content|Content-management-(Administration-Moderation)]]
 
 ## Development
 - [[Code Convention|Code-Convention]]
@@ -58,7 +58,7 @@
 ## old-op
 - [[Studio Launcher|Studio:-Launcher]] - transferred to [[Studio Overview|Studio]]
 - [[Studio Apps|https://github.com/boonex/trident/wiki/How-to-work-with-Studio-Apps]]
-- [[Content management (Administration/Moderation)|Content-management-(Administration-Moderation)]] - transferred to [[Content|Content-management-%28Administration-Moderation%29]]
+- [[Content management (Administration/Moderation)|Content-management-(Administration-Moderation)]] - transferred to [[Content|Content-management-(Administration-Moderation)]]
 - [[Hashtags|Hashtags]]
 - [[Navigation Builder|Navigation-Builder]] - transferred to [[Navigation|Navigation-Builder]]
 - [[Permissions Builder|Permissions-Builder]]
