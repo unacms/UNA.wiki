@@ -19,7 +19,7 @@
 - [[Adding Apps|Add-Apps]]
 - [[Design|Design]]
 - [[Pages|Pages]]
-- [[Forms|Forms]]
+- [[Forms|Forms-Builder]]
 - [[Texts|Texts]]
 - [[Navigation|Navigation]]
 - [[Permissions|Permissions]]
@@ -64,7 +64,7 @@
 - [[Pages Builder|Pages-Builder]]
 - [[Navigation Builder|Navigation-Builder]]
 - [[Permissions Builder|Permissions-Builder]]
-- [[Forms Builder|Forms-Builder]]
+- [[Forms Builder|Forms-Builder]] - transferred to [[Forms|Forms-Builder]]
 - [[Pages Builder|Pages-Builder]]
 
 ## old-dev
