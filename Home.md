@@ -34,7 +34,7 @@
 - [[Code Convention|Code-Convention]]
 - [[Code Quality|Code-Quality]]
 - [[Security|Dev-Security]]
-- [[Architechture|Dev-Architechture]]
+- [[Architechture|Architecture]]
 - [[Directories|Dev-Directories]]
 - [[Creating a Module App|Create-Module]]
 - [[Creating a Language App|Create-Language]]
@@ -67,7 +67,7 @@
 
 ## old-dev
 - [Code convention](https://www.boonex.com/n/dolphin-8-new-programming-approaches) - transferred to [[Code Convention|Code-Convention]]
-- [[Architecture structure|Architecture]]
+- [[Architecture structure|Architecture]] transferred to [[Architechture|Architecture]]
 - [[Directories structure|Directories-structure]]
 - [[Your first module|https://github.com/boonex/trident-vendor-test/wiki]]
 - [[Creating new language module|Creating-new-language-module]]
