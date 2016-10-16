@@ -27,7 +27,7 @@
 
 ## Administration
 - [[Accounts|Accounts]]
-- [[Profiles|Profiles]]
+- [[Profiles|User-Profiles]]
 - [[Content|Content-management-(Administration-Moderation)]]
 
 ## Development
@@ -71,7 +71,7 @@
 - [[Directories structure|Directories-structure]] transferred to [[Directories|Directories-structure]]
 - [[Your first module|https://github.com/boonex/trident-vendor-test/wiki]] - transferred to [[Creating a Module App|https://github.com/boonex/trident-vendor-test/wiki]]
 - [[Creating new language module|Creating-new-language-module]] transferre to [[Creating a Language App|Creating-new-language-module]]
-- [[User Profiles|User-Profiles]]
+- [[User Profiles|User-Profiles]] - transferred to [[Profiles|User-Profiles]]
 - [[Date time handling|Date-time-handling]]
 - [[Images transcoder|Images-Transcoder]] - transferred to [[Images Transcoder|Images-Transcoder]]
 - [[Video transcoder|Video-Transcoder]] - transferre to [[Video Transcoder|Video-Transcoder]]
