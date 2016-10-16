@@ -1,5 +1,3 @@
-Updated API in UNA - Menus.
-
 Menu uses set of items and the template to display it, so it is possible to have several menus which uses the same set of items but different templates.
 
 Menu is any set of some links or actions, for example menu can be links in site's footer or actions in profile view.
