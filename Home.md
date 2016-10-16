@@ -18,7 +18,7 @@
 - [[Studio Overview|Studio]]
 - [[Adding Apps|Add-Apps]]
 - [[Design|Design]]
-- [[Pages|Pages]]
+- [[Pages|Pages-Builder]]
 - [[Forms|Forms-Builder]]
 - [[Texts|Texts]]
 - [[Navigation|Navigation-Builder]]
@@ -63,7 +63,7 @@
 - [[Navigation Builder|Navigation-Builder]] - transferred to [[Navigation|Navigation-Builder]]
 - [[Permissions Builder|Permissions-Builder]] - transferred to [[Permissions|Permissions-Builder]]
 - [[Forms Builder|Forms-Builder]] - transferred to [[Forms|Forms-Builder]]
-- [[Pages Builder|Pages-Builder]]
+- [[Pages Builder|Pages-Builder]] - transferred to [[Pages|Pages-Builder]]
 
 ## old-dev
 - [Code convention](https://www.boonex.com/n/dolphin-8-new-programming-approaches)
