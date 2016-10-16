@@ -66,7 +66,7 @@
 - [[Pages Builder|Pages-Builder]] - transferred to [[Pages|Pages-Builder]]
 
 ## old-dev
-- [Code convention](https://www.boonex.com/n/dolphin-8-new-programming-approaches)
+- [Code convention](https://www.boonex.com/n/dolphin-8-new-programming-approaches) - transferred to [[Code Convention|Code-Convention]]
 - [[Architecture structure|Architecture]]
 - [[Directories structure|Directories-structure]]
 - [[Your first module|https://github.com/boonex/trident-vendor-test/wiki]]
