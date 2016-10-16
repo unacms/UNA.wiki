@@ -42,7 +42,7 @@
 - [[Handling Date and Time|Date-time-handling]]
 - [[Images Transcoder|Images-Transcoder]]
 - [[Video Transcoder|Video-Transcoder]]
-- [[Menus|Dev-Menus]]
+- [[Menus|Menus]]
 - [[Pages|Dev-Pages]]
 - [[Forms|Dev-Forms]]
 - [[Grids|Dev-Grids]]
@@ -75,7 +75,7 @@
 - [[Date time handling|Date-time-handling]]transferred to [[Handling Date and Time|Date-time-handling]]
 - [[Images transcoder|Images-Transcoder]] - transferred to [[Images Transcoder|Images-Transcoder]]
 - [[Video transcoder|Video-Transcoder]] - transferre to [[Video Transcoder|Video-Transcoder]]
-- [Menus](https://www.boonex.com/n/dolphin-8-menus)
+- [Menus](https://www.boonex.com/n/dolphin-8-menus) transferred to [[Menus|Menus]]
 - [Pages](https://www.boonex.com/n/dolphin-8-pages)
 - [Forms](https://www.boonex.com/n/dolphin-8-form)
 - [Grids](https://www.boonex.com/n/dolphin-8-grid)
