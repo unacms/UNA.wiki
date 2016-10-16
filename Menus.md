@@ -44,10 +44,10 @@ All menu templates iterate through `bx_repeat:menu_items` and use the following 
 * **target** - menu item target.
 * **icon** - menu item icon, please note that some templates can still display menu as text without icons.
 * **visibile_for_levels** - bit field with set of member level ids. To use member level id in bit field - the     level id minus 1 as power of 2 is used, for example:
-* user level id = 1 -> 2^(1-1) = 1
-* user level id = 2 -> 2^(2-1) = 2
-* user level id = 3 -> 2^(3-1) = 4
-* user level id = 4 -> 2^(4-1) = 8
+    * user level id = 1 -> 2^(1-1) = 1
+    * user level id = 2 -> 2^(2-1) = 2
+    * user level id = 3 -> 2^(3-1) = 4
+    * user level id = 4 -> 2^(4-1) = 8
 * **active** - it is possible to disable particular menu item, then it will not be displayed.
 * **order** - menu item order in the particular set.
 
