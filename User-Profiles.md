@@ -1,4 +1,4 @@
-User profiles in Dolphin U are very different from Dolphin Classic. One member account can have many profiles of different types, for example one person profile (John Doe) and one organization profile (John & Co). Member can switch between them depending on desired actions on the site. All content posted on the site is posted under current profile of the member. 
+User profiles in UNA are very different from UNA Classic. One member account can have many profiles of different types, for example one person profile (John Doe) and one organization profile (John & Co). Member can switch between them depending on desired actions on the site. All content posted on the site is posted under current profile of the member. 
 
 By default there are two profile based modules (Persons and Organizations), but actually there is build in Account Profile, this Account Profile has no separate page and associated image, so we disabled some function for it, for example it is impossible to switch to this profile in profile switcher page. 
 
@@ -15,7 +15,7 @@ Usually there is no need to get account id (which can be associated with multipl
 
 Here is profiles related tables diagram:
 
-[[/images/profiles-db-diagram.png|alt=Dolphin U profiles related tables diagram]]
+[[/images/profiles-db-diagram.png|alt=UNA profiles related tables diagram]]
 
 
 `sys_profiles` table fields:
