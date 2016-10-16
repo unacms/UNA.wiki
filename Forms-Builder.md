@@ -14,7 +14,7 @@ Displays are selected sets of fields from existing forms. For example the "Favor
 
 ### Fields
 
-This is where it starts getting sexy (or am I spending too much time in Dolphin's company?). Fields are all those data bits that comprise a form - texts, dates, ranges, captchas, emails, you name it. The Fields page lets you add and edit fields in forms. Once added/edited, they are populated to all form displays, but have a "disabled" state - all you need is to "turn on" the fields that you want to be seen in any particular display. We've built a fancy fields selector and settings pup-ups for different types of fields. You even get to choose different WISIWIG editors in the "Text Area" field. 
+This is where it starts getting sexy (or am I spending too much time in UNA's company?). Fields are all those data bits that comprise a form - texts, dates, ranges, captchas, emails, you name it. The Fields page lets you add and edit fields in forms. Once added/edited, they are populated to all form displays, but have a "disabled" state - all you need is to "turn on" the fields that you want to be seen in any particular display. We've built a fancy fields selector and settings pup-ups for different types of fields. You even get to choose different WISIWIG editors in the "Text Area" field. 
 
 ### Data Lists
 
