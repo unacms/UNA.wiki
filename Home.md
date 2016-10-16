@@ -21,7 +21,7 @@
 - [[Pages|Pages]]
 - [[Forms|Forms-Builder]]
 - [[Texts|Texts]]
-- [[Navigation|Navigation]]
+- [[Navigation|Navigation-Builder]]
 - [[Permissions|Permissions]]
 - [[Dashboard|Dashboard]]
 
@@ -62,7 +62,7 @@
 - [[Hashtags|Hashtags]]
 - [[Forms Builder|Forms-Builder]]
 - [[Pages Builder|Pages-Builder]]
-- [[Navigation Builder|Navigation-Builder]]
+- [[Navigation Builder|Navigation-Builder]] - transferred to [[Navigation|Navigation-Builder]]
 - [[Permissions Builder|Permissions-Builder]]
 - [[Forms Builder|Forms-Builder]] - transferred to [[Forms|Forms-Builder]]
 - [[Pages Builder|Pages-Builder]]
