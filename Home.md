@@ -60,8 +60,6 @@
 - [[Studio Apps|https://github.com/boonex/trident/wiki/How-to-work-with-Studio-Apps]]
 - [[Content management (Administration/Moderation)|Content-management-(Administration-Moderation)]]
 - [[Hashtags|Hashtags]]
-- [[Forms Builder|Forms-Builder]]
-- [[Pages Builder|Pages-Builder]]
 - [[Navigation Builder|Navigation-Builder]] - transferred to [[Navigation|Navigation-Builder]]
 - [[Permissions Builder|Permissions-Builder]]
 - [[Forms Builder|Forms-Builder]] - transferred to [[Forms|Forms-Builder]]
