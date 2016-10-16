@@ -73,7 +73,7 @@
 - [[Creating new language module|Creating-new-language-module]]
 - [[User Profiles|User-Profiles]]
 - [[Date time handling|Date-time-handling]]
-- [[Images transcoder|Images-Transcoder]]
+- [[Images transcoder|Images-Transcoder]] - transferred to [[Images Transcoder|Images-Transcoder]]
 - [[Video transcoder|Video-Transcoder]]
 - [Menus](https://www.boonex.com/n/dolphin-8-menus)
 - [Pages](https://www.boonex.com/n/dolphin-8-pages)
