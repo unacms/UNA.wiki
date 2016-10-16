@@ -22,7 +22,7 @@
 - [[Forms|Forms-Builder]]
 - [[Texts|Texts]]
 - [[Navigation|Navigation-Builder]]
-- [[Permissions|Permissions]]
+- [[Permissions|Permissions-Builder]]
 - [[Dashboard|Dashboard]]
 
 ## Administration
@@ -61,7 +61,7 @@
 - [[Content management (Administration/Moderation)|Content-management-(Administration-Moderation)]] - transferred to [[Content|Content-management-(Administration-Moderation)]]
 - [[Hashtags|Hashtags]]
 - [[Navigation Builder|Navigation-Builder]] - transferred to [[Navigation|Navigation-Builder]]
-- [[Permissions Builder|Permissions-Builder]]
+- [[Permissions Builder|Permissions-Builder]] - transferred to [[Permissions|Permissions-Builder]]
 - [[Forms Builder|Forms-Builder]] - transferred to [[Forms|Forms-Builder]]
 - [[Pages Builder|Pages-Builder]]
 
