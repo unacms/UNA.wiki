@@ -57,3 +57,37 @@ Page can select appropriate menu automatically if `module` and `object` fields i
     * **menu** - menu block, displayed as menu selector.
     * **service** - to display block content, the provided service method is used.
 * **content** - depending on `type` field:
+    * **raw** - HTML string.
+    * **html** - HTML string.
+    * **lang** - language key.
+    * **image** - image id in the storage and alignment (left, center, right) for example: `36#center`
+    * **rss** - URL to RSS with number of displayed items, for example: `http://www.example.com/rss#4`
+    * **menu** - menu object name.
+    * **service** - serialized array of service call parameters: `module` - module name, `method` - service method name, `params` - array of parameters.
+* **deletable** - is block deletable from page builder.
+* **copyable** - is block can be copied to any other page from page builder.
+* **order** - block order in particular cell.
+
+Block design boxes are stored in `sys_pages_design_boxes` table:
+
+* **id** - consistent id, there are the following defines can be used in the code for each system block style:
+    * **0 - BX_DB_CONTENT_ONLY** - design box with content only - no borders, no background, no caption.
+    * **1 - BX_DB_DEF** - default design box with content, borders and caption.
+    * **2 - BX_DB_EMPTY** - just empty design box, without anything.
+    * **3 - BX_DB_NO_CAPTION** - design box with content, like `BX_DB_DEF` but without caption.
+    * **10 - BX_DB_PADDING_CONTENT_ONLY** - design box with content only wrapped with default padding - no borders, no background, no caption; it can be used to just wrap content with default padding.
+    * **11 - BX_DB_PADDING_DEF** - default design box with content wrapped with default padding, borders and caption.
+    * **13 - BX_DB_PADDING_NO_CAPTION** - design box with content wrapped with default padding, like `BX_DB_DEF` but without caption.
+* **title** - block name which is displayed in studio, describes block styles.
+* **template** - template name to use to display page block.
+
+**3.** Display the Page.
+
+Use the following sample code to display page:
+
+```php
+    bx_import('BxDolPage');
+    $oPage = BxDolPage::getObjectInstance('sample'); // 'sample' is 'object' field from 'sys_objects_page' table, it automatically creates instance of default or custom class by object name
+    if ($oPage)
+        echo $oPage->getCode(); // print page
+```
