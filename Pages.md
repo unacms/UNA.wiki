@@ -1,4 +1,4 @@
-Updated API in UNA - Pages. It allows to display pages which are built from studio. The main difference is that old system had column based pages, but the new one has layout based pages.
+Pages API allows to display pages which are built from studio. The main difference is that old system had column based pages, but the new one has layout based pages.
 
 The new system has the following main features:
 
