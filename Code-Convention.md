@@ -410,9 +410,11 @@ Refer to **BxDolCmts** class for examples.
 
 Make sure that one string comments for class properties, defines and global variables are formatted like this:
 
+```php
 	define('BX_DATA_INT', 3); ///< integer date type
 	define('BX_DATA_FLOAT', 4); ///< float date type
 	define('BX_DATA_HTML', 5); ///< HTML date type
+```
 
 ## EDITOR
 * Editor must use \n symbol as new line.
