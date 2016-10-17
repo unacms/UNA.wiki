@@ -76,7 +76,7 @@
 - [[Images transcoder|Images-Transcoder]] - transferred to [[Images Transcoder|Images-Transcoder]]
 - [[Video transcoder|Video-Transcoder]] - transferre to [[Video Transcoder|Video-Transcoder]]
 - [Menus](https://www.boonex.com/n/dolphin-8-menus) transferred to [[Menus|Menus]]
-- [Pages](https://www.boonex.com/n/dolphin-8-pages)
+- [Pages](https://www.boonex.com/n/dolphin-8-pages) transferred to [[Pages|Dev-Pages]]
 - [Forms](https://www.boonex.com/n/dolphin-8-form)
 - [Grids](https://www.boonex.com/n/dolphin-8-grid)
 - [Paginate](https://www.boonex.com/n/dolphin-8-paginate)
