@@ -178,11 +178,20 @@ Parameters:
     * **checked** - not applicable here.
     * **collapsed** - not applicable here.
     * **html** - not applicable here.
-    * **checker_func**
-        Can be used here: `Length, Preg, Avail`.
-        Make no sense to use it here: `Date, DateTime, Captcha, Email`.
-    * **db_pass**
-
-Can be used here: `Xss, All`. 
-
+    * **checker_func**  
+Can be used here: `Length, Preg, Avail`.  
+Make no sense to use it here: `Date, DateTime, Captcha, Email`.
+    * **db_pass**  
+Can be used here: `Xss, All`.  
 Make no sense to use it here: `Int, Float, Date, DateTime, XssHtml, Boolean, Set, Preg, Tags, Categories`.
+* **textarea** - multiline input field. It can be displayed as regular textarea field or as visual HTML editor.
+Parameters:
+    * **value** - default value, or empty if there is no default value.
+    * **values** - not applicable here.
+    * **checked** - not applicable here.
+    * **collapsed** - not applicable here.
+    * **html** - use visual editor or not.
+* **0** - no visual editor, leave textarea field as it is.
+* **1** - standard(default) visual editor.
+* **2** - full visual editor.
+* **3** - mini visual editor.
