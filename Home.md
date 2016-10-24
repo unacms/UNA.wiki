@@ -79,7 +79,7 @@
 - [Pages](https://www.boonex.com/n/dolphin-8-pages) transferred to [[Pages|Dev-Pages]]
 - [Forms](https://www.boonex.com/n/dolphin-8-form) transferred to [[Forms|Dev-Forms]]
 - [Grids](https://www.boonex.com/n/dolphin-8-grid)
-- [Paginate](https://www.boonex.com/n/dolphin-8-paginate)
+- [Paginate](https://www.boonex.com/n/dolphin-8-paginate) transferred to [[Pagination|Dev-Pagination]]
 - [Uploaders](https://www.boonex.com/n/dolphin-8-uploaders)
 - [Storage](https://www.boonex.com/n/dolphin-8-storage-objects)
 - [[Auto generated documentation|http://ci.boonex.com/docs]]
