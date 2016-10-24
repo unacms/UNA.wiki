@@ -116,8 +116,7 @@ You can inherit `BxDolFormCheckerHelper` class and add own checker functions, yo
     * **Tags** - tags are validated and correctly joined using delimiter symbol.
     * **Categories** - categories are validated and correctly joined using delimiter symbol.
     * **Boolean** - this is used for checkboxes with 'on' value which need to be converted into boolean value.
-    * **Set** - convert set of values into bit integer before saving to database, and restore bit integer into array of values upon restoration from database, it can be used for `select_multiple` and `checkbox_set` field types. 
-
+    * **Set** - convert set of values into bit integer before saving to database, and restore bit integer into array of values upon restoration from database, it can be used for `select_multiple` and `checkbox_set` field types.  
 **Please note** that values for this field must be 1,2,4,8,... (values of power of 2); the max number of values are 31 for 32bit hardware and 63 for 64bit hardware.
 
 You can inherit `BxDolFormCheckerHelper` class and add own **pass** functions, you will need to point your custom class in Form Object `params` array.
