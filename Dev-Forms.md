@@ -92,7 +92,7 @@ Updated API uses several definitions:
 * **attrs** - serialized array of additional input attributes.
 * **attrs_tr** - serialized array of additional attributes for the whole input row.
 * **attrs_wrapper** - serialized array of additional attributes for input wrapper.
-* **checker_func** - checked function, if you marked field as required in `textarea` field you need to point one of the following checked functions:
+* **checker_func** - checked function, if you marked field as required in `textarea` field you need to point one of the following checked functions (you can inherit `BxDolFormCheckerHelper` class and add own checker functions, you will need to point your custom class in Form Object `params` array):
     * **Length** - check value length, additional params must contain `min` and/or `max` values for checking.
     * **Date** - check if date is entered correctly.
     * **DateTime** - check if datetime is entered correctly.
@@ -101,10 +101,9 @@ Updated API uses several definitions:
     * **Email** - check if value is written in valid email format.
     * **Captcha** - check if captcha is entered correctly, for `captcha` field type only.
 
-You can inherit `BxDolFormCheckerHelper` class and add own checker functions, you will need to point your custom class in Form Object `params` array.
 * **checker_params** - serialized array of `checker_func` parameters.
 * **checker_error** - error message to show in case of checking function returns false.
-* **db_pass** - function to pass value through before saving to database and after restoring from database (for example when date need to be converted from/to timestamp value), available values are the following:
+* **db_pass** - function to pass value through before saving to database and after restoring from database (for example when date need to be converted from/to timestamp value), available values are the following (you can inherit `BxDolFormCheckerHelper` class and add own **pass** functions, you will need to point your custom class in Form Object `params` array):
     * **Int** - convert value to integer.
     * **Float** - convert value to floating point number.
     * **Date** - convert value to timestamp value before saving to database, and convert from timespamp value after restoring from database.
@@ -118,8 +117,6 @@ You can inherit `BxDolFormCheckerHelper` class and add own checker functions, yo
     * **Boolean** - this is used for checkboxes with 'on' value which need to be converted into boolean value.
     * **Set** - convert set of values into bit integer before saving to database, and restore bit integer into array of values upon restoration from database, it can be used for `select_multiple` and `checkbox_set` field types.  
 **Please note** that values for this field must be 1,2,4,8,... (values of power of 2); the max number of values are 31 for 32bit hardware and 63 for 64bit hardware.
-
-You can inherit `BxDolFormCheckerHelper` class and add own **pass** functions, you will need to point your custom class in Form Object `params` array.
 
 * **db_params** - serialized array of `db_pass` parameters.
 * **editable** - allow to edit this field from admin forms builder.
