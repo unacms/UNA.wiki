@@ -80,7 +80,7 @@
 - [Forms](https://www.boonex.com/n/dolphin-8-form) transferred to [[Forms|Dev-Forms]]
 - [Grids](https://www.boonex.com/n/dolphin-8-grid)
 - [Paginate](https://www.boonex.com/n/dolphin-8-paginate) transferred to [[Pagination|Dev-Pagination]]
-- [Uploaders](https://www.boonex.com/n/dolphin-8-uploaders)
+- [Uploaders](https://www.boonex.com/n/dolphin-8-uploaders) transferred to [[Uploaders|Dev-Uploaders]]
 - [Storage](https://www.boonex.com/n/dolphin-8-storage-objects)
 - [[Auto generated documentation|http://ci.boonex.com/docs]]
 - [Security and code quality](https://www.boonex.com/n/security-and-code-quality-enhancements-in-dolphin)
