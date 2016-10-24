@@ -82,7 +82,7 @@ Updated API uses several definitions:
 *  **caption** - input title.
 *  **info** - some info to help user to input data into the field, it's better to specify format and limits here.
 *  **required** - indicate that the input is required by displaying asterisk near the field, __please note__
- that this field don't perform any checking automatically, since you mark field as required you need to specify checked function which will check entered value.
+ that this field don't perform any checking automatically, since you mark field as required you need to specify checker function which will check entered value.
 *  **collapsed** - display section as collapsed by default, for `block_header` field type only.
 *  **html** - display visual editor of certain type, for `textarea` field type only.
     * **0** - no visual editor, leave `textarea` field as it is.
@@ -92,7 +92,7 @@ Updated API uses several definitions:
 * **attrs** - serialized array of additional input attributes.
 * **attrs_tr** - serialized array of additional attributes for the whole input row.
 * **attrs_wrapper** - serialized array of additional attributes for input wrapper.
-* **checker_func** - checked function, if you marked field as required in `textarea` field you need to point one of the following checked functions (you can inherit `BxDolFormCheckerHelper` class and add own checker functions, you will need to point your custom class in Form Object `params` array):
+* **checker_func** - checker function, if you marked field as required in `textarea` field you need to point one of the following checker functions (you can inherit `BxDolFormCheckerHelper` class and add own checker functions, you will need to point your custom class in Form Object `params` array):
     * **Length** - check value length, additional params must contain `min` and/or `max` values for checking.
     * **Date** - check if date is entered correctly.
     * **DateTime** - check if datetime is entered correctly.
