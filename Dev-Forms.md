@@ -523,7 +523,7 @@ echo $oForm->getCode(); // display form
 
 SQL dump of required database data for above examples:
 
-```php
+```sql
 -- SQL dump of table with sample data:
 
 CREATE TABLE IF NOT EXISTS `sample_input_types` (
