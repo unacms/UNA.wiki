@@ -1,4 +1,4 @@
-**UNA** programming approaches will help everyone to write more secure and easy to read code when you developing modules.
+**UNA** programming approaches will help everyone to write more secure and easy to read code when you developing modules and modifications.
 
 You should write **clean**, **readable** code. It's recommended you follow the guidelines posted here. You should also keep structure in mind, and take advantage of extra white space to increase readability.
 
