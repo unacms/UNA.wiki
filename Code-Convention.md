@@ -315,16 +315,16 @@ For multi indented list use the following format:
 
 Code blocks must be enclosed in **@code** and **@endcode** tags.
 For example:
-
+```php
 	@code
 	echo "Hello World!"; 
 	@endcode
-
+```
 ## Sections
 
 Use **@sections** keyword for different sections in the documentation block.
 For example:
-
+```php
 	/**
 	 * My class
 	 *
@@ -341,13 +341,14 @@ For example:
 	 * - $iSenderId - user who performed an action with my content
 	 *
 	 */
-    
+``` 
 
 Standard sections are:
+```php
 * @section alerts Alerts:
 * @section acl Memberships/ACL:
 * @section example Example of usage:
-
+```
 ## Line breaks
 
 To make line break in documentation you need to insert double line break in the code.
@@ -376,17 +377,17 @@ This is ready documentation pages, so you can add page comment block somewhere i
 There are some predefined documentation pages where you can add content. For example "Objects" documentations page consists of references to all "Objects".
 
 This is an example on how to add content to "Objects" documentation page:
-
+```php
 	/** 
 	 * @page objects 
 	 * @section comments Comments
 	 * @ref BxDolCmts
 	 */
-
+```
 ## Functions commenting format
 
 make sure that functions/class methods comments have the following format:
-
+```php
 	/**
 	 * Description is here.
 	 * @param mixed $mixedData function data to process
@@ -395,7 +396,7 @@ make sure that functions/class methods comments have the following format:
 	 */
 	function sample ($mixedData, $iDataType) {
 	}
-
+```
 ## Classes commenting format
 
 Class comment must have description of general class functionality and the following sections, if they have place
