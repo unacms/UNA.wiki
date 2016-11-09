@@ -1,4 +1,4 @@
-We build great development environment to make development faster with better code quality. The best available tools allow us to make development more productive and collaborative.Here is an overview of the enhancements in the code and development environment to make **UNA** the better version ever released.
+We build great development environment to make development faster with better code quality. There are the best available tools allow us to make development more productive and collaborative. Here is an overview of the enhancements in the code and development environment to make **UNA** the better version ever released.
 
 **1. Code, tickets (now issues) and wiki was moved to [GitHub](https://github.com/)** 
 Now it is private repository, but after public announcement it will be open project. 
