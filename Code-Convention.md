@@ -247,7 +247,7 @@ It's encouraged you check your **(X)HTML** and CSS against the **W3C's** validat
 ## Files Header and Footer
 
 Make sure that every file has the following header:
-
+```php
 	<?php defined('BX_DOL') or die('hack attempt');
 	/**
 	 * Copyright (c) BoonEx Pty Limited - http://www.boonex.com/
@@ -256,11 +256,11 @@ Make sure that every file has the following header:
 	 * @defgroup    DolphinCore Dolphin Core
 	 * @{
 	 */
-
+```
 and the following footer (closing @defgroup definition):
-
+```php
 	/** @} */ 
-
+```
 **@defgroup** can vary depending on particular files, refer to the next section for more info.
 
 ## Grouping the files
