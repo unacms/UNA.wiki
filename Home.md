@@ -49,7 +49,7 @@
 - [[Pagination|Dev-Pagination]]
 - [[Uploaders|Dev-Uploaders]]
 - [[Storage|Dev-Storage]]
-- [[Auto-Generated Documentation|Dev-Autodoc]]
+- [[Auto generated documentation|http://ci.boonex.com/docs]]
 
 
 
