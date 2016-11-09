@@ -344,11 +344,11 @@ For example:
 ``` 
 
 Standard sections are:
-```php
+
 * @section alerts Alerts:
 * @section acl Memberships/ACL:
 * @section example Example of usage:
-```
+
 ## Line breaks
 
 To make line break in documentation you need to insert double line break in the code.
