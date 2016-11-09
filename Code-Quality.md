@@ -1,11 +1,9 @@
 We build great development environment to make development faster with better code quality. There are the best available tools allow us to make development more productive and collaborative. Also there is an overview of the enhancements in the code and development environment to make **UNA** the better version ever released.
 
 **1. Code, tickets (now issues) and wiki was moved to [GitHub](https://github.com/)**
-
 Now it is private repository, but after public announcement it will be open project. 
 
 **2. Automated unit tests**
-
 Code is automatically tested upon each new code push. However code coverage is low for now, but we will add more unit test in the future. Unit test are powered by [PHPUnit](https://phpunit.de/)
 
 **3. Automatic packaging**
