@@ -78,7 +78,7 @@
 - [Menus](https://www.boonex.com/n/dolphin-8-menus) transferred to [[Menus|Menus]]
 - [Pages](https://www.boonex.com/n/dolphin-8-pages) transferred to [[Pages|Dev-Pages]]
 - [Forms](https://www.boonex.com/n/dolphin-8-form) transferred to [[Forms|Dev-Forms]]
-- [Grids](https://www.boonex.com/n/dolphin-8-grid)
+- [Grids](https://www.boonex.com/n/dolphin-8-grid) transferred to [[Grids|Dev-Grids]]
 - [Paginate](https://www.boonex.com/n/dolphin-8-paginate) transferred to [[Pagination|Dev-Pagination]]
 - [Uploaders](https://www.boonex.com/n/dolphin-8-uploaders) transferred to [[Uploaders|Dev-Uploaders]]
 - [Storage](https://www.boonex.com/n/dolphin-8-storage-objects)
