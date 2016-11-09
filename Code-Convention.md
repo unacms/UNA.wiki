@@ -93,23 +93,23 @@ Given no strict data classification in PHP, all Variable Names must begin with a
 Following the first letter every word used in the **Variable Name** must begin with a capital letter.
 
 Example:
-						
+```php						
 			$sName = "Variable Value";
 			$iCnt = 0; $iCnt++;
 			$rMyFile = fopen ("myfile.txt", "r");
 			var $isWritable;
-
+```
 ## Function Declaration: Names and Formatting
 
 All Function Names should start with a lower case letter, and each word should begin with a capital letter. Curly braces used in the list of parameters must be given on a new line instead of following the brackets.
 
 Example:
-
+```php
 			function myFunction($iNumber, $sName)
 			{ 
 				//code is here
 			}
-
+```
 ## Language Structures Formatting
 Language structures such as **if ... else**, **for**, **foreach**, **while**, etc. must be presented in the following manner:
 * To provide better readability of the code, there should be a space between the name of the structure and the following parenthesis
@@ -119,18 +119,18 @@ Language structures such as **if ... else**, **for**, **foreach**, **while**, et
 * Open curly brace must be on the same line, and closing curly brace must be on the new line 
 
 Example:
-
+```php
 			foreach ($aNames as $sKey => $sVal) { 
 				//code here
 			}
-
+```
 switch construction
 * The above rules must be applied for the switch construction itself.
 * The inner case-statements should be indented with the tab.
 * The inner case code should also be distinguished with an additional tab. 
 
 Example:
-
+```php
 			switch ($iNumber) { 
 				case 1: //code here break;
 				case 2:
@@ -139,7 +139,7 @@ Example:
 				default:
 					//code here
 			}
-
+```
 ## Database Tables
 
 Tables used in the extensions must be named with the prefix (vendor and extension name).
@@ -181,7 +181,7 @@ It is better to call bx_process_output function as late as possible, just before
 ## HTML
 
 Your HTML should be written in a readable manner. You should use proper indentation for structure, like so:
-
+```html
 	<body>
 		<div id="header">
 			<div id="logo">
@@ -189,28 +189,28 @@ Your HTML should be written in a readable manner. You should use proper indentat
 			</div>
 		</div>
 	</body>
-
+```
 You should take advantage of the default class attributes as defined in the uni template. You should keep the use of custom classes and id attributes to a minimum.
 CSS
 
 Your CSS should also follow a set of standards, which ensures readable code. Blocks should be organized like so:
-
+```css
 	selector {
 		property: value;
 	}
-
+```
 The following should be noted about the above:
 
 * Each selector should be on its own line, with an empty line separating each.
 * Each property should be on its own line, with a single indentation. 
 
 You should also list properties alphabetically, like so:
-
+```css
 	selector {
 		background-color: #fff;
 		color: #333;
 	}
-
+```
 Vendor-specific properties (e.g., **-moz-border-radius**) should precede their generic counterpart.
 
 It's encouraged you check your **(X)HTML** and CSS against the **W3C's** validator services:
