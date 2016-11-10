@@ -13,6 +13,7 @@
 ## Getting Started
 - [[Requirements|Requirements]]
 - [[Installation|Installation]]
+- [[FAQ|FAQ]]
 
 ## Configuration
 - [[Studio Overview|Studio]]
