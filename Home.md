@@ -49,7 +49,7 @@
 - [[Pagination|Dev-Pagination]]
 - [[Uploaders|Dev-Uploaders]]
 - [[Storage|Dev-Storage]]
-- [[Auto generated documentation|http://ci.boonex.com/docs]]
+- [[Auto generated documentation|http://ci.una.io/docs/index.html]]
 
 
 
