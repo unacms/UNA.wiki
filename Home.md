@@ -84,4 +84,4 @@
 - [Uploaders](https://www.boonex.com/n/dolphin-8-uploaders) transferred to [[Uploaders|Dev-Uploaders]]
 - [Storage](https://www.boonex.com/n/dolphin-8-storage-objects) transferred to [[Storage|Dev-Storage]]
 - [[Auto generated documentation|http://ci.boonex.com/docs]]
-- [Security and code quality](https://www.boonex.com/n/security-and-code-quality-enhancements-in-dolphin)
+- [Security and code quality](https://www.boonex.com/n/security-and-code-quality-enhancements-in-dolphin) transferred to [[Code Quality|Code-Quality]]
