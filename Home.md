@@ -40,6 +40,7 @@
 - [[Creating a Module App|https://github.com/unaio/una-vendor-test/wiki]]
 - [[Creating a Language App|Creating-new-language-module]]
 - [[Creating an Integration App|Create-Instragration]]
+- [[Studio Apps|https://github.com/boonex/trident/wiki/How-to-work-with-Studio-Apps]]
 - [[Handling Date and Time|Date-time-handling]]
 - [[Images Transcoder|Images-Transcoder]]
 - [[Video Transcoder|Video-Transcoder]]
