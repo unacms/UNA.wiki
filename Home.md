@@ -9,6 +9,7 @@
 - [[Language Apps|Language-Apps]]
 - [[Integration Apps|Integration-Apps]]
 - [[Tailored Apps|Tailored-Apps]]
+- [[Hashtags|Hashtags]]
 
 ## Getting Started
 - [[Requirements|Requirements]]
