@@ -253,7 +253,7 @@ Make sure that every file has the following header:
 	 * Copyright (c) BoonEx Pty Limited - http://www.boonex.com/
 	 * CC-BY License - http://creativecommons.org/licenses/by/3.0/
 	 *
-	 * @defgroup    DolphinCore Dolphin Core
+	 * @defgroup    TridentCore Trident Core
 	 * @{
 	 */
 ```
@@ -269,26 +269,26 @@ Use the following groups and subgroups in header of every file:
 
 * for all files in /inc/ folder
 
-		@defgroup    DolphinCore Dolphin Core
+		@defgroup    TridentCore Trident Core
 
 * for all files in /templates/[base|tmpl_uni] folder
 
-		@defgroup    DolphinView Dolphin Core Representation classes
-		@ingroup     DolphinCore  
+		@defgroup    TridentView Trident Core Representation classes
+		@ingroup     TridentCore  
 
 * for all files in root - / folder only
 
-		@defgroup    DolphinEndUser Dolphin Core End User Pages 
-		@ingroup     DolphinCore  
+		@defgroup    TridentEndUser Trident Core End User Pages 
+		@ingroup     TridentCore  
 
 * for all files in /studio/ folder
 
-		@defgroup    DolphinStudio Dolphin Studio
+		@defgroup    TridentStudio Trident Studio
 
 * for all files in /modules/ folder
 
 		@defgroup    MyModule Full name of MyModule
-		@ingroup     DolphinModules  
+		@ingroup     TridentModules  
 
 ## Lists
 
