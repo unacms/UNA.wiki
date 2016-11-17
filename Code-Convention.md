@@ -253,7 +253,7 @@ Make sure that every file has the following header:
 	 * Copyright (c) BoonEx Pty Limited - http://www.boonex.com/
 	 * CC-BY License - http://creativecommons.org/licenses/by/3.0/
 	 *
-	 * @defgroup    TridentCore Trident Core
+	 * @defgroup    UnaCore Una Core
 	 * @{
 	 */
 ```
@@ -269,26 +269,26 @@ Use the following groups and subgroups in header of every file:
 
 * for all files in /inc/ folder
 
-		@defgroup    TridentCore Trident Core
+		@defgroup    UnaCore Una Core
 
 * for all files in /templates/[base|tmpl_uni] folder
 
-		@defgroup    TridentView Trident Core Representation classes
-		@ingroup     TridentCore  
+		@defgroup    UnaView Una Core Representation classes
+		@ingroup     UnaCore  
 
 * for all files in root - / folder only
 
-		@defgroup    TridentEndUser Trident Core End User Pages 
-		@ingroup     TridentCore  
+		@defgroup    UnaEndUser Una Core End User Pages 
+		@ingroup     UnaCore  
 
 * for all files in /studio/ folder
 
-		@defgroup    TridentStudio Trident Studio
+		@defgroup    UnaStudio Una Studio
 
 * for all files in /modules/ folder
 
 		@defgroup    MyModule Full name of MyModule
-		@ingroup     TridentModules  
+		@ingroup     UnaModules  
 
 ## Lists
 
