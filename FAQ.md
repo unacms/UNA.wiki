@@ -20,9 +20,9 @@ Copyright is showing when you hover mouse over copyright symbol in bottom right 
 ## 3. How to generate Google Maps API Key ?
 
 Go to https://console.developers.google.com/ and create new project, when new project is created (select it if it isn't selected automatically) go to  
-Credentials > Create Credentials > API Key  
+    Credentials > Create Credentials > API Key  
 Copy created API key and insert it in   
-Studio > Settings > General > Google Maps API Key
+    Studio > Settings > General > Google Maps API Key  
 Then go to Library and enable the following APIs:
 - Google Static Maps API
 - Google Places API Web Service
