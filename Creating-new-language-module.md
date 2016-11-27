@@ -50,4 +50,5 @@ By default UNA supports English and Russian languages. If you want to translate 
 8. When new version of UNA is released you need to update module and add/remove/change some language keys. The list of changed language keys can be found in English module update files, also you can also use it as a template to create own language module update. For example the here is [the list of changes from 9.0.0 to 9.0.1 for English language](https://github.com/unaio/una/blob/master/modules/boonex/english/updates/9.0.0_9.0.1/install/langs/en.xml).
 
 9. Packaging module:   
-`/path/to/phing package_module -Dvendor=your_vendor_folder_name -Dmodule=your_module_folder_name`
+`/path/to/phing package_module -Dvendor=your_vendor_folder_name -Dmodule=your_module_folder_name`   
+ZIP file for the module will appear in `/packages/` folder in your UNA root directory.
