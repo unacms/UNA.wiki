@@ -7,7 +7,7 @@ By default UNA has Payment App with PayPal and Stripe integrations in it. This A
 
 ## Configuring PayPal:
 Open the PayPal slider and take a look at the form parts:
-* **Mode.** You may use PayPal in 2 modes (_live _and _test_). If you want to test payments on your site before going live you need to select _test_ mode and enter your sandbox email address in the last field of the form (**Sandbox**). If you are ready to go live, select _live_ mode. In this mode sandbox email is not needed.
+* **Mode.** You may use PayPal in 2 modes (_live_ and _test_). If you want to test payments on your site before going live you need to select _test_ mode and enter your sandbox email address in the last field of the form (**Sandbox**). If you are ready to go live, select _live_ mode. In this mode sandbox email is not needed.
 * **Business**. You need to specify your PayPal email address here.
 * **Process type**. You may use one of three types here. They are _Direct_, _PDT_ and _IPN_. The easiest way is to use _Direct_ mode. In this mode you don't need to do any changes in your PayPal account. The second one is _PDT_. If you want to use it, you need to enable PDT in your PayPal account and get a token there. Then you need to put it in the **Identity token** field. This method is more secure then the _Direct_ one. The last one is _IPN_ mode. In this mode you need to configure your PayPal account too. Use URL like the following http://www.your_domain.com/[path_to_una]/m/payment/finalize_checkout/paypal/[number] as notification URL in your PayPal. You may find necessary URL in **Data return URL** field. In this mode PayPal will notify UNA script about processed payment automatically when the payment was completed. It's useful when you have a lot of payments with eCheck or pending payments which are not processed immediately.
 * Check **Active** checkbox and save the form. Now you should be able to accept payments via PayPal.
@@ -15,7 +15,7 @@ Open the PayPal slider and take a look at the form parts:
 
 ## Configuring Stripe:
 Open the Stripe slider and take a look at the form parts:
-* **Mode.** You may use Stripe in 2 modes (_live _and _test_). If you want to test payments on your site before going live you need to select _test_ mode and enter your Public and Secret test keys in **Public Key (test)** and **Secret Key (test)** fields accordingly. If you are ready to go live, select _live_ mode and fill in **Public Key (live)** and **Secret Key (live)** fields. In this mode test keys are not needed.
+* **Mode.** You may use Stripe in 2 modes (_live_ and _test_). If you want to test payments on your site before going live you need to select _test_ mode and enter your Public and Secret test keys in **Public Key (test)** and **Secret Key (test)** fields accordingly. If you are ready to go live, select _live_ mode and fill in **Public Key (live)** and **Secret Key (live)** fields. In this mode test keys are not needed.
 * Check **Enable amount checking** checkbox if you don't plan to change payments, subscriptions or use coupons, discounts directly via your Stripe account.
 * Check **Enable SSL** checkbox if your site has SSL certificate. It's recommended to use SSL to reduce the number of rejected payments.
 * Check **Active** checkbox and save the form. Now you should be able to accept payments via Stripe.
