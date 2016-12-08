@@ -26,6 +26,7 @@
 - [[Navigation|Navigation-Builder]]
 - [[Permissions|Permissions-Builder]]
 - [[Dashboard|Dashboard]]
+- [Payments](https://github.com/unaio/una/wiki/Payments)
 
 ## Administration
 - [[Accounts|Accounts]]
