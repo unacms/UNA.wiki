@@ -23,3 +23,11 @@ Go to https://console.developers.google.com/ and create new project, when new pr
 - Google Maps JavaScript API
 - Google Static Maps API
 - Google Places API Web Service
+
+## 4. How to manually reset the password ?
+
+Run the following SQL query:
+```sql
+UPDATE  `sys_accounts` SET  `password` = SHA1(CONCAT(MD5('new_password'), `salt`)) WHERE `email` =  'account@email.here' LIMIT 1;
+```
+Replace **account@email.here** with account's email you want to change the password for, and **new_password** with new password.
