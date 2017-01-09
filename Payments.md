@@ -23,3 +23,21 @@ Open the Stripe slider and take a look at the form parts:
 * Check **Active** checkbox and save the form. Now you should be able to accept payments via Stripe.
 
 **Note.** Stripe integration allows to accept both Single Time and Subscription payments.
+
+## Configuring Stripe Connect:
+Stripe Connect is needed to connect platform (site author's) Stripe account with Stripe accounts of site members. It's needed if site author wants to organize Market (using, for example, the default UNA Market app) on his site and take comissions from Market sellers. In this case the system should be configured from both ends: as site author, as common Marker seller.
+* **As site author**. 
+1. First of all you need to install Payments and Stripe Connect apps via Studio -> Apps Market. 
+2. When the App was installed you need to find Stripe Connect App in the Studio home page and open it. Now you need to configure necessary settings:
++ **Mode**. You may use Stripe Connect in 2 modes (_live_ and _test_). If you want to test payments on your site before going live you need to select _test_ mode and enter your Client ID, Public and Secret test keys in **Client ID (test)**, **Public Key (test)** and **Secret Key (test)** fields accordingly. If you are ready to go live, select _live_ mode and fill in  **Client ID (live)**, **Public Key (live)** and **Secret Key (live)** fields. In this mode test keys are not needed.
+Client ID can be found in your Stripe account -> Account settings popup -> Connect tab. Development client ID is needed for _test_ mode, Production is for _live_ one. Also you may see Redirect URLs fields just after Client ID. You need to enter Redirect URL which can be found in Studio -> Stripe Connect -> Settings page -> Redirect URL field.
+Public and Secret keys for _live_ and _test_ modes can be found in Stripe account -> Account settings popup -> API Keys tab.
++ **Scope**. This setting should be set to _Read Write_.
++ **One-time payments processing mode** and **Subscription payments processing mode**. There are two ways of payments processing: Process the payment directly on the connected account (__Direct__) or Process the payment on the platform’s account, and then transfer necessary funds to dependent account (__Platform__). With the first approach, the connected account is responsible for the fees, refunds, and chargebacks. The payment itself will appear as a charge in the connected account. The second approach provides much more customizability but makes the platform account responsible for the fees, refunds, and chargebacks. The payment appears as a charge in the platform account, along with a transfer from the platform account to the connected account. Currently __Platform__ processing type is available for One-time payments only.
++ **One-time fee**. It can have a fixed value in cents (use just a number) or a percentage (use a number with % sign).
++ **Subscription fee**. It can have a percentage only (use a number with % sign).
+* **As Market seller**. 
+1. First of all you need to go to Dashboard page and find 'Stripe Connect' block. 
+2. Click with 'Connect' button. It will requre you to login into your Stripe account and confirm the connection. 
+3. Return to Dashboard page -> 'Stripe Connect' block. You should see Public and Secret keys generated for you during connection creation. Now you need to enter them in Stripe settings (Account popup -> Orders -> Settings). You may read more about it in 'Configuring Stripe' section above. 
+**Note**. If Stripe Connect is set to __test__ mode then test Public and Secret keys will be generated during the connection. Before going life you need to close all test connections, which can be done via Studio -> Stripe Connect -> Accounts page.
