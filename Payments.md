@@ -25,7 +25,7 @@ Open the Stripe slider and take a look at the form parts:
 **Note.** Stripe integration allows to accept both Single Time and Subscription payments.
 
 ## Configuring Stripe Connect:
-Stripe Connect is used to connect platform (site author's) Stripe account with Stripe accounts of site members. It's needed if site author wants to organize Market (using, for example, the default UNA Market app) on his site and take comissions from Market sellers. In this case the system should be configured from both ends: **as site author** and **as common Marker seller**.  
+Stripe Connect is used to connect platform (site author's) Stripe account with Stripe accounts of site members. It's needed if site author wants to organize Market (using, for example, the default UNA Market app) on his site and take comissions from Market sellers. In this case the system should be configured from both ends: **as site author** and **as Marker seller**.  
 * **As site author**. 
     1. First of all you need to install Payments and Stripe Connect apps via Studio -> Apps Market. 
     2. When the apps were installed you need to find Stripe Connect app in the Studio home page and open it. Now you need to configure necessary settings:
