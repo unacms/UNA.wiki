@@ -21,6 +21,7 @@ Copyright is showing when you hover mouse over copyright symbol in bottom right 
 
 Go to https://console.developers.google.com/ and create new project, when new project is created (select it if it isn't selected automatically) go to Credentials > Create Credentials > API Key, copy created API key and insert it in UNA Studio > Settings > General > Google Maps API Key, then go to Library and enable the following APIs:
 - Google Maps JavaScript API
+- Google Maps Geocoding API
 - Google Static Maps API
 - Google Places API Web Service
 
