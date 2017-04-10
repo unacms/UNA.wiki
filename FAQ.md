@@ -43,3 +43,14 @@ UPDATE  `sys_accounts` SET  `role` = 3 WHERE `email` =  'just-joined@email-addre
 Then continue to create a profile.  
 As the result you will have an Operator account with access to the Studio and Administrator profile with admin right on the site.
 
+
+## 6. How to change cover images ?
+
+Default cover image on all pages can be changed in:
+`Studio > Designer > Cover`
+
+Images on individual pages can be changes in Pages Builder:
+`Studio > Pages > select desired page > Settings > Cover`
+
+But some pages override any of these images, for example Profile page, if cover is uploaded by user.
+
