@@ -32,3 +32,14 @@ Run the following SQL query:
 UPDATE  `sys_accounts` SET  `password` = SHA1(CONCAT(MD5('new_password'), `salt`)) WHERE `email` =  'account@email.here' LIMIT 1;
 ```
 Replace **account@email.here** with account's email you want to change the password for, and **new_password** with new password.
+
+## 5. How to manually create an Operator ?
+
+Join as new member, when joining create only account, without profile creation.  
+Then run the following SQL query to make joined account an Operator:
+```sql
+UPDATE  `sys_accounts` SET  `role` = 3 WHERE `email` =  'just-joined@email-address.here' LIMIT 1;
+```
+Then continue to create a profile.  
+As the result you will have an Operator account and Administrator profile.
+
