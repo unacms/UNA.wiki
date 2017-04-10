@@ -46,11 +46,11 @@ As the result you will have an Operator account with access to the Studio and Ad
 
 ## 6. How to change cover images ?
 
-Default cover image on all pages can be changed in:
-`Studio > Designer > Cover`
+Default cover image on all pages can be changed in:  
+`Studio > Designer > Cover`  
 
-Images on individual pages can be changes in Pages Builder:
-`Studio > Pages > select desired page > Settings > Cover`
+Images on individual pages can be changes in Pages Builder:  
+`Studio > Pages > select desired page > Settings > Cover`  
 
 But some pages override any of these images, for example Profile page, if cover is uploaded by user.
 
