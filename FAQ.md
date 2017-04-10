@@ -41,5 +41,5 @@ Then run the following SQL query to make joined account an Operator:
 UPDATE  `sys_accounts` SET  `role` = 3 WHERE `email` =  'just-joined@email-address.here' LIMIT 1;
 ```
 Then continue to create a profile.  
-As the result you will have an Operator account and Administrator profile.
+As the result you will have an Operator account with access to the Studio and Administrator profile with admin right on the site.
 
