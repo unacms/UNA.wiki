@@ -7,7 +7,6 @@
 - [[Premium Apps|Premium-Apps]]
 - [[Template Apps|Template-Apps]]
 - [[Language Apps|Language-Apps]]
-- [[Integration Apps|Integration-Apps]]
 - [[Tailored Apps|Tailored-Apps]]
 - [[Hashtags|Hashtags]]
 
@@ -32,6 +31,9 @@
 - [[Accounts|Accounts]]
 - [[Profiles|User-Profiles]]
 - [[Content|Content-management-(Administration-Moderation)]]
+
+## Integration Apps
+- [[Snipcart|Snipcart]]
 
 ## Development
 - [[Code Convention|Code-Convention]]
