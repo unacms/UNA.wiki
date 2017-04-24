@@ -34,6 +34,7 @@
 
 ## Integration Apps
 - [[Snipcart|Snipcart]]
+- [[Shopify|Shopify]]
 
 ## Development
 - [[Code Convention|Code-Convention]]
