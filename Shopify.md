@@ -20,4 +20,5 @@ As we mentioned above main product's info is stored in Shopify, therefore you ne
 1. From your Shopify admin, click Products. 
 2. Click the name of a product which you want to get ID for.
 3. Inspect the page URL. The product ID will be at the end of the URL. For example, in the URL https://your-store.myshopify.com/admin/products/12345, the product ID is 12345.
+
 Use this ID in 'Product ID' field registering the product in UNA ('Plus' menu -> New Goods). Also 'New Goods' form in UNA has a madatory field 'Title'. It's recommended to use the same title which you have for this product in your Shopify Store to avoid buyers' misunderstanding. The other fields in the form are needed for goods browsing in UNA and can be set in any way you want.
