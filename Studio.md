@@ -34,6 +34,6 @@ To uninstall, click the “Manage” icon in launcher (the crossed-arrows one) t
 
 Since  **only inactive Apps can be uninstalled**, you have 3-stage protection from accidental damage. 
 
-##Downloading, installing and other things
+## Downloading, installing and other things
 
 Downloading and installing is done through “Apps” app, which connects directly to UNA.io Market. 
