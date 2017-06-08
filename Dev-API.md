@@ -22,9 +22,22 @@ Sample call to get the token:
 ```
 curl http://example.com/path-to-una/m/oauth2/token -d 'grant_type=password&username=user@example.com&password=pwd&client_id=aefygahcgw'
 ```
-The result should be like this:
+The success result should be like this:
 ```
-{"access_token":"cdd7056d0adafa9ead87526ca22367c6b0df8273","expires_in":3600,"token_type":"Bearer","scope":"basic","refresh_token":"c3d7f6f4b7cc640214ae0cba2b194872c3089f1c"}
+{  
+   "access_token":"cdd7056d0adafa9ead87526ca22367c6b0df8273",
+   "expires_in":3600,
+   "token_type":"Bearer",
+   "scope":"basic",
+   "refresh_token":"c3d7f6f4b7cc640214ae0cba2b194872c3089f1c"
+}
+```
+In case of error there is the following format:
+```
+{  
+   "error":"invalid_grant",
+   "error_description":"Invalid username and password combination"
+}
 ```
 
 ## Endpoints
