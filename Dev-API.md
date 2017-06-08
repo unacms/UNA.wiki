@@ -92,7 +92,7 @@ There is sample API call to `me` endpoint, access token given in OAuth2 login sh
 curl http://example.com/path-to-una/m/oauth2/api/me  -H "Authorization: Bearer 9802c4a34e1535d8c3b721604ee0e7fb04116c49"
 ```
 
-Output is always in JSON format, in this case it should look like this:
+Output is always in JSON format, upon successful call it should look like this:
 ```
 {  
     "id":"123",
@@ -103,6 +103,13 @@ Output is always in JSON format, in this case it should look like this:
     "profile_display_name":"Test",
     "profile_link":"http:\/\/example.com\/path-to-una\/page\/view-organization-profile?id=12",
     "picture":"http:\/\/example.com\/path-to-una\/image_transcoder.php?o=bx_organizations_picture&h=36&dpx=1&t=1496247306"
+}
+```
+In case of error, the output will be like this:
+```
+{  
+   "error":"invalid_token",
+   "error_description":"The access token provided is invalid"
 }
 ```
 
