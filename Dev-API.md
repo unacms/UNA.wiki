@@ -29,6 +29,8 @@ The result should be like this:
 
 ## Endpoints
 
+All requests to the URIs specified below must be HTTP GET, unless different method is specified.
+
 ### `/m/oauth2/me`
 
 Provides information about current profile. 
