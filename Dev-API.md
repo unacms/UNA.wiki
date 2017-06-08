@@ -40,6 +40,19 @@ In case of error there is the following format:
 }
 ```
 
+## API calls format
+
+To perform calls to the API valid 'Bearer' token must be provided in each call in Authorization HTTP header, for example:
+```
+Authorization: Bearer a816d3c9357c6b58529d4a5423d948b7a6640f02
+``` 
+
+Output is always in JSON format. 
+
+In case of success there is different output according to the method description.
+
+In case of error there is JSON associative array with `error` and `error_description` keys.
+
 ## Endpoints
 
 All requests to the URIs specified below must be HTTP GET, unless different method is specified.
