@@ -54,9 +54,11 @@ Images on individual pages can be changes in Pages Builder:
 
 But some pages override any of these images, for example Profile page, if cover is uploaded by user.
 
-## 6. How to add custom meta-tag (for example to confirm site ownership in different services) to HEAD section of all pages ?
+## 6. How to add custom meta-tag to HEAD section of all pages ?
 
-Go to: 
+It maybe needed to confirm site ownership in different services, like Google, Pinterest, etc.
+
+Go to:  
 `Studio > Designer > Injections`
 
 Paste your meta-tag in `<HEAD> injection` field, then press "Submit"
