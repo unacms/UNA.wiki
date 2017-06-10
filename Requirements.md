@@ -1,9 +1,7 @@
 - PHP 5.4
     - **allow_url_fopen** must be on
     - **allow_url_include** must be off
-    - **register_globals** must be off
     - **short_open_tag** must be on
-    - **safe_mode** must be off
     - **memory_limit** >= 128Mb
     - **disable_functions** shouldn't contain shell_exec,eval,assert,phpinfo,getenv,ini_set,mail,fsockopen,chmod,parse_ini_file
     - **curl, gd, mbstring, json, fileinfo, zip, openssl, exif** modulest must be enabled
