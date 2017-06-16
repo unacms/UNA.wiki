@@ -29,10 +29,10 @@ Get the token for future communication with private API.
 
 **Request params:**
 
-- grant_type: for API it's better to use 'password' grant type
-- username: login email 
-- password: login password 
-- client_id: client ID from `bx_oauth_clients` table
+- `grant_type` - for API it's better to use 'password' grant type
+- `username` - login email 
+- `password` - login password 
+- `client_id` - client ID from `bx_oauth_clients` table
 
 **Response (success):**
 ```
@@ -61,7 +61,32 @@ Response is always in JSON format.
 
 Provides information about current profile. 
 
-This endpoint doesn't have any arguments.
+**Request header:**
+```
+Authorization: Bearer 9802c4a34e1535d8c3b721604ee0e7fb04116c49
+```
+
+**Response (success):**
+```
+{  
+    "id":"123",
+    "type":"bx_organizations",
+    "email":"test@example.com",
+    "role":"1",
+    "name":"Test",
+    "profile_display_name":"Test",
+    "profile_link":"http:\/\/example.com\/path-to-una\/page\/view-organization-profile?id=12",
+    "picture":"http:\/\/example.com\/path-to-una\/image_transcoder.php?o=bx_organizations_picture&h=36&dpx=1&t=1496247306"
+}
+```
+
+**Response (error):**
+```
+{  
+   "error":"short error description here",
+   "error_description":"long error description here"
+}
+```
 
 ### `/m/oauth2/user` (GET) - 'basic' grant type
 
@@ -97,34 +122,6 @@ Output for service calls is always JSON array with the following keys:
 - `module` - module name
 - `method` - method name
 - `data` - method output
-
-## Sample usage
-
-There is sample API call to `me` endpoint, access token given in OAuth2 login should be used. 
-```
-curl http://example.com/path-to-una/m/oauth2/api/me  -H "Authorization: Bearer 9802c4a34e1535d8c3b721604ee0e7fb04116c49"
-```
-
-Output is always in JSON format, upon successful call it should look like this:
-```
-{  
-    "id":"123",
-    "type":"bx_organizations",
-    "email":"test@example.com",
-    "role":"1",
-    "name":"Test",
-    "profile_display_name":"Test",
-    "profile_link":"http:\/\/example.com\/path-to-una\/page\/view-organization-profile?id=12",
-    "picture":"http:\/\/example.com\/path-to-una\/image_transcoder.php?o=bx_organizations_picture&h=36&dpx=1&t=1496247306"
-}
-```
-In case of error, the output will be like this:
-```
-{  
-   "error":"invalid_token",
-   "error_description":"The access token provided is invalid"
-}
-```
 
 ## List of service functions 
 
