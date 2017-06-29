@@ -29,7 +29,6 @@
 
 ## Administration
 - [[Accounts|Accounts]]
-- [[Profiles|User-Profiles]]
 - [[Content|Content-management-(Administration-Moderation)]]
 
 ## Integration Apps
@@ -42,6 +41,7 @@
 - [[Security|Dev-Security]]
 - [[Architechture|Architecture]]
 - [[Directories|Directories-structure]]
+- [[Profiles structure|User-Profiles]]
 - [[Creating a Module App|https://github.com/unaio/una-vendor-test/wiki]]
 - [[Creating a Language App|Creating-new-language-module]]
 - [[Creating an Integration App|Create-Instragration]]
