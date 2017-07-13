@@ -12,7 +12,7 @@ Upload the downloaded and unpacked UNA folder to your hosting server. You would 
  
 NOTE: _If you want to install your site to a subfolder (i.e. mysite.com/community), create a subfolder in “public_html” and copy files to it._
  
-NOTE: _Don’t just copy the UNA folder itself. Open it on your computer and copy the folder contents - all the files and folders inside of it to your hosting server. _
+NOTE: _Don’t just copy the UNA folder itself. Open it on your computer and copy the folder contents - all the files and folders inside of it to your hosting server._
  
 NOTE: _Pay attention to .htaccess file, it maybe hidden on *nix systems and in some FTP clients._
  
