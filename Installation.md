@@ -1,8 +1,8 @@
-##STEP 1 - Download
+## STEP 1 - Download
  
-Download the latest UNA package “.zip” archive and unzip the package, unless your computer does that automatically.
+[Download the latest UNA package “.zip” archive](https://una.io/page/download-product?id=86) and unzip the package, unless your computer does that automatically.
  
-##STEP 2 - Upload to Hosting Server
+## STEP 2 - Upload to Hosting Server
  
 Upload the downloaded and unpacked UNA folder to your hosting server. You would need to use an “ftp client” software (like, say, Transmit, Cyberduck, WinSCP or FileZilla) to upload files via FTP. If you don’t know your hosting server address, username and password, ask your hosting provider customer support. 
  
@@ -48,7 +48,7 @@ Go back to your web-browser with Installation page and click “Refresh” butto
  
 Click “Submit” button to finalise installation. 
  
-##STEP 4 - Finish
+## STEP 4 - Finish
  
 1. After installation, you will be asked to setup a **cron jobs** command. This is required for your site to be able to do some periodic actions. Copy the command and add it to the cron jobs. You can send the code from the final step of installation to your hosting provider and request it to be added to your site’s cron jobs.
  
