@@ -15,6 +15,8 @@ NOTE: _If you want to install your site to a subfolder (i.e. mysite.com/communit
 NOTE: _Don’t just copy the UNA folder itself. Open it on your computer and copy the folder contents - all the files and folders inside of it to your hosting server._
  
 NOTE: _Pay attention to .htaccess file, it maybe hidden on *nix systems and in some FTP clients._
+
+NOTE: _[Rewrite rules for Nginx web-server](https://una.io/page/view-discussion?id=133)._
  
 ## STEP 3 - Install 
  
