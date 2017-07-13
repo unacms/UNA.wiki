@@ -1,3 +1,5 @@
+There is [UNA Cloud](https://una.io/page/hosting) which allow to start UNA in a few minutes, you you can proceed with the manual installation on your own hosting:
+
 ## STEP 1 - Download
  
 [Download the latest UNA package “.zip” archive](https://una.io/page/download-product?id=86) and unzip the package, unless your computer does that automatically.
