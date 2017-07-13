@@ -44,7 +44,7 @@ Go back to your web-browser with Installation page and click “Refresh” butto
  
 **SITE INFO**. Choose your preferred site name, “no-reply” email address and admin details. Make sure to remember admin password and make it difficult to guess.
  
-**KEY AND SECRET**. These numbers are required for UNA to check software version updates, buy and download Apps and check licenses. Just click [https://una.io/page/kands-manage](get UNA Key And Secret) link to get the numbers via your registered UNA account. You can create an account at https://una.io website.
+**KEY AND SECRET**. These numbers are required for UNA to check software version updates, buy and download Apps and check licenses. Just click [get UNA Key And Secret](https://una.io/page/kands-manage) link to get the numbers via your registered UNA account. You can create an account at https://una.io website.
 
 **MODULES**. Finally, some modules, such as Templates and Languages ask which language and template would you like to install by default. You can add more and change them later as well.
  
