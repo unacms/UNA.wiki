@@ -1,4 +1,4 @@
-- PHP 5.4
+- PHP 5.5
     - **allow_url_fopen** must be on
     - **allow_url_include** must be off
     - **short_open_tag** must be on
