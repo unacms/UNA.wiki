@@ -32,6 +32,8 @@ All non-system Apps may be uninstalled. **Be very careful when uninstalling, sin
 
 To uninstall, click the “Manage” icon in launcher (the crossed-arrows one) to trigger the reorder mode. In this mode all inactive Apps that can be uninstalled would have an “uninstall” icon (cross) next to them. Click it, confirm, say “bye bye”. 
 
+[[/images/studio-launcher-module-uninstall.jpg|alt=UNA Studio modules uninstall]]
+
 Since  **only inactive Apps can be uninstalled**, you have 3-stage protection from accidental damage. 
 
 ## Downloading, installing and other things
