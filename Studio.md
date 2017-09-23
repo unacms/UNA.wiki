@@ -24,6 +24,8 @@ Most apps can be deactivated. This is really helpful when you need to temporaril
 
 Apps that can be deactivated would have an “Active” switch in their settings menu. 
 
+[[/images/studio-laucher-active-switcher.jpg|alt=UNA Studio module deactivating]]
+
 When deactivated, Apps are greyed-out in Launcher and their functionality is hidden from the site. App management functionality would also disappear, but the option to Activate and Favorite the app would remain accessible. 
 
 ## Uninstalling
