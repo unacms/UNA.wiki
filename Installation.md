@@ -1,8 +1,10 @@
-##STEP 1 - Download
+There is [UNA Cloud](https://una.io/page/hosting) which allow to start UNA in a few minutes, you you can proceed with the manual installation on your own hosting:
+
+## STEP 1 - Download
  
-Download the latest UNA package “.zip” archive and unzip the package, unless your computer does that automatically.
+[Download the latest UNA package “.zip” archive](https://una.io/page/download-product?id=86) and unzip the package, unless your computer does that automatically.
  
-##STEP 2 - Upload to Hosting Server
+## STEP 2 - Upload to Hosting Server
  
 Upload the downloaded and unpacked UNA folder to your hosting server. You would need to use an “ftp client” software (like, say, Transmit, Cyberduck, WinSCP or FileZilla) to upload files via FTP. If you don’t know your hosting server address, username and password, ask your hosting provider customer support. 
  
@@ -12,9 +14,11 @@ Upload the downloaded and unpacked UNA folder to your hosting server. You would 
  
 NOTE: _If you want to install your site to a subfolder (i.e. mysite.com/community), create a subfolder in “public_html” and copy files to it._
  
-NOTE: _Don’t just copy the UNA folder itself. Open it on your computer and copy the folder contents - all the files and folders inside of it to your hosting server. _
+NOTE: _Don’t just copy the UNA folder itself. Open it on your computer and copy the folder contents - all the files and folders inside of it to your hosting server._
  
 NOTE: _Pay attention to .htaccess file, it maybe hidden on *nix systems and in some FTP clients._
+
+NOTE: _[Rewrite rules for Nginx web-server](https://una.io/page/view-discussion?id=133)._
  
 ## STEP 3 - Install 
  
@@ -42,13 +46,13 @@ Go back to your web-browser with Installation page and click “Refresh” butto
  
 **SITE INFO**. Choose your preferred site name, “no-reply” email address and admin details. Make sure to remember admin password and make it difficult to guess.
  
-**KEY AND SECRET**. These numbers are required for UNA to check software version updates, buy and download Apps and check licenses. Just click “Get UNA Key And Secret” link to get the numbers via your registered UNA account. You can create an account at https://una.io website.
+**KEY AND SECRET**. These numbers are required for UNA to check software version updates, buy and download Apps and check licenses. Just click [get UNA Key And Secret](https://una.io/page/kands-manage) link to get the numbers via your registered UNA account. You can create an account at https://una.io website.
 
 **MODULES**. Finally, some modules, such as Templates and Languages ask which language and template would you like to install by default. You can add more and change them later as well.
  
 Click “Submit” button to finalise installation. 
  
-##STEP 4 - Finish
+## STEP 4 - Finish
  
 1. After installation, you will be asked to setup a **cron jobs** command. This is required for your site to be able to do some periodic actions. Copy the command and add it to the cron jobs. You can send the code from the final step of installation to your hosting provider and request it to be added to your site’s cron jobs.
  

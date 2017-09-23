@@ -36,7 +36,7 @@ By default UNA supports English and Russian languages. If you want to translate 
 7. It's recommended to translate from English, to do it go to `modules/vendor/french/data/langs/` folder, then:
     - in `system` folder: remove 'ru.xml' file, 
     - in `system` folder: copy `modules/boonex/english/data/langs/system/en.xml` file from English
-    - in `system` folder: then rename it from `en.xml` to 'fr.xml'
+    - in `system` folder: then rename it from `en.xml` to `fr.xml`
     - in `system` folder: edit `fr.xml` by changing the header:
 
         `<resources name="fr" flag="fr" title="French">`

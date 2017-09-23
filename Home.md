@@ -29,7 +29,6 @@
 
 ## Administration
 - [[Accounts|Accounts]]
-- [[Profiles|User-Profiles]]
 - [[Content|Content-management-(Administration-Moderation)]]
 
 ## Integration Apps
@@ -42,7 +41,9 @@
 - [[Security|Dev-Security]]
 - [[Architechture|Architecture]]
 - [[Directories|Directories-structure]]
+- [[Profiles structure|User-Profiles]]
 - [[Creating a Module App|https://github.com/unaio/una-vendor-test/wiki]]
+- [[Creating a Template App|https://github.com/unaio/una-vendor-template]]
 - [[Creating a Language App|Creating-new-language-module]]
 - [[Creating an Integration App|Create-Instragration]]
 - [[Studio Apps|https://github.com/boonex/trident/wiki/How-to-work-with-Studio-Apps]]
@@ -56,4 +57,5 @@
 - [[Pagination|Dev-Pagination]]
 - [[Uploaders|Dev-Uploaders]]
 - [[Storage|Dev-Storage]]
+- [[API|Dev-API]]
 - [[Auto generated documentation|http://ci.una.io/docs/index.html]]
