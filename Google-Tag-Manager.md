@@ -4,6 +4,16 @@ The only configuration in UNA is just "Google Tag Manager Container ID", all oth
 
 Refer to [Google Tag Manager user's guide](https://support.google.com/tagmanager/#topic=3441530) for complete setup guide.
 
+## Basic Google Analytics tracking setup
+
+- [Create Google Tag Manager account and Web container](https://tagmanager.google.com/?hl=en)
+    [[/images/gtm-01-create-account.png|alt=Create Google Tag Manager account and container]]
+- Skip "Install Google Tag Manager" instructions and just install "Google Tag Manager" module in UNA
+    [[/images/gtm-01-install-module.png|alt=Install UNA GTM module]]
+- Get your Google Tag Manager ID and insert it in your UNA Studio > Google Tag Manager > Settings
+    [[/images/gtm-03-get-id.png|alt=]]
+- Follow [this guide on how to add Google Analytics to Google Tag Manager](https://support.google.com/analytics/answer/6163791?hl=en).
+
 ## Custom events and variables
 
 Data layer variables which are passes on each page:
