@@ -1,1 +1,1 @@
-ئئ
+By default English and Russian languages are available.
