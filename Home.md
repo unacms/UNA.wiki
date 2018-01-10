@@ -39,6 +39,7 @@
 ## Development
 - [[Code Convention|Code-Convention]]
 - [[Code Quality|Code-Quality]]
+- [[Common Mistakes|Common-Mistakes]]
 - [[Security|Dev-Security]]
 - [[Architechture|Architecture]]
 - [[Directories|Directories-structure]]
