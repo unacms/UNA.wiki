@@ -22,3 +22,5 @@
 11) Be careful with grid objects, it can be accessed directly, so it's important to set correct `visible_for_levels` field in `sys_objects_grid` table.
 
 12) Make sure that the sum of widths of fields in `sys_grid_fields` table is 100%
+
+13) Write descriptive comment for every `service*` method, example of comments for `service*` methods can be seen in `BxEventsModule.php` file in Events module.
