@@ -34,5 +34,5 @@
 
 13) Write descriptive comment for every `service*` method, example of comments for `service*` methods can be seen in `BxEventsModule.php` file in Events module.
 
-14) If you use some of **Base** classes for your module, make sure that all classes are derived from the same base module, if there is no reason to do it otherwise.
+14) If you use some of **Base** classes for your module, make sure that all classes are derived from the classes of the same base module, if there is no reason to do it otherwise.
 
