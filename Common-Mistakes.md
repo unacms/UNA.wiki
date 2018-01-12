@@ -1,8 +1,11 @@
-During wring the code always keep in mind the following things:
+**During wring the code always keep in mind the following things:**
 - this is Open Source product and the code is visible to anyone, we have to always show quality, readable, consistent code. In the future your code can be used for copy&paste, and be the base for other modules.
 - check if your code have unused parts, so it will not confuse other developers.
 - make sure that the code is executed the most effective way, since UNA can be used for heavy loaded sites.
-- don't write duplicate code
+- don't write duplicate code, because in this case it will be difficult to change and support such code in the future
+- code must work in different server environments, such as different OS(Windows, Linux, etc) and Web-servers (Apache, Nginx), some PHP modules maybe disabled or even can't be added
+
+### Common mistakes:
 
 1) Every commit must be atomic and include short description of the committed code and number of issue in the repository in the form of #123
 
@@ -30,3 +33,6 @@ During wring the code always keep in mind the following things:
 12) Make sure that the sum of widths of fields in `sys_grid_fields` table is 100%
 
 13) Write descriptive comment for every `service*` method, example of comments for `service*` methods can be seen in `BxEventsModule.php` file in Events module.
+
+14) If you use some of **Base** classes for your module, make sure that all classes are derived from the same base module, if there is no reason to do it otherwise.
+
