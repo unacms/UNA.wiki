@@ -1,6 +1,6 @@
 **During wring the code always keep in mind the following things:**
 - this is Open Source product and the code is visible to anyone, we have to always show quality, readable, consistent code. In the future your code can be used for copy&paste, and be the base for other modules.
-- check if your code have unused parts, so it will not confuse other developers.
+- check if your code have no unused parts, so it will not confuse other developers.
 - make sure that the code is executed the most effective way, since UNA can be used for heavy loaded sites.
 - don't write duplicate code, because in this case it will be difficult to change and support such code in the future
 - code must work in different server environments, such as different OS(Windows, Linux, etc) and Web-servers (Apache, Nginx), some PHP modules maybe disabled or even can't be added
