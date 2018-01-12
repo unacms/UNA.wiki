@@ -1,3 +1,9 @@
+During wring the code always keep in mind the following things:
+- this is Open Source product and the code is visible to anyone, we have to always show quality, readable, consistent code. In the future your code can be used for copy&paste, and be the base for other modules.
+- check if your code have unused parts, so it will not confuse other developers.
+- make sure that the code is executed the most effective way, since UNA can be used for heavy loaded sites.
+- don't write duplicate code
+
 1) Every commit must be atomic and include short description of the committed code and number of issue in the repository in the form of #123
 
 2) The name of the module in every file should be named without spaces, if readable module name contain spaces it can be added after the name without spaces, for example:
