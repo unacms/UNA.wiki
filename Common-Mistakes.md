@@ -2,12 +2,12 @@
 - this is Open Source product and the code is visible to anyone, we have to always show quality, readable, consistent code. In the future your code can be used for copy&paste, and be the base for other modules.
 - check if your code have no unused parts, so it will not confuse other developers.
 - make sure that the code is executed the most effective way, since UNA can be used for heavy loaded sites.
-- don't write duplicate code, because in this case it will be difficult to change and support such code in the future
-- code must work in different server environments, such as different OS(Windows, Linux, etc) and Web-servers (Apache, Nginx), some PHP modules maybe disabled or even can't be added
+- don't write duplicate code, because in this case it will be difficult to change and support such code in the future.
+- code must work in different server environments, such as different OS(Windows, Linux, etc) and Web-servers (Apache, Nginx), some PHP modules maybe disabled or even can't be added.
 
 ### Common mistakes:
 
-1) Every commit must be atomic and include short description of the committed code and number of issue in the repository in the form of #123
+1) Every commit must be atomic and include short description of the committed code and number of issue in the repository in the form of #123.
 
 2) The name of the module in every file should be named without spaces, if readable module name contain spaces it can be added after the name without spaces, for example:
 ```
@@ -18,19 +18,19 @@
 
 5) In the working repository module version must have DEV postfix, and for UNA modules module version number matches major UNA version, for example 9.0.0.DEV. Also compatibility in working repository must be  9.0.x. Compatibility and version is changed when module is released.
 
-6) Make sure that the code is written using UNA code convention - https://github.com/unaio/una/wiki/Code-Convention
+6) Make sure that the code is written using UNA code convention - https://github.com/unaio/una/wiki/Code-Convention.
 
-7) Don't leave unnecessary commented code
+7) Don't leave unnecessary commented code.
 
-8) To get content of the URL, use `bx_file_get_contents` instead of `file_get_contents`
+8) To get content of the URL, use `bx_file_get_contents` instead of `file_get_contents`.
 
-9) Name `check*` function based on the checked action
+9) Name `check*` function based on the checked action.
 
 10) It's better to define module name in install.sql (`SET @sName`) in the beginning of the file.
 
 11) Be careful with grid objects, it can be accessed directly, so it's important to set correct `visible_for_levels` field in `sys_objects_grid` table.
 
-12) Make sure that the sum of widths of fields in `sys_grid_fields` table is 100%
+12) Make sure that the sum of widths of fields in `sys_grid_fields` table is 100%.
 
 13) Write descriptive comment for every `service*` method, example of comments for `service*` methods can be seen in `BxEventsModule.php` file in Events module.
 
