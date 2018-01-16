@@ -1,4 +1,4 @@
-Template Apps provide possibilities to have exclusive look of the site without changes outside of their folders. Every Template App offers to customize images / icons, CSS and HTML templates of pages / part of pages extended from parent ("base") template by own way for the whole site / only for limited places. UNA's team presents 3 available templates: **Ocean**, **Protean** and **Decorous**. Every from this set is made to work flawlessy on any screen and any devices.
+Template Apps provide possibilities to have exclusive look of the site without changes outside of their folders. Every Template App offers to customize images / icons, CSS and HTML templates of pages / part of pages extended from parent ("base") template by own way for the whole site / only for limited places. UNA's team developed 3 templates: **Ocean**, **Protean** and **Decorous**. Every from this set is made to work flawlessy on any screen and any devices.
 
 ## Ocean
 
