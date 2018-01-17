@@ -36,3 +36,4 @@
 
 14) If you use some of **Base** classes for your module, make sure that all classes are derived from the classes of the same base module, if there is no reason to do it otherwise.
 
+15) Don't add new classes to `default.less` file, if adding is necessary discuss with other team members.
