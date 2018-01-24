@@ -32,10 +32,14 @@
 - [[Accounts|Accounts]]
 - [[Content|Content-management-(Administration-Moderation)]]
 
+## Core Apps
+- [qu](https://github.com/unaio/una/wiki/Paid-Levels-App)
+
 ## Integration Apps
 - [[Snipcart|Snipcart]]
 - [[Shopify|Shopify]]
 - [[Google Tag Manager|Google-Tag-Manager]]
+
 
 ## Development
 - [[Code Convention|Code-Convention]]
