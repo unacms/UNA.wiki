@@ -1,6 +1,6 @@
 Quote of the Day (QOD) App display a quote from any source on the site. Updating the daily quotes occurs once a day automatically or manually as described below.
 
-## Install & Configuring
+## Install & Config
 
 First of all you need to install QOD App via Studio -> Apps Market.
 When the App was installed you need to find QOD App in the Studio home page and open it. 
