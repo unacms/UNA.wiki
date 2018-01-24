@@ -33,7 +33,7 @@
 - [[Content|Content-management-(Administration-Moderation)]]
 
 ## Core Apps
-- [qu](https://github.com/unaio/una/wiki/Paid-Levels-App)
+- [Quote of the Day](https://github.com/unaio/una/wiki/Quote-of-the-Day)
 
 ## Integration Apps
 - [[Snipcart|Snipcart]]
