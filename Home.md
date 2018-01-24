@@ -26,6 +26,7 @@
 - [[Permissions|Permissions-Builder]]
 - [[Dashboard|Dashboard]]
 - [Payments](https://github.com/unaio/una/wiki/Payments)
+- [Paid Levels](https://github.com/unaio/una/wiki/Payments-Levels)
 
 ## Administration
 - [[Accounts|Accounts]]
