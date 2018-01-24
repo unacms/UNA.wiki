@@ -35,7 +35,7 @@ On this page you will be able to use the following functions
 ## Display on page
 
 In order to display a quote of the day on the site page
-1. go to Studio -> Pages.
+1. Go to Studio -> Pages.
 2. Select the section, for example Posts, 
 3. Select the page, for example Posts Home.
 4. Click on the Add Blocks button.
