@@ -6,12 +6,13 @@ First of all you need to install QOD App via Studio -> Apps Market.
 When the App was installed you need to find QOD App in the Studio home page and open it. 
 On the configuration page, you can see the following settings:
 
-1.  Source - select the source for the quotes. 
+1.  **Source **- select the source for the quotes. 
 > Possible options:
 > * Internal List - the list of citations filled manually, the sequence of actions will be described below.
 > * Rss feed - citations will be taken from an external rsy source, from the description tag.
 
 Perhaps both separate use of these sources and joint. In the latter case, the data will be obedenyatsya.
+
 2. Url of external RSS feed - If you specified Rss feed as the source, then in this setting you need to specify the URL of the RSS feed that you want to use. For example https://una.io/m/posts/rss/popular
 3. Max number of items from RSS - feed - If you specified Rss feed as the source, you need to specify the maximum number of fedd items that will be used as the source. The rest of the data in the RSS feed will be ignored.
 4. Quote of the Day selected by - the method by which the quotation of the day will be determined.
