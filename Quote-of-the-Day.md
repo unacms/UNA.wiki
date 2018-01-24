@@ -7,9 +7,9 @@ When the App was installed you need to find QOD App in the Studio home page and 
 On the configuration page, you can see the following settings:
 
 1.  **Source **- select the source for the quotes. 
-> Possible options:
-> * Internal List - the list of citations filled manually, the sequence of actions will be described below.
-> * Rss feed - citations will be taken from an external rsy source, from the description tag.
+Possible options:
+* Internal List - the list of citations filled manually, the sequence of actions will be described below.
+* Rss feed - citations will be taken from an external rsy source, from the description tag.
 
 Perhaps both separate use of these sources and joint. In the latter case, the data will be obedenyatsya.
 
