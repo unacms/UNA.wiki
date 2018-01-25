@@ -18,7 +18,7 @@
 ## Configuration
 - [[Studio Overview|Studio]]
 - [[Adding Apps|Add-Apps]]
-- [Polyglot] (https://github.com/unaio/una/wiki/Polyglot)
+- [Polyglot](https://github.com/unaio/una/wiki/Polyglot)
 - [[Design|Design]]
 - [[Pages|Pages-Builder]]
 - [[Forms|Forms-Builder]]
