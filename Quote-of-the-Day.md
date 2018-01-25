@@ -26,9 +26,9 @@ It should be kept in mind that when you change the Source settings, Rss feed, Qu
 
 In order to control the quotation of citations, you need to click on the "Quotes list" link on the settings page of the app.
 On this page you will be able to use the following functions
-1. Adding quote 
-2. Edit the quote 
-3. Delete the quote 
+1. Add quote 
+2. Edit quote 
+3. Delete quote 
 4. Enable / Disable quote. If the quote is disable that it can not be selected by the quote of the day
 5. Make a quote of the day
 
