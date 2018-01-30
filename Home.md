@@ -19,7 +19,7 @@
 - [[Studio Overview|Studio]]
 - [[Adding Apps|Add-Apps]]
 - [Polyglot](https://github.com/unaio/una/wiki/Polyglot)
-- [[Design|Design]]
+- [[Designer|Designer]]
 - [[Pages|Pages-Builder]]
 - [[Forms|Forms-Builder]]
 - [[Texts|Texts]]
