@@ -5,5 +5,5 @@
     - **memory_limit** >= 128Mb
     - **disable_functions** shouldn't contain shell_exec,eval,assert,phpinfo,getenv,ini_set,mail,fsockopen,chmod,parse_ini_file
     - **curl, gd, mbstring, json, fileinfo, zip, openssl, exif** modulest must be enabled
-- MySQL 5.0
+- MySQL 5.5.3
 - Apache compatible or Nginx web-server (other web-servers may require special setup for rewrite rules)
