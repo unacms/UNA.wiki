@@ -12,12 +12,16 @@ If new versions is founded, it’s provides  ability to update to them.
 
 Section provides information about HDD space usage by installed UNA apps.
 
+![](https://raw.githubusercontent.com/wiki/unaio/una/images/dashboard/001.png)
+
 Mouse over any of their will give detail information.
 
 ## Host Tools
 
 Section provides information about Web Server, PHP module and MYSQL status.
 When you click on the check mark on the right, a menu is available:
+
+![](https://raw.githubusercontent.com/wiki/unaio/una/images/dashboard/002.png)
 
 ### Server audit 
 
@@ -41,11 +45,15 @@ Shows the status of files and folders access permissions which is important for 
 
 > Example: cache_public	Not exists	Writable
 
+![](https://raw.githubusercontent.com/wiki/unaio/una/images/dashboard/003.png)
+
 ## Cache
 
 Section provides information on the status of UNA cache  (the size of MB, presents)  and provides  any actions for managing it.
 
 When you click on the check mark on the right, a menu is available:
+
+![](https://raw.githubusercontent.com/wiki/unaio/una/images/dashboard/004.png)
  
 * Clear all caches - There is a complete cleaning of all cache types
 * Clear DB cache - The cache data stored in the DB is cleared
