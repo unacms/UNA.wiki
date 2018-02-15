@@ -25,20 +25,21 @@ Give thorough audit of the web server's titles is performed and checking them fo
 
 * OK - the value is satisfactory for UNA
 
-`Example: version = 7.1.3 – OK`
+> Example: version = 7.1.3 – OK`
 
 * WARNING - it is desirable to correct the value for the recommended one.  Near listed some tips for changing the state to the recommended value.
 
-`Example: PHP accelerator = - WARNING (The script can be much faster if you install some PHP accelerator)`
+> Example: PHP accelerator = - WARNING (The script can be much faster if you install some PHP accelerator)`
 
 * FAIL - parameter value does not satisfy the optimal functioning of the UNA and can seriously slow down the system, or even become a reason for its fail. Near listed some tips for changing the state to the recommended value.
 
-`Example: query_cache_size = 1048576 - FAIL (must be> = 16777216)`
+> Example: query_cache_size = 1048576 - FAIL (must be> = 16777216)`
 
 ### Files and folders permissions
 
 Shows the status of files and folders access permissions which is important for correct UNA usage. If any of the parameters do not meet the requirements, it will be written in red. On the right showed recommended value.
- For example: cache_public	Not exists	Writable
+
+> Example: cache_public	Not exists	Writable
 
 ## Cache
 
