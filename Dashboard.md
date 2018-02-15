@@ -3,9 +3,9 @@ Widget Dashboard consist of some parts and provides some useful actions
 ## Version
 
 Section provides information about :
-•	UNA version
-•	installation date
-•	availability of new versions.
+* 	UNA version
+* 	Installation date
+* 	Availability of new versions.
 If new versions is founded, it’s provides  ability to update to them.
 
 ## Space Usage
