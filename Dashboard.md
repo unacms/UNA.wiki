@@ -33,15 +33,15 @@ Shows the status of files and folders access permissions which is important for 
 
 Section provides information on the status of UNA cache  (the size of MB, presents)  and provides  any actions for managing it.
 
-When you click on the check mark on the right, a menu of items
+When you click on the check mark on the right, a menu is available:
  
-* 	Clear all caches
+* Clear all caches
 There is a complete cleaning of all cache types
-*	Clear DB cache
+* Clear DB cache
 The cache data stored in the DB is cleared
-*	Clear Template cache
+* Clear Template cache
 The data in the Template in cache is being cleared.
-*	Clear CSS cache
+* Clear CSS cache
 Cascading Style Sheets (CSS) is being cleared.
-*	Clear JavaScript cache
+* Clear JavaScript cache
 You are clearing the JavaScript cached data (JS).
