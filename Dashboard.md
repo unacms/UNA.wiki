@@ -21,12 +21,15 @@ When you click on the check mark on the right, a menu is available:
 * 	Server audit - give thorough audit of the web server's titles is performed and checking them for compatibility with UNA. All settings can be in 3 states:
 
 OK - the value is satisfactory for UNA
+
 `Example: version = 7.1.3 – OK`
 
 WARNING - it is desirable to correct the value for the recommended one.  Near listed some tips for changing the state to the recommended value.
+
 `Example: PHP accelerator = - WARNING (The script can be much faster if you install some PHP accelerator)`
 
 FAIL - parameter value does not satisfy the optimal functioning of the UNA and can seriously slow down the system, or even become a reason for its fail. Near listed some tips for changing the state to the recommended value.
+
 `Example: query_cache_size = 1048576 - FAIL (must be> = 16777216)`
 
 * 	Files and folders permissions
