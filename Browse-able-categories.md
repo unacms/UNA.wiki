@@ -3,7 +3,7 @@
 
 Go to Studio > Forms > Data Lists > click "Add New List". We'll add a list for Occupation, make sure to enter list name for all languages, you can switch between languages in the form input by clicking on a flag icon near the input.
 
-[[/images/browsable-categories-сreate-a-list.png|alt=Create predefined list for forms in UNA]]
+[[/images/browseable-categories-create-list.png|alt=Create predefined list for forms in UNA]]
 
 After list is created, fill it with the actual values. Click "	0 items" link near just created list to go to the another grid when you can add new items. Click "Add New Item" and add necessary items. We'll add items for occupation, such as tailor, builder, barber, etc.
 
@@ -11,7 +11,7 @@ After list is created, fill it with the actual values. Click "	0 items" link nea
 
 Go to Studio > Forms > Fields > Select desired module (in our case "Persons") > Select desired display (in our case "Add Person") > click "Add New Field" > select "select" type > in the popup specify values for your new field, paying attention to "Values" field, you need to select just created list (in our case "Occupation").
 
-[[/images/browsable-categories-сreate-form-field.png|alt=Create form field in UNA]]
+[[/images/browseable-categories-сreate-form-field.png|alt=Create form field in UNA]]
 
 After field is created you need to make it visible in other form displays, like "Edit Person", "View Person" and "View Full Person" form displays.
 
