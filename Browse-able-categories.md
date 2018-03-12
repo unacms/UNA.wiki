@@ -11,7 +11,7 @@ After list is created, fill it with the actual values. Click "	0 items" link nea
 
 Go to Studio > Forms > Fields > Select desired module (in our case "Persons") > Select desired display (in our case "Add Person") > click "Add New Field" > select "select" type > in the popup specify values for your new field, paying attention to "Values" field, you need to select just created list (in our case "Occupation").
 
-[[/images/browseable-categories-сreate-form-field.png|alt=Create form field in UNA]]
+[[/images/browseable-categories-create-form-field.png|alt=Create form field in UNA]]
 
 After field is created you need to make it visible in other form displays, like "Edit Person", "View Person" and "View Full Person" form displays.
 
