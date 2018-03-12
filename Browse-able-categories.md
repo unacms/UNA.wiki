@@ -19,7 +19,7 @@ After field is created you need to make it visible in other form displays, like 
 
 Try to create or edit profile and select some value from the created list, then go to profile view to see the changes:
 
-[[/images/browsable-categories-test.png|alt=Category display in UNA]]
+[[/images/browseable-categories-test.png|alt=Category display in UNA]]
 
 As you can see "Tailor" value isn't clickable, so you can't all tailors on the site.
 
