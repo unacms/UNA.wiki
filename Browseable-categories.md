@@ -22,7 +22,7 @@ Try to create or edit profile and select some value from the created list, then 
 
 [[/images/browseable-categories-test.png|alt=Category display in UNA]]
 
-As you can see "Tailor" value isn't clickable, so you can't all tailors on the site.
+As you can see "Tailor" value isn't clickable, so you can't see all tailors on the site.
 
 ## Making select field browse-able
 
