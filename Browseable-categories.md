@@ -1,3 +1,4 @@
+This tutorial is how to make browseable categories. For example we'll add "Occupation" field to "Persons" module and make it possible to browse all people of the same occupation.
 
 ## Create a list
 
