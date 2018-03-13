@@ -56,6 +56,7 @@
 - [[Creating an Integration App|Create-Instragration]]
 - [[Studio Apps|https://github.com/boonex/trident/wiki/How-to-work-with-Studio-Apps]]
 - [[Handling Date and Time|Date-time-handling]]
+- [[Browseable categories||Browseable-categories]]
 - [[Images Transcoder|Images-Transcoder]]
 - [[Video Transcoder|Video-Transcoder]]
 - [[Menus|Menus]]
