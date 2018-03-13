@@ -6,7 +6,7 @@ Go to Studio > Forms > Data Lists > click "Add New List". We'll add a list for O
 
 [[/images/browseable-categories-create-list.png|alt=Create predefined list for forms in UNA]]
 
-After list is created, fill it with the actual values. Click "	0 items" link near just created list to go to the another grid when you can add new items. Click "Add New Item" and add necessary items. We'll add items for occupation, such as tailor, builder, barber, etc.
+After list is created, fill it with the actual values. Click on "0 items" link near just created list to go to the another grid when you can add new items. Click "Add New Item" and add necessary items. We'll add items for occupation, such as tailor, builder, barber, etc.
 
 ## Create a form field with select box
 
