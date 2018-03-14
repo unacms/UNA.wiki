@@ -36,6 +36,7 @@
 
 ## Core Apps
 - [Quote of the Day](https://github.com/unaio/una/wiki/Quote-of-the-Day)
+- [Map Show](https://github.com/unaio/una/wiki/Map-Show)
 
 ## Integration Apps
 - [[Snipcart|Snipcart]]
