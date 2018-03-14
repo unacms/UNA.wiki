@@ -1,5 +1,7 @@
 Map Show App display information  about sign up users on the world map in real time based on  their IP addres.
 
+![](https://raw.githubusercontent.com/wiki/unaio/una/images/mapshow/mapshow.png)
+
 The map displays points of two sizes:
 * small -  users joined before map load
 * large - users joined during map is displayed.
