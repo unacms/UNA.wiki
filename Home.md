@@ -18,6 +18,7 @@
 ## Configuration
 - [[Studio Overview|Studio]]
 - [[Adding Apps|Add-Apps]]
+- [Storage](https://github.com/unaio/una/wiki/Storage)
 - [Polyglot](https://github.com/unaio/una/wiki/Polyglot)
 - [[Designer|Designer]]
 - [[Pages|Pages-Builder]]
@@ -35,6 +36,7 @@
 
 ## Core Apps
 - [Quote of the Day](https://github.com/unaio/una/wiki/Quote-of-the-Day)
+- [Map Show](https://github.com/unaio/una/wiki/Map-Show)
 
 ## Integration Apps
 - [[Snipcart|Snipcart]]
@@ -56,6 +58,7 @@
 - [[Creating an Integration App|Create-Instragration]]
 - [[Studio Apps|https://github.com/boonex/trident/wiki/How-to-work-with-Studio-Apps]]
 - [[Handling Date and Time|Date-time-handling]]
+- [[Browseable categories|Browseable-categories]]
 - [[Images Transcoder|Images-Transcoder]]
 - [[Video Transcoder|Video-Transcoder]]
 - [[Menus|Menus]]
