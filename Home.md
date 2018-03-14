@@ -18,6 +18,7 @@
 ## Configuration
 - [[Studio Overview|Studio]]
 - [[Adding Apps|Add-Apps]]
+- [Storage](https://github.com/unaio/una/wiki/Storage)
 - [Polyglot](https://github.com/unaio/una/wiki/Polyglot)
 - [[Designer|Designer]]
 - [[Pages|Pages-Builder]]
