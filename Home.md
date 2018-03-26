@@ -56,6 +56,7 @@
 - [[Creating a Template App|https://github.com/unaio/una-vendor-template]]
 - [[Creating a Language App|Creating-new-language-module]]
 - [[Creating an Integration App|Create-Instragration]]
+- [[Creating an App Auto-update Script|Creating-app-auto-update-script]]
 - [[Studio Apps|https://github.com/boonex/trident/wiki/How-to-work-with-Studio-Apps]]
 - [[Handling Date and Time|Date-time-handling]]
 - [[Browseable categories|Browseable-categories]]
