@@ -12,12 +12,15 @@ https://github.com/unaio/una/wiki/Permissions-Builder and edit the "Pending" sta
 4. Enable account activation letter - if this option is enabled, after account activation, the notification letter will be sent to the user's email.
 
 5. Account is confirmed when - the following options for account verification exist:
-a. No confirmation - no action required to confirm the account is required, the account at the registration immediately has the status of confirmed.
-b. email is confirmed -  after the registration on the user's email will be sent an email with the link, clicking on which, the account will be confirmed.
-c. phone is confirmed - the account is confirmed via SMS. On the phone verification page, user will be asked to enter the phone number (it must be unique - not be owned by other users).
-This phone will be sent SMS with the code, which user will enter in the next step.
+
+* No confirmation - no action required to confirm the account is required, the account at the registration immediately has the status of confirmed.
+
+* email is confirmed -  after the registration on the user's email will be sent an email with the link, clicking on which, the account will be confirmed.
+
+* phone is confirmed - the account is confirmed via SMS. On the phone verification page, user will be asked to enter the phone number (it must be unique - not be owned by other users). This phone will be sent SMS with the code, which user will enter in the next step.
 Requires an account in twilio.com and settings section ....
-d. email and phone are confirmed - the mode at which you need to confirm both the phone and the email, having performed the actions described in the two previous paragraphs.
+
+*  email and phone are confirmed - the mode at which you need to confirm both the phone and the email, having performed the actions described in the two previous paragraphs.
 
 Until the account is confirmed, the user will see a message about account confirmation on all pages.
 
