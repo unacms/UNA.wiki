@@ -31,9 +31,8 @@
 - [Paid Levels](https://github.com/unaio/una/wiki/Paid-Levels-App)
 
 ## Administration
-- [[Accounts|Accounts]]
-- [Accounts: Confirmation](https://github.com/unaio/una/wiki/Accounts-Confirmation)
-- [Accounts: Two-factor authentication](https://github.com/unaio/una/wiki/Accounts-Two-factor-authentication)
+- [[Accounts Manager|Accounts]]
+- [Accounts Settings](https://github.com/unaio/una/wiki/Accounts-Settings)
 - [[Content|Content-management-(Administration-Moderation)]]
 
 ## Core Apps
