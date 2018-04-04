@@ -10,7 +10,7 @@ For more accurately tweaking action list available to "Pending" accounts, you ne
 
 *  Enable account activation letter - if this option is enabled, after account activation, the notification letter will be sent to the user's email.
 
-*  Account is confirmed when - the following options for account verification exist:
+*  Account is confirmed when - the following options for account verification exist (Until the account is not confirmed, the user will see a message about account confirmation on all pages.):
 
 * * No confirmation - no action required to confirm the account is required, the account at the registration immediately has the status of confirmed.
 
@@ -20,8 +20,6 @@ For more accurately tweaking action list available to "Pending" accounts, you ne
 Requires an account in twilio.com and settings section ....
 
 * * email and phone are confirmed - the mode at which you need to confirm both the phone and the email, having performed the actions described in the two previous paragraphs.
-
-Until the account is confirmed, the user will see a message about account confirmation on all pages.
 
 * Enable 2FA -  enables the Two-factor authentication mode. In this mode, after entering login and password, the user will be asked to enter the phone number (if it was not entered before) and the SMS with validation code will be sent to this number. This will happen every time you log in to the site.
 
