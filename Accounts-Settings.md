@@ -12,7 +12,7 @@ For more accurately tweaking action list available to "Pending" accounts, you ne
 
 5. Account is confirmed when - the following options for account verification exist:
 
-* No confirmation - no action required to confirm the account is required, the account at the registration immediately has the status of confirmed.
+* * No confirmation - no action required to confirm the account is required, the account at the registration immediately has the status of confirmed.
 
 * email is confirmed -  after the registration on the user's email will be sent an email with the link, clicking on which, the account will be confirmed.
 
