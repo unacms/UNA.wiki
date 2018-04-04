@@ -1,0 +1,30 @@
+## Settings > Account
+
+In the Settings > Account section, the following settings are available:
+1. Online status timeframe (minutes) - the lifetime of a session in the absence of activity.
+
+2. Automatic account activation after creation - if it is disabled, profiles associated with this account are created inactive("Pending" status), and some of the functions from this account will be unavailable, for example, creating new messages.
+
+3. To activate such an account, use App Accounts Manager https://github.com/unaio/una/wiki/Accounts.
+For more accurately tweaking action list available to "Pending" accounts, you need to go to the Permissions-Builder
+https://github.com/unaio/una/wiki/Permissions-Builder and edit the "Pending" status.
+
+4. Enable account activation letter - if this option is enabled, after account activation, the notification letter will be sent to the user's email.
+
+5. Account is confirmed when - the following options for account verification exist:
+a. No confirmation - no action required to confirm the account is required, the account at the registration immediately has the status of confirmed.
+b. email is confirmed -  after the registration on the user's email will be sent an email with the link, clicking on which, the account will be confirmed.
+c. phone is confirmed - the account is confirmed via SMS. On the phone verification page, user will be asked to enter the phone number (it must be unique - not be owned by other users).
+This phone will be sent SMS with the code, which user will enter in the next step.
+Requires an account in twilio.com and settings section ....
+d. email and phone are confirmed - the mode at which you need to confirm both the phone and the email, having performed the actions described in the two previous paragraphs.
+
+Until the account is confirmed, the user will see a message about account confirmation on all pages.
+
+6. Enable 2FA -  enables the Two-factor authentication mode. In this mode, after entering login and password, the user will be asked to enter the phone number (if it was not entered before) and the SMS with validation code will be sent to this number. This will happen every time you log in to the site.
+
+7. Automatic profile creation from account name - if is enabled, the first profile linked to the account, will be created automatically. If it is disabled, immediately after registration, the user will be asked to create his first profile.
+
+8. Default profile type - select the type of profile that is created by default. For example Persons, Organizations or other.
+
+9. Limit number of profiles (0 - no limit) - the number of profiles that can be created for one account, the default is 0 - no limits.
