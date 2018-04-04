@@ -6,8 +6,7 @@ In the Settings > Account section, the following settings are available:
 2. Automatic account activation after creation - if it is disabled, profiles associated with this account are created inactive("Pending" status), and some of the functions from this account will be unavailable, for example, creating new messages.
 
 3. To activate such an account, use [App Accounts Manager](https://github.com/unaio/una/wiki/Accounts).
-For more accurately tweaking action list available to "Pending" accounts, you need to go to the Permissions-Builder
-https://github.com/unaio/una/wiki/Permissions-Builder and edit the "Pending" status.
+For more accurately tweaking action list available to "Pending" accounts, you need to go to the [Permissions-Builder](https://github.com/unaio/una/wiki/Permissions-Builder) and edit the "Pending" status.
 
 4. Enable account activation letter - if this option is enabled, after account activation, the notification letter will be sent to the user's email.
 
