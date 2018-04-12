@@ -59,9 +59,9 @@ There are two buttons in **Actions column** exist:
 2) **Remove transferred content** - This option allows to remove all records which were transferred for selected Data. It may be useful in case when you would like to test how transferred content may look or because of some problems during the transfer and etc...
 
 ### How to run migration:
-You may select bulk of Data items for transfer using right check box and then press **Star Transfer** button at the very left bottom of the page. When the trasnfer is finished you will see popup alert about it. Also each button has confirmation message before execution, don't hesitate to click on it :)
+You may select bulk of Data items for transfer using right check box and then press **Star Transfer** button at the very left bottom of the page. When the trasnfer is finished you will see popup alert about it. Also each button has confirmation message before execution, don't hesitate to click on them.
 
-**Note:** When any of Data items are transferring, there are not only main table's records are migrating, but also additional information connected the them.
+**Note:** When any of Data items are transferring, there are not only main table's records are migrating, but also additional information connected the with them.
 
 **For example:** With media files, albums, groups and etc, also **comments** are transferring. With Profiles records their **friends** and **avatars** are migrated. Groups, Events **participants** and pictures also will be transferred. Thus it may take more time then you expected.
 
