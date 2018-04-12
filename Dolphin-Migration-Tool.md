@@ -6,11 +6,11 @@ You need to be sure that your **Dolphin script and UNA site** are located on one
 #### Installation:
 1. Download **Dolphin migration tool** App in **UNA Apps Market** and install it.
 
-![App Market](https://yadi.sk/i/u04_-WYD3UMQYt)
+![App Market](http://aqbsoft.com/img/2018-04-12_12-29-43.png)
 
 2. Defined on the **Settings page** path to the **root of the Dolphin script**. The simplest way to find path is to open **inc/header.php** file and copy **``` $dir['root'] ```** value, then put it to **Define path to the root Dolphin's folder** text box and save.
 
-![Set Path](https://yadi.sk/i/zlWm4qkx3UMRQt)
+![Set Path](http://aqbsoft.com/img/2018-04-12_12-47-50.png)
 
 When you save the option, script will check tables in Dolphin and select data items which contain records, they will be added to the migration list.
 
@@ -36,7 +36,9 @@ When you save the option, script will check tables in Dolphin and select data it
 
 
 3. Go to **Data Transfer** page, where you may see all available modules which can be transferred.
-![](https://yadi.sk/i/w71jfS9g3UMXhh)
+
+![Transfer table](http://aqbsoft.com/img/2018-04-12_14-09-14.png)
+
 ### Table columns:
 * **Data** - it is name of the data for transferring.
 
