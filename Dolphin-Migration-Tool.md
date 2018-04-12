@@ -63,7 +63,7 @@ You may select bulk of Data items for transfer using right check box and then pr
 
 **Note:** When any of Data items are transferring, there are not only main table's records are migrating, but also additional information connected the them.
 
-**For example:** With media files, albums, groups and etc, also **comments** are transferring. With Profiles records their **friends** and **avatars ** are migrated. Groups, Events **participants** and pictures also will be transferred. Thus it may take more time then you expected.
+**For example:** With media files, albums, groups and etc, also **comments** are transferring. With Profiles records their **friends** and **avatars** are migrated. Groups, Events **participants** and pictures also will be transferred. Thus it may take more time then you expected.
 
 ### Recommendation:
 If you have many records (for instance **more then 3000 Profiles** or more then **1000 events** with many images), it would be better to perform each transfer separately. It means to select only one item from Transfer list and press **Start Transfer**.
