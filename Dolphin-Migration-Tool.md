@@ -26,7 +26,7 @@ When you save the option, script will check tables in Dolphin and select data it
 * Videos         -> **Albums App**
 * Messages         -> **Conversation App**
 * Forum         -> **Discussions App**
-* Polls         -> **Pools App**
+* Polls         -> **Polls App**
 * Files         -> **Files App**
 * Store          -> **Market App**
 * Shoutbox         -> **Jot Messenger**
