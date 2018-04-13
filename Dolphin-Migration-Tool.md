@@ -1,7 +1,7 @@
 This module allows you to easy transfer content from **Dolphin 7.2.x and upper** versions to UNA site.
 
 ### Installation & Configuration
-You need to be sure that your **Dolphin script and UNA site** are located on one server, because only in this case it is possible to perform migration. Also if you have modifications on the site which removed or renamed fields in original Dolphin's database tables, you may have problems during transferring modified modules.
+You need to be sure that your **Dolphin script and UNA site** are located on the same server because only in this case it is possible to perform migration. Also if you have modifications on the site which removed or renamed fields in original Dolphin's database tables, you may have problems during transferring modified modules.
 
 #### Installation:
 1. Download **Dolphin migration tool** App in **UNA Apps Market** and install it.
