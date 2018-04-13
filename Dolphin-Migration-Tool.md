@@ -12,7 +12,7 @@ You need to be sure that your **Dolphin script and UNA site** are located on one
 
 ![Set Path](http://aqbsoft.com/img/2018-04-12_12-47-50.png)
 
-When you save the option, script will check tables in Dolphin and select data items which contain records, they will be added to the migration list.
+When you save the option, script performs tables check-up in Dolphin and selects data with records to add them to migration list.
 
 #### Available content for transfer:
 
