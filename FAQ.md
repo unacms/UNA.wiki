@@ -71,4 +71,4 @@ Paste your meta-tag in `<HEAD> injection` field, then press "Submit"
 4) Login to your UNA site
 5) Go to your site Studio > Apps Market > Purchases
 
-At last step your license is associated with your site key&secret.
+At the last step your license is associated with your site key&secret.
