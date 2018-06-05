@@ -69,6 +69,6 @@ Paste your meta-tag in `<HEAD> injection` field, then press "Submit"
 2) Go to [Dashboard > Licenses](https://una.io/page/products-licenses)
 3) Reset the desired license on licenses page
 4) Login to your UNA site
-5) Go to your site Studio > Apps Market > Purchases
+5) Go to your site Studio > Apps Market > Purchases > Download any app to associate your UNA license with your site
 
 At the last step your license is associated with your site key&secret.
