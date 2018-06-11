@@ -72,3 +72,7 @@ Paste your meta-tag in `<HEAD> injection` field, then press "Submit"
 5) Go to your site Studio > Apps Market > Purchases > Download any app to associate your UNA license with your site
 
 At the last step your license is associated with your site key&secret.
+
+## 8. Where users can update their payment information (credit card) for the subscription.
+
+Go to Dashboard > Subscriptions > Click on "Cog" button for the desired subscription > Change Billing Info
