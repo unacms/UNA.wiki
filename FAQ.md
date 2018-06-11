@@ -75,4 +75,4 @@ At the last step your license is associated with your site key&secret.
 
 ## 8. Where users can update their payment information (credit card) for the subscription.
 
-Go to Dashboard > Subscriptions > Click on "Cog" button for the desired subscription > Change Billing Info
+Go to Dash > Subscriptions > Click on "Cog" button for the desired subscription > Change Billing Info
