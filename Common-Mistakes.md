@@ -38,7 +38,7 @@
 
 15) Don't add new classes to `default.less` file, if adding is necessary discuss with other team members.
 
-16) Don't create indexes longer than *191* for `utf8mb4` fields, they will not work on InnoDb, as the example the following code will not work properly:
+16) Don't create indexes longer than **191** for `utf8mb4` fields, they will not work on InnoDb, as the example the following code will not work properly:
 ```
 CREATE TABLE `tablename` (
   `name` varchar(255) character set utf8mb4 collate utf8mb4_unicode_ci NOT NULL,
