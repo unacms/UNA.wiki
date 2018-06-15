@@ -37,3 +37,19 @@
 14) If you use some of **Base** classes for your module, make sure that all classes are derived from the classes of the same base module, if there is no reason to do it otherwise.
 
 15) Don't add new classes to `default.less` file, if adding is necessary discuss with other team members.
+
+16) Don't create indexes longer than *191* for `utf8mb4` fields, they will not work on InnoDb, as the example the following code will not work properly:
+```
+CREATE TABLE `tablename` (
+  `name` varchar(255) character set utf8mb4 collate utf8mb4_unicode_ci NOT NULL,
+   ...
+  INDEX `name` (`name`)
+)
+```
+You need to limit field length or index length:
+```
+  ...
+  INDEX `name` (`name`(191))
+  ...
+```
+Be especially careful with indexes for multiple fields, sum of all fields must not be greater than 191.
