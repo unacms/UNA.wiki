@@ -5,7 +5,7 @@ To turn on 2FA authentication  needs:
 * add your account on Twilio (see Settings > Twilio on /unaio/una/wiki/Accounts-Settings ) 
 * activate the Enable 2FA option on the settings page [/ unaio / una / wiki / Accounts-Settings]
 
-After this is done, the authorization process on the site will be as follows:
+After this is done, the authentication process on the site will be as follows:
 1. Login and password are entered.
 
 ![](https://raw.githubusercontent.com/wiki/unaio/una/images/2fa/01.png)
