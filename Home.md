@@ -31,12 +31,15 @@
 - [Paid Levels](https://github.com/unaio/una/wiki/Paid-Levels-App)
 
 ## Administration
-- [[Accounts|Accounts]]
+- [[Accounts Manager|Accounts]]
+- [Accounts Settings](https://github.com/unaio/una/wiki/Accounts-Settings)
 - [[Content|Content-management-(Administration-Moderation)]]
+- [2FA (two factor) authentication](https://github.com/unaio/una/wiki/2FA-(two-factor)-authentication)
 
 ## Core Apps
 - [Quote of the Day](https://github.com/unaio/una/wiki/Quote-of-the-Day)
 - [Map Show](https://github.com/unaio/una/wiki/Map-Show)
+- [Dolphin Migration Tool](https://github.com/unaio/una/wiki/Dolphin-Migration-Tool)
 
 ## Integration Apps
 - [[Snipcart|Snipcart]]
@@ -55,10 +58,12 @@
 - [[Creating a Module App|https://github.com/unaio/una-vendor-test/wiki]]
 - [[Creating a Template App|https://github.com/unaio/una-vendor-template]]
 - [[Creating a Language App|Creating-new-language-module]]
-- [[Creating an Integration App|Create-Instragration]]
+- [[Creating an Integration App|Creating-instragration]]
+- [[Creating an App Auto-update Script|Creating-app-auto-update-script]]
 - [[Studio Apps|https://github.com/boonex/trident/wiki/How-to-work-with-Studio-Apps]]
 - [[Handling Date and Time|Date-time-handling]]
 - [[Browseable categories|Browseable-categories]]
+- [[Search Forms|Search-Forms]]
 - [[Images Transcoder|Images-Transcoder]]
 - [[Video Transcoder|Video-Transcoder]]
 - [[Menus|Menus]]
