@@ -39,6 +39,7 @@
 ## Core Apps
 - [Quote of the Day](https://github.com/unaio/una/wiki/Quote-of-the-Day)
 - [Map Show](https://github.com/unaio/una/wiki/Map-Show)
+- [Charts Show](https://github.com/unaio/una/wiki/Charts-app)
 - [Dolphin Migration Tool](https://github.com/unaio/una/wiki/Dolphin-Migration-Tool)
 
 ## Integration Apps
