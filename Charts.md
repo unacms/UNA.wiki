@@ -6,12 +6,10 @@ After changing any of the settings, the diagrams will be rebuilt within a few mi
 
 Displays the most popular N content items (defined in the _Max number of items in the chart_) from the apps selected in the _Enabled for modules_ for the period defined in _Interval in days_.
 
-**Settings **
+**Settings**
 
 1. Enabled for modules - select apps whose content is taken when collecting data
-
 2. Max number of items in the chart - number of content items, display on the chart
-
 3. Interval in days (0 for all data) - The time interval to collect data for chart
 
 ### Most active profiles
