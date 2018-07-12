@@ -8,6 +8,12 @@ To turn on 2FA authentication  needs:
 After this is done, the authorization process on the site will be as follows:
 1. Login and password are entered.
 
+![](https://raw.githubusercontent.com/wiki/unaio/una/images/2fa/01.png)
+
 2. If the phone for the profile was not previously specified, then you need to enter the phone number and receive an SMS with the authorization code on it.
 
+![](https://raw.githubusercontent.com/wiki/unaio/una/images/2fa/02.png)
+
 3. Enter the authorization code received on the phone or request the code again if it was not received.
+
+![](https://raw.githubusercontent.com/wiki/unaio/una/images/2fa/03.png)
