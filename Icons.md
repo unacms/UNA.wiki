@@ -39,4 +39,5 @@ If you want to use icons in raw HTML then use `sys-icon` class, like this:
 
 ### Using light icons everywhere
 
-FontAwesome Pro module has setting to change all icons on the site to **light** just go to FontAwesome Pro module setting enable (or disable) the only one setting then cache clearing maybe required via Studio > Dashboard > Cache > Clear CSS cache 
+FontAwesome Pro module has setting to change all icons on the site to **light**.   
+Just go to FontAwesome Pro module setting then enable the only one setting, in some cases cache clearing is required (via Studio > Dashboard > Cache > Clear CSS cache)
