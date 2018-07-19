@@ -21,6 +21,7 @@
 - [Storage](https://github.com/unaio/una/wiki/Storage)
 - [Polyglot](https://github.com/unaio/una/wiki/Polyglot)
 - [[Designer|Designer]]
+- [[Icons|Icons]]
 - [[Pages|Pages-Builder]]
 - [[Forms|Forms-Builder]]
 - [[Texts|Texts]]
