@@ -57,7 +57,7 @@ Get the token for future communication with private API.
 All requests to the URIs specified below must be HTTP GET, unless different method is specified.  
 Response is always in JSON format.
 
-### `/m/oauth2/me` (GET) - `basic`,`market`,`service` grant types
+### `/m/oauth2/api/me` (GET) - `basic`,`market`,`service` grant types
 
 Provides information about current profile. 
 
@@ -88,14 +88,14 @@ Authorization: Bearer 9802c4a34e1535d8c3b721604ee0e7fb04116c49
 }
 ```
 
-### `/m/oauth2/user` (GET) - `basic`,`market`,`service` grant types
+### `/m/oauth2/api/user` (GET) - `basic`,`market`,`service` grant types
 
 Provides information about another profile. 
 
 Possible GET/POST arguments:
 - `id` - profile id to get info for
 
-### `/m/oauth2/friends` (GET) - `basic`,`market`,`service` grant types
+### `/m/oauth2/api/friends` (GET) - `basic`,`market`,`service` grant types
 
 Get list of friends.
 
