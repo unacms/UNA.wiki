@@ -21,7 +21,7 @@ globe-asia col-green-3
 ### Using icons in Studio
 
 Icons can be used in different places, most notable in Studio > Navigation to set icons for different menus.   
-To set icon just specify icon name (colour name can be added as well):
+To set icon just specify icon name (colour name can be added as well) in icon field for the menu item:
 ```
 far globe-asia 
 ```
