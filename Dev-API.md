@@ -102,13 +102,13 @@ Get list of friends.
 Possible GET/POST arguments:
 - `id` - profile id to get friends list for
 
-### `/m/oauth2/market` (GET) - 'market' grant type
+### `/m/oauth2/api/market` (GET) - 'market' grant type
 
 Market functions.
 
 Arguments are the same as for `service` endpoint but without `module` argument.
 
-### `/m/oauth2/service` (GET) - 'service' grant type
+### `/m/oauth2/api/service` (GET) - 'service' grant type
 
 Call service functions.
 
