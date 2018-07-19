@@ -33,7 +33,7 @@ far fa-globe-asia
 ### Using icons in HTML
 
 If you want to use icons in raw HTML then use `sys-icon` class, like this:
-```
+```html
 <i class="sys-icon far globe-asia col-blue3">
 ```
 
