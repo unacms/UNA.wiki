@@ -1,7 +1,9 @@
 UNA uses FontAwesome icons.  
 As of **9.0.0-RC9** FontAwesome 5 is supported.  
 In general the same as in FontAwesome rules of icons naming are applied in UNA.   
-It's possible to use icons with `fa-` prefix and without it, by default `fa-` prefix isn't used. 
+It's possible to use icons with `fa-` prefix and without it, by default `fa-` prefix isn't used.  
+
+
 UNA uses the same classes to separate icons into several categories:
 - `fas` - solid icons, this is default icons style and this class can be omitted
 - `far` - regular icons
