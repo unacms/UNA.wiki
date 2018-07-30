@@ -21,6 +21,7 @@ Open the Stripe slider and take a look at the form parts:
 * Check **Enable amount checking** checkbox if you don't plan to change payments, subscriptions or use coupons, discounts directly via your Stripe account.
 * Check **Enable SSL** checkbox if your site has SSL certificate. It's recommended to use SSL to reduce the number of rejected payments.
 * Check **Active** checkbox and save the form. Now you should be able to accept payments via Stripe.
+* **Webhooks URL** has URL auto generated for your profile (as seller). You should use it configuring your Stripe account. You need to go to Stripe Dashboard -> Developers -> Webhooks and click with **Add endpoint**. Enter the **Webhooks URL** in the appeared form and submit the form. You don't need to change anything else in the form. This is needed to allow UNA to receive notifications about payments and some other actions which where happened on Stripe end.
 
 **Note.** Stripe integration allows to accept both Single Time and Subscription payments. 
 
