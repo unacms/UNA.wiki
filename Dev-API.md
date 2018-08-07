@@ -23,7 +23,7 @@ To use API it's better to use "User Credentials" grant type to get the token for
 
 All requests to the URIs specified below must be HTTP GET, unless different method is specified. Response is always in JSON format.
 
-### `/m/oauth2/token` (POST) - all grant types
+### `/m/oauth2/token` (POST) - all scopes
 
 Get the token for future communication with private API.
 
