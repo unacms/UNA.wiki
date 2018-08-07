@@ -33,7 +33,7 @@ Get the token for future communication with private API.
 - `username` - login email 
 - `password` - login password 
 - `client_id` - client ID from `bx_oauth_clients` table
-
+- `scope` - scope field value from `bx_oauth_clients` table
 **Response (success):**
 ```
 {  
