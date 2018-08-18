@@ -26,7 +26,7 @@ Forms app gives control over the composition of forms and form displays created 
 
 ## Polyglot
 
-This app provides control over "local settings" of UNA site (choose default language from set of installed, traditional date and time formats, time when system starts to use "some time ago" expression instead of exact date) and translation of language keys and emails. There also possible to change header and foter of email templates in HTML format.
+This app provides control over "local settings" of UNA site (choose default language from set of installed, traditional date and time formats, time when system starts to use "some time ago" expression instead of exact date) and translation of language keys and emails. There also possible to change header and footer of email templates in HTML format.
 
 ## Navigation
 
