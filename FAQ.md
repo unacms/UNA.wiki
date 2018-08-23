@@ -81,6 +81,6 @@ Go to Dash > Subscriptions > Click on "Cog" button for the desired subscription 
 
 Edit `inc/header.inc.php` file, the following string:
 ```php
-define('BX_DOL_URL_ROOT', 'http://hihi.com/una/'); ///< site url
+define('BX_DOL_URL_ROOT', 'http://example.com/path-to-una/'); ///< site url
 ```
 Then clear `/cache/` and  `/cache_public` folders (leave only .htaccess file there)
