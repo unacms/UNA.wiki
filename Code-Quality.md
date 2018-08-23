@@ -1,8 +1,8 @@
 We build great development environment to make development faster with better code quality. There are the best available tools allow us to make development more productive and collaborative. Also there is an overview of the enhancements in the code and development environment to make **UNA** the better version ever released.
 
-**1. Code, tickets (now issues) and wiki was moved to [GitHub](https://github.com/)**
+**1. Code, tickets (now issues) are on [GitHub](https://github.com/)**
 
-Now it is private repository, but after public announcement it will be open project. 
+GitHub allows to make code better and more secure, now everyone can help us by committing pull request. We check each pull request very carefully and accept only quality code.
 
 **2. Automated unit tests**
 
