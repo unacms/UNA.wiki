@@ -57,3 +57,7 @@ Every file has inclusion check, so PHP files which are supposed for inclusion ca
 **13. Code review** 
 
 We review every line of newly added code, before it goes to production.
+
+**14. Internal powerful collaboration tools** 
+
+It allows us to solve any problems quickly, thanks to modern technologies which helps to communicate within the team, even if someone isn't on the work place.
