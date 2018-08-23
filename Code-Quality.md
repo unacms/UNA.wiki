@@ -53,3 +53,7 @@ All SQL queries were rewritten to use prepared statements. If properly used then
 **12. Proper file inclusion check** 
 
 Every file has inclusion check, so PHP files which are supposed for inclusion can't be accessed directly. It will make code more secure in general.
+
+**13. Code review** 
+
+We review every line of newly added code, before it goes to production.
