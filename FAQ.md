@@ -76,3 +76,11 @@ At the last step your license is associated with your site key&secret.
 ## 8. Where users can update their payment information (credit card) for the subscription.
 
 Go to Dash > Subscriptions > Click on "Cog" button for the desired subscription > Change Billing Info
+
+## 9. How to change UNA site URL ?
+
+Edit `inc/header.inc.php` file, the following string:
+```php
+define('BX_DOL_URL_ROOT', 'http://hihi.com/una/'); ///< site url
+```
+Then clear `/cache/` and  `/cache_public` folders (leave only .htaccess file there)
