@@ -83,4 +83,4 @@ Edit `inc/header.inc.php` file, the following string:
 ```php
 define('BX_DOL_URL_ROOT', 'http://example.com/path-to-una/'); ///< site url
 ```
-Then clear `/cache/` and  `/cache_public` folders (leave only .htaccess file there)
+Then clear `/cache/` and  `/cache_public/` folders (leave only .htaccess file there)
