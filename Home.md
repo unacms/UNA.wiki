@@ -14,6 +14,7 @@
 - [[Requirements|Requirements]]
 - [[Installation|Installation]]
 - [[FAQ|FAQ]]
+- [[Cloud FAQ|Cloud-FAQ]]
 
 ## Configuration
 - [[Studio Overview|Studio]]
