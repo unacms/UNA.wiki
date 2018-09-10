@@ -39,3 +39,7 @@ array (
 ```
 
 Notice the line _'object' => 'bx_persons',_ - it is responsible for calling the defined search form. So replace "bx_persons" to "bx_persons_search_adv" and press "Save" button. Your new search form will appear in chosen place. The simplest example is completed.
+
+
+Also there is more descriptive tutorial from the community:
+https://una.io/page/view-discussion?id=1461
