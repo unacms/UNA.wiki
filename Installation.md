@@ -1,4 +1,4 @@
-There is [UNA Cloud](https://una.io/page/hosting) which allow to start UNA in a few minutes, you you can proceed with the manual installation on your own hosting:
+There is [UNA Cloud](https://una.io/page/hosting) which allow to start UNA in a few minutes, or you you can proceed with the manual installation on your own hosting:
 
 ## STEP 1 - Download
  
