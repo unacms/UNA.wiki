@@ -53,3 +53,13 @@ You need to limit field length or index length:
   ...
 ```
 Be especially careful with indexes for multiple fields, sum of all fields must not be greater than 191.
+
+16) Don't use references for method's arguments in modules **Template** class.   
+For example instead of such method:
+```php
+function getLotsPreview($iProfileId, &$aLots, $bShowTime = true)
+```
+Try to compose the code, that will work without the reference:
+```php
+function getLotsPreview($iProfileId, $aLots, $bShowTime = true)
+```
