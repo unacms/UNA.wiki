@@ -16,7 +16,7 @@ By default UNA supports English and Russian languages. If you want to translate 
     - `'language_category' => 'Vendor French'`
     - comments at the top of the page
 
-3. Edit `modules/vendor/french/install/installer.php` file by changing the comment at the top of the page and class name, use `class_prefix` specified in point 1:
+3. Edit `modules/vendor/french/install/installer.php` file by changing the comment at the top of the page and class name, use `class_prefix` specified in point 2:
 
     `class VendFrInstaller extends BxDolStudioInstaller`
 
@@ -25,10 +25,10 @@ By default UNA supports English and Russian languages. If you want to translate 
     - change translations from `Russian` to 'French`
 
 5. Edit SQL files in `modules/vendor/french/install/sql/` folder by changing all occurrences of the following:
-    - `bx_ru` to `vend_fr` - the `name` value from the point 1
-    - `boonex/russian/` to `vendor/french/` - the `home_dir` value from the point 1
-    - `Russian` to `French` - the `title` value from the point 1
-    - `'ru'` to `'fr'` - the `home_uri` value from point 1
+    - `bx_ru` to `vend_fr` - the `name` value from the point 2
+    - `boonex/russian/` to `vendor/french/` - the `home_dir` value from the point 2
+    - `Russian` to `French` - the `title` value from the point 2
+    - `'ru'` to `'fr'` - the `home_uri` value from point 2
     - `_bx_rsn_` to `_vend_fr_` - like in point 4
 
 6. Change images in `modules/vendor/french/template/images/icons/` folder, use the following guide and PSD template to create new one, please use flag picture - [instructions on how to create module icon](https://github.com/unaio/una-vendor-test/wiki/Module-Icon)
