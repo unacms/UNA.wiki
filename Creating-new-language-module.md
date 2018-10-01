@@ -22,7 +22,8 @@ By default UNA supports English and Russian languages. If you want to translate 
 
 4. Edit `modules/vendor/french/install/langs/en.xml` file, by changing **only the following**:
     - change all language key prefixes to your own, for example from `_bx_rsn_` to `_vend_fr_`
-    - change translations from `Russian` to 'French`
+    - change translations from `Russian` to `French`
+    - change `<resources name="ru" flag="ru" title="Russian">` line at the top to `<resources name="fr" flag="fr" title="French">`
 
 5. Edit SQL files in `modules/vendor/french/install/sql/` folder by changing all occurrences of the following:
     - `bx_ru` to `vend_fr` - the `name` value from the point 2
