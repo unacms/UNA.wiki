@@ -33,11 +33,11 @@ By default UNA supports English and Russian languages. If you want to translate 
 
 6. Change images in `modules/vendor/french/template/images/icons/` folder, use the following guide and PSD template to create new one, please use flag picture - [instructions on how to create module icon](https://github.com/unaio/una-vendor-test/wiki/Module-Icon)
 
-7. It's recommended to translate from English, to do it go to `modules/vendor/french/data/langs/` folder, then:
-    - in `system` folder: remove 'ru.xml' file, 
-    - in `system` folder: copy `modules/boonex/english/data/langs/system/en.xml` file from English
-    - in `system` folder: then rename it from `en.xml` to `fr.xml`
-    - in `system` folder: edit `fr.xml` by changing the header:
+7. It's recommended to translate from English, to do it go to `modules/vendor/french/data/langs/` folder, then:   
+    **a)** in `system` folder: remove 'ru.xml' file    
+    **b)** in `system` folder: copy `modules/boonex/english/data/langs/system/en.xml` file from English    
+    **c)** in `system` folder: then rename it from `en.xml` to `fr.xml`    
+    **d)** in `system` folder: edit `fr.xml` by changing the header:    
 
         `<resources name="fr" flag="fr" title="French">`
 
@@ -45,9 +45,9 @@ By default UNA supports English and Russian languages. If you want to translate 
 
         `<string name="_lang_key"><![CDATA[Translate only here]]></string>`
 
-    - repeat the same for each module folder, but copy original English translation from `install/langs` folder in the module. For example for **Posts** module copy and rename `modules/boonex/posts/install/langs/en.xml` file to `bx_posts/fr.xml`   
+    **e)** repeat the same for each module folder, but copy original English translation from `install/langs` folder in the module. For example for **Posts** module copy and rename `modules/boonex/posts/install/langs/en.xml` file to `bx_posts/fr.xml`   
 
-    **NOTE:** Most of these steps can be automated with the special script which copies all english xml files to one place, type in UNA root folder - `phing package_all_langs` ([phing](https://www.phing.info/) binary must be installed). This way you will have all language files in `packages/en` folder
+    **NOTE:** Most of these steps can be automated with the special script which copies all english xml files to one place, type in UNA root folder - `phing package_all_langs` ([phing](https://www.phing.info/) binary must be installed). This way you will have all language files in `packages/en` folder. Then copy files from `packages/en` folder to `modules/vendor/french/data/langs/` folder. Then you will need to perform c), d), e) steps from above list.
 
     **NOTE:** to get translations for all modules refer to the [UNA GitHub repository](https://github.com/unaio/una).
 
