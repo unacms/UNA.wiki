@@ -26,12 +26,6 @@ So we need to create/update product(s) in Shopify Dashboard and UNA Shopify app.
 3. In 'Product availability' click Manage.
 4. Make sure to check the checkbox next to the name of your private app.
 
-* To make collections available:
-1. From Shopify admin navigate to Products -> Collections.
-2. Click the collection's name to open its details.
-3. In 'Product availability' click Manage.
-4. Make sure to check the checkbox next to the name of your private app.
-
 As we mentioned above main product's info is stored in Shopify, therefore you need to get so called Shopify product handle to register it in UNA Shopify app. To retrieve the product handle of a product you need to do the following:
 1. From Shopify admin navigate to Products.
 2. Click the product's name to open its details.
