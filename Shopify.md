@@ -13,7 +13,7 @@ Now lets configure the connection between your Shopify account and Shopify app i
 
 Now you may see your newly created App in Apps -> Manage private apps section. Open it and find 'Storefront access token' in 'Storefront API' section. Use it to fill in corresponding setting ('Storefront access token') in settings form which can be found in UNA -> Shopify (Shop) -> Settings. Enter automatically generated Shopify store URL (in our example it's your-store-com.myshopify.com) in 'Domain' field of settings form and save the form. Now you are ready to create products in Shopify Dashboard and UNA Shopify app.
 
-Now we need to create/update product(s) in Shopify Dashboard and UNA Shopify app. Lets start from Shopify Dashboard. You may create new products or update existing ones but the main purpose is to make them visible to newly created private app:
+So we need to create/update product(s) in Shopify Dashboard and UNA Shopify app. Lets start from Shopify Dashboard. You may create new products or update existing ones but the main purpose is to make them visible to newly created private app:
 * To create new product:
 1. From Shopify admin navigate to Products.
 2. Click 'Add product' and fill in the form.
