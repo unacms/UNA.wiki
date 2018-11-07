@@ -1,20 +1,23 @@
-This module allows you to easily transfer content from **Dolphin 7.2.x and upper** versions to an UNA site.
+This module allows easily to transfer content from **Dolphin 7.2.x and upper** versions to an UNA site.
 
 ### Installation & Configuration
-In order to perform the migration, you need to be sure that your **Dolphin script and UNA site** are located on the same server.
+In order to perform the migration, you need to be sure that your **Dolphin script and UNA site** are located on the same server. It is necessary to copy and past media files and to work dith database.
 
-**Note:** If you have some changes in original Dolhpin's database tables, it may influence on result transferred data.
+**Note:** If you have some changes in original Dolphin's database tables (espacially renamed or removed original fileds), it may influence on result transferred data.
 
-#### Installation:
-1. Download **Dolphin migration tool** App in **UNA Apps Market** and install it.
-
+### Installation:
+#### 1. Download **Dolphin migration tool** App in **UNA Apps Market** and install it.
 ![App Market](http://aqbsoft.com/img/2018-04-12_12-29-43.png)
+#### 2. On settings page you may found 2 options:
+* If account with the same NickName or Email already exists, then to overwrite its info.
+This option is useful if you already have account on current version with the same Nickname as in Dolphin. If you enable this option all existed on UNA accounts will be updated using profiles' info from Dolphin and don't forget that info of your current logged member may be also updated and you can be logged out.
+![Set Path](http://aqbsoft.com/img/2018-11-07_22-35-32.png)
 
-2. Defined on the **Settings page** path to the **root of the Dolphin script**. The simplest way to find path is to open **inc/header.php** file and copy **``` $dir['root'] ```** value, then put it to **Define path to the root Dolphin's folder** text box and save.
+* **Use NickName instead of Profile's FullName** - this option allows to set user's NickName instead of FullName.
+* **Transfer photo albums even if they are empty** - this options is usfull in case if you like trasnfer photo albums in cease if they are don't content any media files. There are only albums names, creation dates and uri.
 
-![Set Path](http://aqbsoft.com/img/2018-04-12_12-47-50.png)
-
-When you save the option, the script will perform tables check-up in Dolphin and select data with records to add them to migration list.
+When you you define the options specifically to your needs. You need to go to **Data Transfer** page, where you may see textbox - **Define path to the root Dolphin's folder** and two buttons (Save and Clean). Here you should 
+set path to the **root of the Dolphin script** and simplest way to find the path is to open **inc/header.php** file of your Dolphin script (which is located on the same server as UNA) and copy **``` $dir['root'] ```** value, then put it to **Define path to the root Dolphin's folder** text box and save. When you save the option, the script will perform tables check-up in Dolphin and select data with records.
 
 #### Content available for transfer:
 
@@ -35,9 +38,8 @@ When you save the option, the script will perform tables check-up in Dolphin and
 * Simple Messenger     -> **Jot Messenger**
 * Ray Chat          -> **Jot Messenger**
 * Timeline          -> **Timeline**
-
-
-3. Go to **Data Transfer** page, there you will find all available data for transfer.
+* Quotes          -> **Quote of the day**
+* Membership Levels -> **Paid Levels**, **Permissions**
 
 ![Transfer table](http://aqbsoft.com/img/2018-04-12_14-09-14.png)
 
