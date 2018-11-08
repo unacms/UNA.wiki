@@ -18,8 +18,8 @@ This option is useful if you already have account on current version with the sa
 
 * **Transfer photo albums even if they are empty** - this option is useful in case if you like to transfer photos albums, but they have no media content, thus only albums' names, creation date and uri will me transferred.
 
-When you set the settings specifically to your needs, go to **Data Transfer** page, where you may see textbox - **Define path to the root Dolphin's folder** and two buttons (Save and Clean). Here you should
-set path to the **root of the Dolphin script**. The simplest way to find the path is to open **inc/header.php** file of your Dolphin script (which is located on the same server as UNA) and copy **``` $dir['root'] ```** value, then put it to **Define path to the root Dolphin's folder** text box and save. When you save the option, the script will perform tables check-up in Dolphin and select data with records, you will list them in the table below.
+When you set the settings specifically to your needs, go to **Data Transfer** page, where you may see textbox - **Define path to the root Dolphin's folder** and two buttons (Save and Clean), where you should
+set the path to the **root of the Dolphin script**. The simplest way to find the path is to open **inc/header.php** file of your Dolphin script (which is located on the same server as UNA) and copy **``` $dir['root'] ```** value, then put it to **Define path to the root Dolphin's folder** text box and save, then you will see the list of the available for trasnfer content in table below.
 
 #### Available content for transfer (18 items):
 
@@ -71,7 +71,7 @@ You may select bulk of Data items for transfer using right checkbox and then to 
 
 **For example:** With media files, albums, groups and etc, also **comments** are transferred, with Profiles records their **friends** and **avatars**, with Groups, Events **participants** and pictures also are transferred. Thus, it may take more time then you expected.
 
-About **Membership levels module** transfer: It allows to transfer all custom membership levels and member's membership information (Date Start, Date End and Transaction ID), but membership actions will not be transferred, because Una and Dolphin have different levels actions set. It means If you have Gold membership level, it will be transferred and will be set for members who had it on Dolphin, but you need to add membership actions for it manually, by default it will have 0 action.
+About **Membership levels module** transfer: It allows to transfer all custom membership levels and member's membership information (Date Start, Date End and Transaction ID), but membership actions will not be transferred, because **Una ** and **Dolphin** have different levels actions set. It means If you have Gold membership level, it will be transferred and will be set for members who had it on Dolphin, but you need to add membership actions for Gold manually, by default there are 0 actions.
 
 ### Recommendation:
 If you have many records (for instance **more then 3000 Profiles** or more then **1000 events** with a lot of images), it would be better to perform each transfer separately. It means to select only one item from Transfer list and press **Start Transfer**.
