@@ -1,4 +1,4 @@
-This module allows easily to transfer content from **Dolphin 7.2.x and upper** versions to UNA site.
+This module allows to transfer content from **Dolphin 7.2.x and upper** versions to UNA site.
 
 ### Installation & Configuration
 In order to perform the migration, you need to be sure that your **Dolphin script and UNA site** are located on the same server. It is necessary to copy and past media files and to work with database.
