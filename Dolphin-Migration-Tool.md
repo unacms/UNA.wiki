@@ -1,9 +1,9 @@
-This module allows easily to transfer content from **Dolphin 7.2.x and upper** versions to an UNA site.
+This module allows easily to transfer content from **Dolphin 7.2.x and upper** versions to UNA site.
 
 ### Installation & Configuration
-In order to perform the migration, you need to be sure that your **Dolphin script and UNA site** are located on the same server. It is necessary to copy and past media files and to work dith database.
+In order to perform the migration, you need to be sure that your **Dolphin script and UNA site** are located on the same server. It is necessary to copy and past media files and to work with database.
 
-**Note:** If you have some changes in original Dolphin's database tables (espacially renamed or removed original fileds), it may influence on result transferred data.
+**Note:** If you have some changes in original Dolphin's database tables (especially renamed or removed original fields), it may influence on transferred data and migration process.
 
 ### Installation:
 #### 1. Download **Dolphin migration tool** App in **UNA Apps Market** and install it.
@@ -11,15 +11,17 @@ In order to perform the migration, you need to be sure that your **Dolphin scrip
 #### 2. On settings page you may found 2 options:
 * If account with the same NickName or Email already exists, then to overwrite its info.
 This option is useful if you already have account on current version with the same Nickname as in Dolphin. If you enable this option all existed on UNA accounts will be updated using profiles' info from Dolphin and don't forget that info of your current logged member may be also updated and you can be logged out.
+
 ![Set Path](http://aqbsoft.com/img/2018-11-07_22-35-32.png)
 
-* **Use NickName instead of Profile's FullName** - this option allows to set user's NickName instead of FullName.
-* **Transfer photo albums even if they are empty** - this options is usfull in case if you like trasnfer photo albums in cease if they are don't content any media files. There are only albums names, creation dates and uri.
+* **Use NickName instead of Profile's FullName** - this option allows to set user's **NickNames**instead of **FullName**.
 
-When you you define the options specifically to your needs. You need to go to **Data Transfer** page, where you may see textbox - **Define path to the root Dolphin's folder** and two buttons (Save and Clean). Here you should 
-set path to the **root of the Dolphin script** and simplest way to find the path is to open **inc/header.php** file of your Dolphin script (which is located on the same server as UNA) and copy **``` $dir['root'] ```** value, then put it to **Define path to the root Dolphin's folder** text box and save. When you save the option, the script will perform tables check-up in Dolphin and select data with records.
+* **Transfer photo albums even if they are empty** - this options is useful in case if you like to transfer photos albums without media files, thus only albums' names, creation date and uri will me transferred.
 
-#### Content available for transfer:
+When you set the settings specifically to your needs, go to **Data Transfer** page, where you may see textbox - **Define path to the root Dolphin's folder** and two buttons (Save and Clean). Here you should
+set path to the **root of the Dolphin script**. The simplest way to find the path is to open **inc/header.php** file of your Dolphin script (which is located on the same server as UNA) and copy **``` $dir['root'] ```** value, then put it to **Define path to the root Dolphin's folder** text box and save. When you save the option, the script will perform tables check-up in Dolphin and select data with records, you will list them in the table below.
+
+#### Available content for transfer (18 items):
 
 **Dolphin Data           -> UNA Apps**
 * Profiles             -> **Persons App**
@@ -41,33 +43,35 @@ set path to the **root of the Dolphin script** and simplest way to find the path
 * Quotes          -> **Quote of the day**
 * Membership Levels -> **Paid Levels**, **Permissions**
 
-![Transfer table](http://aqbsoft.com/img/2018-04-12_14-09-14.png)
+![Content Table](http://aqbsoft.com/img/2018-11-07_22-40-53.png)
 
 ### Table columns:
-* **Data** - is name of the data for transfer.
+* **Data** - data for transfer.
 
-* **Records number** - is maximum records number which can be transferred to **UNA site**.
+* **Records number** - maximum records number which can be transferred to **UNA site**.
 
 **Note:** Real transferred number may differ from **Records number**, because there are a few conditions and filters through which each record should be passed prior to transfer.
 
-**For example:** If you try to transfer a member with existed **Nickname**, this Profile will not be skipped.
+**For example:** you get differ timeline records, because modules for counted activities are no longer exist for UNA site and can not be transferred from Dolphin. If you try to transfer a member with existed **Nickname**, neither Profile nor its content will be transferred.
  
 * **Status** - shows the migration status.
 Possible variants: _Not started Yet_, _Already started_, _Finished_, _Error occurred_. The first two variants allow you to run migration again.
-* **Actions** - When you start migration for selected Data, additional _**special field**_ will be created in the main table for transferring. This field allows control of already migrated records.
+* **Actions** - When you start migration for selected Data, new _**special field**_ will be created in the main tables for transferring. This field allows to control already migrated records.
 
 There are two buttons in **Actions column** exist:
 
-1) **Remove additional fields for transfer** - If you click on it, _**special field**_ will be removed from the main table and you will have original table's structure.
+1) **Remove additional fields for transfer** - If you click on it, _**special field**_ will be removed from the main table and you will have original table's structure. You may perform this action in case if you like to transfer the all content and would like to remove the module. So, you may clean tables first and then uninstall.
 
-2) **Remove transferred content** - This option allows to remove all records which were transferred for selected Data. It may be useful in case if you want to test how transferred content may look or remove content appeared due to incorrect transferring and etc...
+2) **Remove transferred content** - This option allows to remove all records which were transferred for selected Data. It may be useful in case if you want to test how transferred content may look or to remove content due to incorrect transferring and etc...
 
 ### How to run migration:
-You may select bulk of Data items for transfer using right checkbox and then press **Star Transfer** button at the very left bottom of the page. When the transfer is finished you will see popup alert with appropriate status. Also each button has confirmation message appeared before execution.
+You may select bulk of Data items for transfer using right checkbox and then to press **Start Transfer** button at the very left bottom of the page. When the transfer is finished you will see popup alert with appropriate status. Also each button has confirmation message appeared before execution and green records are appeared as result of the transfer for each line.
 
-**Note:** In process of Data transferring in spite of main table's records will be transferred additional information as well.
+**Note:** In process of Data transferring with main content also additional information may be transferred.
 
-**For example:** With media files, albums, groups and etc, also **comments** will be transferred, with Profiles records their **friends** and **avatars** will be transferred, with Groups, Events **participants** and pictures also will be transferred. Thus, it may take more time then you expected.
+**For example:** With media files, albums, groups and etc, also **comments** are transferred, with Profiles records their **friends** and **avatars**, with Groups, Events **participants** and pictures also are transferred. Thus, it may take more time then you expected.
+
+About **Membership levels module** transfer: It allows to transfer all custom membership levels and member's membership information (Date Start, Date End and Transaction ID), but membership actions will not be transferred, because Una and Dolphin have different levels actions set. It means If you have Gold membership level, it will be transferred and will be set for members who had it on Dolphin, but you need to add membership actions for it manually, by default it will have 0 action.
 
 ### Recommendation:
 If you have many records (for instance **more then 3000 Profiles** or more then **1000 events** with a lot of images), it would be better to perform each transfer separately. It means to select only one item from Transfer list and press **Start Transfer**.
