@@ -14,7 +14,7 @@ This option is useful if you already have account on current version with the sa
 
 ![Set Path](http://aqbsoft.com/img/2018-11-07_22-35-32.png)
 
-* **Use NickName instead of Profile's FullName** - this option allows to set user's **NickNames**instead of **FullName**.
+* **Use NickName instead of Profile's FullName** - this option allows to set user's **NickNames** instead of **FullNames**.
 
 * **Transfer photo albums even if they are empty** - this options is useful in case if you like to transfer photos albums without media files, thus only albums' names, creation date and uri will me transferred.
 
