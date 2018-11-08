@@ -16,7 +16,7 @@ This option is useful if you already have account on current version with the sa
 
 * **Use NickName instead of Profile's FullName** - this option allows to set user's **NickNames** instead of **FullNames**.
 
-* **Transfer photo albums even if they are empty** - this options is useful in case if you like to transfer photos albums without media files, thus only albums' names, creation date and uri will me transferred.
+* **Transfer photo albums even if they are empty** - this option is useful in case if you like to transfer photos albums, but they have no media content, thus only albums' names, creation date and uri will me transferred.
 
 When you set the settings specifically to your needs, go to **Data Transfer** page, where you may see textbox - **Define path to the root Dolphin's folder** and two buttons (Save and Clean). Here you should
 set path to the **root of the Dolphin script**. The simplest way to find the path is to open **inc/header.php** file of your Dolphin script (which is located on the same server as UNA) and copy **``` $dir['root'] ```** value, then put it to **Define path to the root Dolphin's folder** text box and save. When you save the option, the script will perform tables check-up in Dolphin and select data with records, you will list them in the table below.
