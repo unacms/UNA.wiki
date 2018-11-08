@@ -8,7 +8,7 @@ In order to perform the migration, you need to be sure that your **Dolphin scrip
 ### Installation:
 #### 1. Download **Dolphin migration tool** App in **UNA Apps Market** and install it.
 ![App Market](http://aqbsoft.com/img/2018-04-12_12-29-43.png)
-#### 2. On settings page you may found 2 options:
+#### 2. On settings page you may found 3 options:
 * If account with the same NickName or Email already exists, then to overwrite its info.
 This option is useful if you already have account on current version with the same Nickname as in Dolphin. If you enable this option all existed on UNA accounts will be updated using profiles' info from Dolphin and don't forget that info of your current logged member may be also updated and you can be logged out.
 
