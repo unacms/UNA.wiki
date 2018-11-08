@@ -71,7 +71,7 @@ You may select bulk of Data items for transfer using right checkbox and then to 
 
 **For example:** With media files, albums, groups and etc, also **comments** are transferred, with Profiles records their **friends** and **avatars**, with Groups, Events **participants** and pictures also are transferred. Thus, it may take more time then you expected.
 
-About **Membership levels module** transfer: It allows to transfer all custom membership levels and member's membership information (Date Start, Date End and Transaction ID), but membership actions will not be transferred, because **Una ** and **Dolphin** have different levels actions set. It means If you have Gold membership level, it will be transferred and will be set for members who had it on Dolphin, but you need to add membership actions for Gold manually, by default there are 0 actions.
+About **Membership levels module** transfer: It allows to transfer all custom membership levels and member's membership information (Date Start, Date End and Transaction ID), but membership actions will not be transferred, because **Una** and **Dolphin** have different levels actions set. It means If you have Gold membership level, it will be transferred and will be set for members who had it on Dolphin, but you need to add membership actions for Gold manually, by default there are 0 actions.
 
 ### Recommendation:
 If you have many records (for instance **more then 3000 Profiles** or more then **1000 events** with a lot of images), it would be better to perform each transfer separately. It means to select only one item from Transfer list and press **Start Transfer**.
