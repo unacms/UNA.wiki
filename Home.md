@@ -15,6 +15,7 @@
 ## Getting Started
 - [[Requirements|Requirements]]
 - [[Installation|Installation]]
+- [[Upgrade|Upgrade]]
 - [[FAQ|FAQ]]
 - [[Cloud FAQ|Cloud-FAQ]]
 
