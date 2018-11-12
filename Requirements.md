@@ -7,4 +7,4 @@
     - **curl, gd, mbstring, json, fileinfo, zip, openssl, exif** modulest must be enabled
 - MySQL 5.5.3 (starting from 9.0.0-RC5)
 - Apache compatible or Nginx web-server (other web-servers may require special setup for rewrite rules)
-- Ffmpeg binary must be allowed to be run
+- **Ffmpeg** binary must be allowed to be run
