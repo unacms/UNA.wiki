@@ -12,7 +12,9 @@
 
 You can enable/disable automatic updates in **Studio > Settings > System > Site Settings > Enable auto-update**.  
 
-If you have very minor modifications and you want update script to overwrite it then you can enable the following setting: **Studio > Settings > System > Site Settings > Force auto-update, even if some files were modified**, it will make updates to work if less than 5% of files are modified. 
+If you have very minor modifications and you want update script to overwrite it then you can enable the following setting:   
+**Studio > Settings > System > Site Settings > Force auto-update, even if some files were modified**  
+it will make updates to work if less than 5% of files are modified. 
 
 If **more than 5% of files are modified** then it's better to merge changes manually to avoid problems with the update. 
 
