@@ -14,9 +14,9 @@ You can enable/disable automatic updates in **Studio > Settings > System > Site 
 
 If you have very minor modifications and you want update script to overwrite it then you can enable the following setting: **Studio > Settings > System > Site Settings > Force auto-update, even if some files were modified**, it will make updates to work if less than 5% of files are modified. 
 
-If more than 5% of files are modified then it's better to merge changes manually to avoid problems with the update. 
+If **more than 5% of files are modified** then it's better to merge changes manually to avoid problems with the update. 
 
-Another option if more than 5% of files are modified is to overwrite any changes you've made in source code, then you need to change the following line in `inc/classes/BxDolInstallerUtils.php` file:
+Another option if **more than 5% of files are modified** is to overwrite any changes you've made in source code, then you need to change the following line in `inc/classes/BxDolInstallerUtils.php` file:
 ```php
 define('BX_FORCE_AUTOUPDATE_MAX_CHANGED_FILES_PERCENT', 0.05);
 ```
