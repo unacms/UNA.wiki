@@ -22,7 +22,7 @@ By default Authorization Code grant type is used, to use other grant types speci
 
 ## CORS
 
-To make cross domain requests to the API, you need to specify origin URLs in `cors` field in `bx_oauth_clients` table as comma separated string for the desired key&secret pair, or specify `*` to allow any domain. By default this field is empty, it means that only requests from the same domain are allowed.
+To make cross domain requests to the API, you need to specify origin URLs in `bx_oauth_allowed_origins` table where `client_id` is `id` from from `bx_oauth_clients` table and `url` field is URL which is used to make requests from. By default only requests from the same domain are allowed.
 
 ## Public API
 
