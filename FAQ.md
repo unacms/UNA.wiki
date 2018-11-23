@@ -1,4 +1,3 @@
-# FAQ
 
 ## 1. How to change "Privacy Policy" and "Terms Of Use" pages ?
 
