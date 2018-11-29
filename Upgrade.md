@@ -4,7 +4,7 @@
 
 - Go to **Studio > Dashboard** then click/tap **Upgrade**
 
-- After your system is updated (usually within a minute) go to **Studio > Apps Market > Updates** and apply all available updates. 
+- After your system is updated (usually within a minute) go to **Studio > Apps Market > Updates** and apply all available modules updates. 
 
 - After all updates are applied, try to reload the page to see if there are more than 1 update for the same module and apply it again until there are no more updates available on this page.
 
