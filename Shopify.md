@@ -1,6 +1,6 @@
 If you plan to sell goods via your site and/or allow your members to do it then the Shopify integration module will help you to do this.
 
-Firstly if you are a seller you should register a Shopify account [here](https://shopify.com/). If you don't plan to use online store from Shopify then you may select the cheapest plan, which allows the use of private apps and sales channels. All products would be stored in your Shopify account. You may manage them via Shopify Dashboard, which can be accessed using the URL like the following: https://your-store-com.myshopify.com/admin/ where 'your-store-com' is automatically generated store name (domain). You may add products via Shopify Dashboard -> Products.
+Firstly if you are a seller you should register a Shopify account [here](https://shopify.com/). You need to use at least **Basic** plan to have access to products via API. All products would be stored in your Shopify account. You may manage them via Shopify Dashboard, which can be accessed using the URL like the following: https://your-store-com.myshopify.com/admin/ where 'your-store-com' is automatically generated store name (domain). You may add products via Shopify Dashboard -> Products.
 
 Now lets configure the connection between your Shopify account and Shopify app in UNA. At the very beginning we need to generate an access token:
 1. From your Shopify admin, go to 'Apps'.
