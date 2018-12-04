@@ -4,9 +4,7 @@
 **Modules** are separate, complete, independent piece of code which can be added or removed at any time.
 
 
-
-[[/images/architecture-diagram.png|alt=Trident architecture diagram]]
-
+![UNA Architecture Diagram](images/architecture-diagram.png)
 
 **M** - Model, `*Db` classes
 
