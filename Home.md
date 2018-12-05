@@ -47,6 +47,9 @@
 - [Charts](https://github.com/unaio/una/wiki/Charts)
 - [Dolphin Migration Tool](https://github.com/unaio/una/wiki/Dolphin-Migration-Tool)
 
+## Template Apps
+- [Protean](https://github.com/unaio/una/wiki/Protean)
+
 ## Integration Apps
 - [[Snipcart|Snipcart]]
 - [[Shopify|Shopify]]
