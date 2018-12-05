@@ -5,7 +5,7 @@ For example if your site has `https://mysite.una.io` URL, then you need to enter
 
 ## 2. How to use own domain for my site in UNA Cloud?
 
-Go to your DNS management page, usually it's in your registrar (where you bought the domain) then add `A` DNS record pointing to your UNA site IP, which can be found here on your Networks page - https://una.io/page/hosting-api-subscriptions-user.
+Go to your DNS management page, usually it's in your registrar (where you bought the domain) then add `A` DNS record pointing to your UNA site IP, which can be found here on your Networks page - https://una.io/page/hosting-api-subscriptions-user. **You need to do this before changing domain in UNA interface.**
 
 If you want to use own domain for Rocket.Chat as well, then you need to add subdomain for the chat, for example you can add `A` DNS record for `chat` subdomain pointing to the same IP.
 
