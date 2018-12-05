@@ -40,7 +40,7 @@
 
 ### Main differences in directories structure from Dolphin 7
 
-1. Template folder contains only base files, particular template files (which can override base files are located in particular template module), the same is for template files in module
+1. Template folder contains only base files, particular template files (which can override base files) are located in particular template module, the same is for template files in module
 2. Language file is now located in particular language module, generated language cache file is in `/cache/` folder
 3. Modules may not store files directly in own folder structure, instead they must use system `/logs/`, `/tmp/` folders and **Storage** object
 4. No more `/administration/` folder, instead there is `/studio/`, which contains functionality related to site configuration only, other administration functionality is moved to the user side controlled by membership levels, there are build-in **Moderator** and **Administrator** ACL levels
