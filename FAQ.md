@@ -83,3 +83,12 @@ Edit `inc/header.inc.php` file, the following string:
 define('BX_DOL_URL_ROOT', 'http://example.com/path-to-una/'); ///< site url
 ```
 Then clear `/cache/` and  `/cache_public/` folders (leave only .htaccess file there)
+
+## 10. How UNA cronjob should look like ?
+
+UNA cronjob should run every minute and look like this:
+```php
+* * * * * /path/to/php /path/to/una/periodic/cron.php
+```
+You can see if it's running properly by going to: Studio > Dashboard > Host Tools > Server Audit  
+**Last cron jobs execution** value should be within a minute from you local time.
