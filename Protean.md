@@ -22,7 +22,9 @@ Template app is a special type of UNA app (module). It allows to customize the a
 17. **Custom Styles** - this section allows to add some custom CSS styles for specific layout elements which aren't covered with the previous sections.
 18. **Tablet** and **Mobile Viewports** - these sections allow to change scaling for Tablet and Mobile viewports.
 
-Also the styles customizer supports **Mixes**. Mix is a set of styles which can be created/edited/deleted and exported/imported in the customizer. By default, Protean template has **System** and **Neat** mixes. Default mixes cannot be customized, but if you want to make some minor changes in an existed mix, you may create a new mix which will coppy the one you want to modify. To do so, you need to click with **Add New Mix** button in the top right corner of the Styles page and fill in the form in an appeared popup. In **Duplicate from** field you need to select the mix you want to modify. Doing so, you'll get a full coty of the mix which is available for modifying. [[/images/protean/02.png|alt=Add New Mix popup]]
+Also the styles customizer supports **Mixes**. Mix is a set of styles which can be created/edited/deleted and exported/imported in the customizer. By default, Protean template has **System** and **Neat** mixes. Default mixes cannot be customized, but if you want to make some minor changes in an existed mix, you may create a new mix which will coppy the one you want to modify. To do so, you need to click with **Add New Mix** button in the top right corner of the Styles page and fill in the form in an appeared popup. In **Duplicate from** field you need to select the mix you want to modify. Doing so, you'll get a full coty of the mix which is available for modifying. 
+
+[[/images/protean/02.png|alt=Add New Mix popup]]
 
 To export styles you need to click with **Export Mix** button in the top right corner of the Styles page. To import styles you need to use **Import Mix** button located in the same place. To perform these actions styles are saved in JSON file, like _my-mix.json_
 
