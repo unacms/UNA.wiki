@@ -47,6 +47,9 @@
 - [Charts](https://github.com/unaio/una/wiki/Charts)
 - [Dolphin Migration Tool](https://github.com/unaio/una/wiki/Dolphin-Migration-Tool)
 
+## Premium Apps
+- [Market](https://github.com/unaio/una/wiki/Market)
+
 ## Template Apps
 - [Protean](https://github.com/unaio/una/wiki/Protean)
 
