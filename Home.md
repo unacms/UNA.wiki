@@ -49,6 +49,7 @@
 
 ## Premium Apps
 - [Market](https://github.com/unaio/una/wiki/Market)
+- [Polls](https://github.com/unaio/una/wiki/Polls)
 
 ## Template Apps
 - [Protean](https://github.com/unaio/una/wiki/Protean)
