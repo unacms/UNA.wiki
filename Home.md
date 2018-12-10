@@ -42,10 +42,11 @@
 - [2FA (two factor) authentication](https://github.com/unaio/una/wiki/2FA-(two-factor)-authentication)
 
 ## Core Apps
-- [Quote of the Day](https://github.com/unaio/una/wiki/Quote-of-the-Day)
-- [Map Show](https://github.com/unaio/una/wiki/Map-Show)
 - [Charts](https://github.com/unaio/una/wiki/Charts)
 - [Dolphin Migration Tool](https://github.com/unaio/una/wiki/Dolphin-Migration-Tool)
+- [Map Show](https://github.com/unaio/una/wiki/Map-Show)
+- [Quote of the Day](https://github.com/unaio/una/wiki/Quote-of-the-Day)
+- [Timeline](https://github.com/unaio/una/wiki/Timeline)
 
 ## Premium Apps
 - [Market](https://github.com/unaio/una/wiki/Market)
