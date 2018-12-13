@@ -2,7 +2,7 @@ Template Apps provide possibilities to have exclusive look of the site without c
 
 ## Ocean
 
-Design template for early development builds of UNA. Is fine for trainging purposes to learn all UNA's template principles.
+Design template for early development builds of UNA. Is fine for training purposes to learn all UNA's template principles.
 
 ## Protean
 
