@@ -18,14 +18,16 @@ Copyright is showing when you hover mouse over copyright symbol in bottom right 
 
 ## 3. How to generate Google Maps API Key ?
 
-Go to https://console.developers.google.com/ and create new project, when new project is created (select it if it isn't selected automatically) go to Credentials > Create Credentials > API Key, copy created API key and insert it in UNA Studio > Settings > General > Google Maps API Key, then go to Library:
+Go to https://console.developers.google.com/ and create new project, when new project is created (select it if it isn't selected automatically) go to Credentials > Create Credentials > API Key, copy created API key and insert it in UNA Studio > Settings > General > Google Maps API Key, then go to Library:  
 [[/images/faq/google-maps-api-key-1.png|alt=UNA FAQ how to generate Google API key]]
-Then enable the following APIs:
+
+Then enable the following APIs:  
 - Google Maps JavaScript API
 - Google Maps Geocoding API
 - Google Static Maps API
-- Google Places API Web Service
-Additionally, according to recent changes you also need to add Billing Account to your project:
+- Google Places API Web Service  
+
+Additionally, according to recent changes you also need to add Billing Account to your project:  
 [[/images/faq/google-maps-api-key-2.png|alt=UNA FAQ how to add Google Billing Account]]
 
 ## 4. How to manually reset the password ?
