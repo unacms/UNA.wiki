@@ -31,4 +31,4 @@ Then go to Studio > OAuth2 Server > click "Add New Client", enter any title (for
 - `Id`: previously generated in UNA Client Key (for example: `wyncwafugq`)
 - `Secret`: previously generated in UNA Client Secret (for example: `sg45wf6myz3tsbn2stqb7ewky4ybevua`)  
 
-Then click "Save Changes". After this configuration users should be able to login to chat by clicking on separate button above login and password inputs, users will be redirected to your UNA site for the confirmation, after confirmation users will be redirected back to the chat and will be already logged in.
+Then click "Save Changes". After this configuration users should be able to login to the chat by clicking on separate button above login and password inputs, users will be redirected to your UNA site for the confirmation, after confirmation users will be redirected back to the chat and will be already logged in.
