@@ -10,7 +10,7 @@ While inherently designed as a multi-user community platform, UNA can be used as
 
 Since the primary purpose of UNA is to power a website, like most other sites UNA has to be installed to a web-hosting server. It can be used for a public or private site.
 
-Hosting server needs to be configured correctly for UNA, which means that full access to the entire server is required. A dedicated server or a cloud-hosting virtual server work best. As a guide, it is recommended to use a server with at least 4Gb of RAM and at least 64Gb of disk space.
+The hosting server needs to be configured correctly for UNA, which means that full access to the entire server is required. A dedicated server or a cloud-hosting virtual server work best. As a guide, it is recommended to use a server with at least 4Gb of RAM and at least 64Gb of disk space.
 
 Once installed on a hosting server UNA creates a fully operational website, ready for customisation. Over time you can activate various UNA apps, install new ones, update them and adjust site settings. 
 
