@@ -10,7 +10,7 @@ Go to your DNS management page, usually it's in your registrar (where you bought
 
 Please note that your need separate domain for Rocket.Chat as well, so you need to add subdomain for the chat, for example you can add `A` DNS record for `chat` subdomain pointing to the same IP.
 
-Then wait some time until your domain and chat subdomain are resolving to the new IP (usually within 1 hour, but can take up to 48 hours), then go to your Networks page - https://una.io/page/hosting-api-subscriptions-user, edit your cloud configuration and enter your new domain for the site and optionally for the Rocket.Chat as well.
+Then wait some time until your domain and chat subdomain are resolving to the new IP (usually within 1 hour, but can take up to 48 hours), then go to your Networks page - https://una.io/page/hosting-api-subscriptions-user, edit your cloud configuration and enter your new domain for the site and for the chat.
 
 ## 3. How to configure Rocket.Chat in UNA Cloud?
 
