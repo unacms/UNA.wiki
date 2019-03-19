@@ -62,6 +62,6 @@ We review every line of newly added code, before it goes to production.
 
 It allows us to solve any problems quickly, thanks to modern technologies which helps to communicate within the team, even if someone isn't on the work place.
 
-**15. Testing issues on almost every possible device using BrowserStack**
+**15. Testing issues on almost every possible device using [BrowserStack](http://browserstack.com/) **
 
-[[/images/browserstack-logo-300x158.png|alt=BrowserStack]](http://browserstack.com/)
+![BrowserStack](images/browserstack-logo-300x158.png)
