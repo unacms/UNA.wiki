@@ -64,4 +64,4 @@ It allows us to solve any problems quickly, thanks to modern technologies which 
 
 **15. Testing issues on almost every possible device using BrowserStack**
 
-[[/images/browserstack-logo-300x158.png|alt=BrowserStack]]
+[[/images/browserstack-logo-300x158.png|alt=BrowserStack]](http://browserstack.com/)
