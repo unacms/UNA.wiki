@@ -104,16 +104,16 @@ You can see if it's running properly by going to: Studio > Dashboard > Host Tool
 You need to install 'SMTP Mailer' module first.
 Use the following settings in 'Studio > SMTP Mailer':
 
-Enable SMTP Mailer: true
-SMTP Authentication: true
-SMTP Username: **your Gmail email**
-SMTP Password: **your Gmail password**
-SMTP Server Name: smtp.gmail.com
-SMTP Server Port: 587
-Secure Connection: TLS
-Allow self-signed certificates: false
-'From' Name: **your site name**
-Override Default Sender: **your Gmail email**
+* Enable SMTP Mailer: true
+* SMTP Authentication: true
+* SMTP Username: **your Gmail email**
+* SMTP Password: **your Gmail password**
+* SMTP Server Name: smtp.gmail.com
+* SMTP Server Port: 587
+* Secure Connection: TLS
+* Allow self-signed certificates: false
+* 'From' Name: **your site name**
+* Override Default Sender: **your Gmail email**
 
 Change values in **bold** to your own.
 Please note some limits apply on how many emails can be send per certain period of time.
