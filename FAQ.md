@@ -99,7 +99,7 @@ UNA cronjob should run every minute and look like this:
 You can see if it's running properly by going to: Studio > Dashboard > Host Tools > Server Audit  
 **Last cron jobs execution** value should be within a minute from you local time.
 
-## 10. How to use my gmail.com email to send messages in UNA ?
+## 11. How to use my gmail.com email to send messages in UNA ?
 
 You need to install 'SMTP Mailer' module first.
 Use the following settings in 'Studio > SMTP Mailer':
