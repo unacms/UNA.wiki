@@ -117,3 +117,5 @@ Use the following settings in 'Studio > SMTP Mailer':
 
 Change values in **bold** to your own.
 Please note some limits apply on how many emails can be send per certain period of time.
+
+If you have "Sign-in attempt was blocked" error, then go to [Google security settings page](https://myaccount.google.com/security?pli=1&hl=en&nlr=1) and disable "Allow less secure apps" option.
