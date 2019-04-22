@@ -1,1 +1,1 @@
-This is for a **test footer** ## notice
+This is for a **test footer** * notice
