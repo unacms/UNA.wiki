@@ -107,3 +107,16 @@ find ./storage -type f -exec chown 666 {} \;
 find ./storage -type d -exec chown 777 {} \;
 ```
 
+The last step is to set cron jobs, you need to add special command to run every minute:
+```
+* * * * * /path/to/php /path/to/your/site/with/slash/at/the/end/periodic/cron.php
+```
+Where `* * * * *` means every minute, and `/path/to/php /path/to/your/site/with/slash/at/the/end/periodic/cron.php` is the actual command.  
+Usually it can be done by running the following command in terminal:
+```shell
+crontab -e
+```
+Or using some other tools in your site control panel.
+
+
+After above operations your UNA site should be working.
