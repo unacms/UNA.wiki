@@ -69,7 +69,7 @@ define('BX_SYSTEM_FFMPEG', '/path/to/your/site/with/slash/at/the/end/plugins/ffm
 ```
 
 Then you need to create missing folders, run the following commands in terminal considering you are located in the root of your UNA site:
-```
+```shell
 mkdir cache cache_public 
 echo 'Deny from all' > ./cache/.htaccess
 echo 'Options -Indexes' > ./cache_public/.htaccess
