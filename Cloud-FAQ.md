@@ -35,7 +35,7 @@ Then click "Save Changes". After this configuration users should be able to logi
 
 ## 4. How to migrate from UNA Cloud to other hosting ?
 
-**Please note**, some advanced knowledge is required to perform this, or you can ask hosting support where your site is moved to do it for your, you will just need to provide them your site backup and these instructions. These instructions assume that you are using *nix OS and you have terminal/SSH access to the site where UNA site need to be moved. 
+**Please note**, some advanced knowledge is required to perform this, or you can ask hosting support (where your site is moved to) to do it for your, you will just need to provide them your site backup and these instructions. These instructions assume that you are using *nix OS and you have terminal/SSH access to the site where UNA site need to be moved. 
 
 You can download full backup of your site at any time, by pressing "Export" button. After some time archive with site and database backup will be generated. If you have very large site then this may not work, then please ask support to move the site for you. 
 
