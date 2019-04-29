@@ -37,12 +37,18 @@ Then click "Save Changes". After this configuration users should be able to logi
 
 **Please note**, some advanced knowledge is required to perform this, or you can ask hosting support (where your site is moved to) to do it for your, you will just need to provide them your site backup and these instructions. These instructions assume that you are using *nix OS and you have terminal/SSH access to the site where UNA site need to be moved. 
 
+**Download backup**
+
 You can download full backup of your site at any time, by pressing "Export" button. After some time archive with site and database backup will be generated. If you have very large site then this may not work, then please ask support to move the site for you. 
+
+**Unpack backup**
 
 Then on another hosting you need to unpack your site to the desired directory, please note that after unpacking all files will be in `html` folder, so it maybe you will need to move files to the desired location after unpacking. You can type the following command in terminal to unpack the archive:
 ```shell
 tar -xzf mysite_2019-04-29_382108032afca2e7f91ba32e4a71b8b5.tgz
 ```
+
+**Import database**
 
 Among unpacked files there is `db_dump.sql` file, which is dump of you MYSQL database. Please note that this file may contain multibyte characters(like Emoji) and you need properly import it to not damage these symbols. After creating database make sure that default database collation is set to `utf8mb4_unicode_ci`. Then create special file in the same folder as `db_dump.sql` to perform import, let's name it `db_dump_import_mb4.sql`:
 ```sql
@@ -60,6 +66,7 @@ After database import is completed you can remove both files:
 rm -f db_dump_import_mb4.sql db_dump.sql
 ```
 
+**Set configuration**
 
 Then you need to change configuration in inc/header.inc.php` file, change the following lines:
 ```php
@@ -80,6 +87,8 @@ define('BX_DATABASE_NAME', 'yournewdatabase'); ///< db name
 ...
 ```
 
+**Add missing folders**
+
 Then you need to create missing folders, run the following commands in terminal considering you are located in the root of your UNA site:
 ```shell
 mkdir cache cache_public 
@@ -89,6 +98,8 @@ echo '<FilesMatch "^.*\.php|.*\.php5$">' >> ./cache_public/.htaccess
 echo 'ForceType application/x-httpd-php-source' >> ./cache_public/.htaccess
 echo '</FilesMatch>' >> ./cache_public/.htaccess
 ```
+
+**Set files permissions**
 
 Now you should have your site working already, but most probably you'll need to set special permissions for files and folders.  
 **Please note** that, if your web-server is run under the same user as your UNA files owner you can skip it, you can check if folders are writable already by going to Studio > Dashboard > Host Tools > Permissions or if you have some permissions errors when you try to access the site.  
@@ -106,6 +117,7 @@ find ./tmp -type d -exec chown 777 {} \;
 find ./storage -type f -exec chown 666 {} \;
 find ./storage -type d -exec chown 777 {} \;
 ```
+**Set cron jobs**
 
 The last step is to set cron jobs, you need to add special command to run every minute:
 ```
@@ -118,5 +130,3 @@ crontab -e
 ```
 Or using some other tools in your site control panel.
 
-
-After above operations your UNA site should be working.
