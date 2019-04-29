@@ -32,3 +32,69 @@ Then go to Studio > OAuth2 Server > click "Add New Client", enter any title (for
 - `Secret`: previously generated in UNA Client Secret (for example: `sg45wf6myz3tsbn2stqb7ewky4ybevua`)  
 
 Then click "Save Changes". After this configuration users should be able to login to the chat by clicking on separate button above login and password inputs, users will be redirected to your UNA site for the confirmation, after confirmation users will be redirected back to the chat and will be already logged in.
+
+## 3. How to migrate from UNA Cloud to other hosting ?
+
+**Please note**, some advanced knowledge is required to perform this, or you can ask hosting support where your site is moved to do it for your, you will just need to provide them your site backup and these instructions.
+
+You can download full backup of your site at any time, by pressing "Export" button. After some time archive with site and database backup will be generated. If you have very large site then this may not work, then please ask support to move the site for you. 
+
+Then on another hosting you need to unpack your site to the desired directory, please note that after unpacking all files will be in `html` folder, so it maybe you will need to move files to the desired location after unpacking. You can type the following command in terminal to unpack file:
+```bash
+tar -xzf mysite_2019-04-29_382108032afca2e7f91ba32e4a71b8b5.tgz
+```
+
+Among unpacked files there is `db_dump.sql` file, which is dump of you MYSQL database. Please note that this file may contain multibyte characters(like Emoji) and you need properly import it to not damage these symbols. After creating database make sure that default database collation is set to `utf8mb4_unicode_ci`. Then create special file in the same folder as `db_dump.sql` to perform import, let's name it `db_dump_import_mb4.sql`:
+```sql
+USE yournewdatabase;
+SET NAMES 'utf8mb4';
+SOURCE db_dump.sql;
+EXIT
+```
+Then run this new file to perform import, type in terminal:
+```bash
+mysql -u yourdatabaseusername -p yournewdatabase < db_dump_import_mb4.sql
+```
+
+Then you need to change configuration in inc/header.inc.php` file, change the following lines:
+```php
+...
+define('BX_DOL_URL_ROOT', 'https://your-site-domain.com/'); ///< site url
+...
+define('BX_DIRECTORY_PATH_ROOT', '/path/to/your/site/with/slash/at/the/end/'); ///< site path
+...
+define('BX_SYSTEM_JAVA', '/path/to/java'); ///< path to java binary
+define('BX_SYSTEM_FFMPEG', '/path/to/your/site/with/slash/at/the/end/plugins/ffmpeg/ffmpeg.exe'); ///< path to ffmpeg binary
+...
+```
+
+Then you need to create missing folders, run the following commands in terminal considering you are located in the root of your UNA site:
+```
+mkdir cache cache_public 
+echo 'Deny from all' > ./cache/.htaccess
+echo 'Options -Indexes' > ./cache_public/.htaccess
+echo '<FilesMatch "^.*\.php|.*\.php5$">' >> ./cache_public/.htaccess
+echo 'ForceType application/x-httpd-php-source' >> ./cache_public/.htaccess
+echo '</FilesMatch>' >> ./cache_public/.htaccess
+```
+
+Now you should have your site working already, but most probably you'll need to set special permissions for files and folders.  
+**Please note** that, if your web-server is run under the same user as your UNA files owner you can skip it, you can check if folders are writable already by going to Studio > Dashboard > Host Tools > Permissions or if you have some permissions errors when you try to access the site.  
+You can run the following commands in terminal when you are in UNA root folder to set permissions:
+```bash
+chmod 777 cache cache_public logs tmp storage
+chmod +x plugins/ffmpeg/ffmpeg.exe
+```
+Then change permissions for files in these folders:
+```bash
+find ./logs -type f -exec chown 666 {} \;
+find ./logs -type d -exec chown 777 {} \;
+find ./tmp -type f -exec chown 666 {} \;
+find ./tmp -type d -exec chown 777 {} \;
+find ./storage -type f -exec chown 666 {} \;
+find ./storage -type d -exec chown 777 {} \;
+```
+
+
+
+
