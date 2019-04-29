@@ -39,7 +39,7 @@ Then click "Save Changes". After this configuration users should be able to logi
 
 You can download full backup of your site at any time, by pressing "Export" button. After some time archive with site and database backup will be generated. If you have very large site then this may not work, then please ask support to move the site for you. 
 
-Then on another hosting you need to unpack your site to the desired directory, please note that after unpacking all files will be in `html` folder, so it maybe you will need to move files to the desired location after unpacking. You can type the following command in terminal to unpack file:
+Then on another hosting you need to unpack your site to the desired directory, please note that after unpacking all files will be in `html` folder, so it maybe you will need to move files to the desired location after unpacking. You can type the following command in terminal to unpack the archive:
 ```shell
 tar -xzf mysite_2019-04-29_382108032afca2e7f91ba32e4a71b8b5.tgz
 ```
