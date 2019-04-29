@@ -86,7 +86,7 @@ chmod 777 cache cache_public logs tmp storage
 chmod +x plugins/ffmpeg/ffmpeg.exe
 ```
 Then change permissions for files in these folders:
-```sh
+```shell
 find ./logs -type f -exec chown 666 {} \;
 find ./logs -type d -exec chown 777 {} \;
 find ./tmp -type f -exec chown 666 {} \;
