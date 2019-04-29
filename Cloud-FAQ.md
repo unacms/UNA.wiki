@@ -71,6 +71,13 @@ define('BX_DIRECTORY_PATH_ROOT', '/path/to/your/site/with/slash/at/the/end/'); /
 define('BX_SYSTEM_JAVA', '/path/to/java'); ///< path to java binary
 define('BX_SYSTEM_FFMPEG', '/path/to/your/site/with/slash/at/the/end/plugins/ffmpeg/ffmpeg.exe'); ///< path to ffmpeg binary
 ...
+define('BX_DATABASE_HOST', 'localhost'); ///< db host
+define('BX_DATABASE_SOCK', ''); ///< db socket
+define('BX_DATABASE_PORT', ''); ///< db port
+define('BX_DATABASE_USER', 'yourdatabaseusername'); ///< db user
+define('BX_DATABASE_PASS', 'yourdatabaseuserpassword'); ///< db password
+define('BX_DATABASE_NAME', 'yournewdatabase'); ///< db name
+...
 ```
 
 Then you need to create missing folders, run the following commands in terminal considering you are located in the root of your UNA site:
