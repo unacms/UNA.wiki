@@ -55,6 +55,11 @@ Then run this new file to perform import, type in terminal:
 ```shell
 mysql -u yourdatabaseusername -p yournewdatabase < db_dump_import_mb4.sql
 ```
+After database import is completed you can remove both files:
+```shell
+rm -f db_dump_import_mb4.sql db_dump.sql
+```
+
 
 Then you need to change configuration in inc/header.inc.php` file, change the following lines:
 ```php
