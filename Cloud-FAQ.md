@@ -40,7 +40,7 @@ Then click "Save Changes". After this configuration users should be able to logi
 You can download full backup of your site at any time, by pressing "Export" button. After some time archive with site and database backup will be generated. If you have very large site then this may not work, then please ask support to move the site for you. 
 
 Then on another hosting you need to unpack your site to the desired directory, please note that after unpacking all files will be in `html` folder, so it maybe you will need to move files to the desired location after unpacking. You can type the following command in terminal to unpack file:
-```bash
+```shell
 tar -xzf mysite_2019-04-29_382108032afca2e7f91ba32e4a71b8b5.tgz
 ```
 
@@ -52,7 +52,7 @@ SOURCE db_dump.sql;
 EXIT
 ```
 Then run this new file to perform import, type in terminal:
-```bash
+```shell
 mysql -u yourdatabaseusername -p yournewdatabase < db_dump_import_mb4.sql
 ```
 
@@ -81,7 +81,7 @@ echo '</FilesMatch>' >> ./cache_public/.htaccess
 Now you should have your site working already, but most probably you'll need to set special permissions for files and folders.  
 **Please note** that, if your web-server is run under the same user as your UNA files owner you can skip it, you can check if folders are writable already by going to Studio > Dashboard > Host Tools > Permissions or if you have some permissions errors when you try to access the site.  
 You can run the following commands in terminal when you are in UNA root folder to set permissions:
-```bash
+```shell
 chmod 777 cache cache_public logs tmp storage
 chmod +x plugins/ffmpeg/ffmpeg.exe
 ```
