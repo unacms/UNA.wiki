@@ -130,3 +130,11 @@ crontab -e
 ```
 Or using some other tools in your site control panel.
 
+## 5. How to use reset my UNA Cloud site ?
+
+It's possible to erase your current cloud instance and start new one, it will cause that **all data will be erased** and you will have empty site. Also you can't use the same site name, you need to choose different one, but then you can switch to your original site name. For example, if you have `sunlandia.com` site and you want to reset it, follow the following steps:
+- open the following page - https://una.io/page/my-sites
+- erase your current cloud instance by selecting "Erase" action for your `sunlandia.com` site
+- launch the site again on `.una.io` subdomain, using `sunlandia` subdomain for site and `sunlandia-chat` subdomain for the chat
+- then change site back to your own domain `sunlandia.com` and `chat.sunlandia.com` for the chat
+- reset any paid licenses which you are going to use on your `sunlandia.com` site
