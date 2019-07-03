@@ -5,10 +5,10 @@ For example if your site has `https://mysite.una.io` URL, then you need to enter
 
 ## 2. How to use own domain for my site in UNA Cloud?
 
-Go to your DNS management page, usually it's in your registrar (where you bought the domain) then add `A` DNS record pointing to your UNA site IP, which can be found here on your Networks page - https://una.io/page/hosting-api-subscriptions-user.   
+Go to your DNS management page, usually it's in your registrar (where you bought the domain) then add `A` DNS recordы pointing to your UNA site IP, which can be found here on your Networks page - https://una.io/page/hosting-api-subscriptions-user.   
 **You need to do this before changing domain in UNA interface.**
 
-Please note that your need separate domain for Rocket.Chat as well, so you need to add subdomain for the chat, for example you can add `A` DNS record for `chat` subdomain pointing to the same IP.
+Please note that your need separate domain for Rocket.Chat as well, so you need to add subdomain for the chat, for example you can add `A` DNS record for `chat` subdomain pointing to the same IP, for example - `chat.mysite.com`.
 
 Then wait some time until your domain and chat subdomain are resolving to the new IP (usually within 1 hour, but can take up to 48 hours), then go to your Networks page - https://una.io/page/hosting-api-subscriptions-user, edit your cloud configuration and enter your new domain for the site and for the chat.
 
