@@ -119,3 +119,11 @@ Change values in **bold** to your own.
 Please note some limits apply on how many emails can be send per certain period of time.
 
 If you have "Sign-in attempt was blocked" error, then go to [Google security settings page](https://myaccount.google.com/security?pli=1&hl=en&nlr=1) and allow "Less secure app access" option.
+
+## 12. How configure Amazon S3 storage ?
+
+By default `Local` storage is used, which means that uploaded files are stored in `storage/` folder. It's possible to use remote storage such as Amazon S3 to store files remotely, it has many advantages, such as: unlimited storage, reduced load on your web-server, ability to have multiple web-server instances which are using the same remote storage.  
+
+To configure it you need to enter required credentials in Studio > Settings > Storage. 
+
+**NOTE:** It's recommended to change this setting on clean UNA installation. When changing storage from `Local` to `S3` and back, it will change storage for modules which don't have any files uploaded, since if there are any files uploaded already then they need to be moved to another storage manually. If you moved files manually, then you need to change storage manually in the DB in `sys_objects_storage` table, `engine` field, for all records which were moved to another storage.
