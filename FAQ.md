@@ -127,3 +127,7 @@ By default `Local` storage is used, which means that uploaded files are stored i
 To configure it you need to enter required credentials in Studio > Settings > Storage. 
 
 **NOTE:** It's recommended to change this setting on clean UNA installation. When changing storage from `Local` to `S3` and back, it will change storage for modules which don't have any files uploaded, since if there are any files uploaded already then they need to be moved to another storage manually. If you moved files manually, then you need to change storage manually in the DB in `sys_objects_storage` table, `engine` field, for all records which were moved to another storage.
+
+## 13. How to use Likes instead of Reactions?
+
+Reactions were created in addition to previously used Likes. So, if you don't want to use Reactions with a number of choices you may disable them and enable Likes. For example, if you want to do it in Posts app you need to do the following: Go to Studio -> Navigation -> Select **Posts** app -> Select **View Actions** menu, disable **Reaction** and enable **Vote (for)**.
