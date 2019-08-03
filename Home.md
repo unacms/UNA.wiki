@@ -65,7 +65,7 @@
 - [[Code Quality|Code-Quality]]
 - [[Common Mistakes|Common-Mistakes]]
 - [[Security|Dev-Security]]
-- [[Architechture|Architecture]]
+- [[Architecture|Architecture]]
 - [[Directories|Directories-structure]]
 - [[Profiles structure|User-Profiles]]
 - [[Creating a Module App|https://github.com/unaio/una-vendor-test/wiki]]
