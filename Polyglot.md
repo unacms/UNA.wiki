@@ -12,7 +12,7 @@ Language packs can be installed as well as other apps according to https://githu
 
 ## Keys
 
-This page contains language keys for all installed apps. At the top of the section, you can select the appo you are interested in or search for a line in all installed apps.
+This page contains language keys for all installed apps. At the top of the section, you can select the app you are interested in or search for a line in all installed apps.
 
 For each key, the following actions are possible
 
