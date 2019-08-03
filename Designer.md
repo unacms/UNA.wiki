@@ -18,7 +18,7 @@ UNA has built in splash page which can be enabled and customized here.
 Note. You need to write a valid HTML code otherwise the layout will be broken.
 
 ## Injections
-This tool can be useful if you need to include some 3d party JavaScript code like counter, analizer, etc on all pages at once. Injections can be inserted in HEAD (before closing HEAD tag) and BODY (before closing BODY tag) sections.
+This tool can be useful if you need to include some 3d party JavaScript code like counter, analyzer, etc. on all pages at once. Injections can be inserted in HEAD (before closing HEAD tag) and BODY (before closing BODY tag) sections.
 Note. Follow the instructions provided for 3d party code carefully. Incorrect JavaScript code can break scripts all over the site.
 
 ## Settings
