@@ -9,6 +9,7 @@ UNA uses the following classes to separate icons into several categories:
 - `far` - regular icons
 - `fab` - brans icons
 - `fal` - light icons, only available when [FontAwesome Pro](https://una.io/page/view-product?id=128) module is installed
+- `fad` - duotone icons, only available when [FontAwesome Pro](https://una.io/page/view-product?id=128) module is installed
 
 ### Icon colors
 
@@ -41,3 +42,15 @@ If you want to use icons in raw HTML then use `sys-icon` class, like this:
 
 FontAwesome Pro module has setting to change all icons on the site to **light** style.   
 Just go to FontAwesome Pro module setting then enable the only one setting, in some cases cache clearing is required (via Studio > Dashboard > Cache > Clear CSS cache)
+
+### Changing colors for duotone icons
+
+To change colors for duotone icons system wide add something like this to your mix custom styles field:
+```css
+:root {
+  --fa-primary-color: green;
+  --fa-primary-opacity: 1.0;
+  --fa-secondary-color: red;
+  --fa-secondary-opacity: 1.0;
+}
+```
