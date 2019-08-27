@@ -38,10 +38,10 @@ If you want to use icons in raw HTML then use `sys-icon` class, like this:
 <i class="sys-icon far globe-asia col-blue3">
 ```
 
-### Using light icons everywhere
+### Using light or duotone icons everywhere
 
-FontAwesome Pro module has setting to change all icons on the site to **light** style.   
-Just go to FontAwesome Pro module setting then enable the only one setting, in some cases cache clearing is required (via Studio > Dashboard > Cache > Clear CSS cache)
+FontAwesome Pro module has setting to change all icons on the site to **light** or **duotone** style.   
+Just go to FontAwesome Pro module setting then change one setting, in some cases cache clearing is required (via Studio > Dashboard > Cache > Clear CSS cache)
 
 ### Changing colors for duotone icons
 
