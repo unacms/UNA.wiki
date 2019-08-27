@@ -7,7 +7,7 @@ It's possible to use icons with `fa-` prefix and without it, by default `fa-` pr
 UNA uses the following classes to separate icons into several categories:
 - `fas` - solid icons, this is default icons style and this class can be omitted
 - `far` - regular icons
-- `fab` - brans icons
+- `fab` - brands icons
 - `fal` - light icons, only available when [FontAwesome Pro](https://una.io/page/view-product?id=128) module is installed
 - `fad` - duotone icons, only available when [FontAwesome Pro](https://una.io/page/view-product?id=128) module is installed
 
