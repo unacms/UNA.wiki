@@ -53,7 +53,10 @@ By default UNA supports English and Russian languages. If you want to translate 
 
     **NOTE:** it's possible to rename all files in `data/langs` folder using the following MAC OSX command: `find . -name en.xml | while read f; do mv -v "$f" "$(echo "$f" | sed -e 's/en.xml/fr.xml/')"; done`
 
-    **NOTE:** it's possible to search and replace strings in `data/langs` folder files using the following MAC OSX commands: `find . -name it.xml -exec sed -i '' 's/name="en"/name="fr"/g' {} \;`, `find . -name it.xml -exec sed -i '' 's/flag="gb"/flag="fr"/g' {} \;` and `find . -name it.xml -exec sed -i '' 's/title="English"/title="French"/g' {} \;`
+    **NOTE:** it's possible to search and replace strings in `data/langs` folder files using the following MAC OSX commands:   
+    `find . -name it.xml -exec sed -i '' 's/name="en"/name="fr"/g' {} \;`    
+    `find . -name it.xml -exec sed -i '' 's/flag="gb"/flag="fr"/g' {} \;`   
+    `find . -name it.xml -exec sed -i '' 's/title="English"/title="French"/g' {} \;`
 
 8. When new version of UNA is released you need to update module and add/remove/change some language keys. The list of changed language keys can be found in English module update files, also you can also use it as a template to create own language module update. For example the here is [the list of changes from 9.0.0 to 9.0.1 for English language](https://github.com/unaio/una/blob/master/modules/boonex/english/updates/9.0.0_9.0.1/install/langs/en.xml).   
 How to write upgrade script for the module refer to the following doc:   
