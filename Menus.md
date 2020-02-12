@@ -2,6 +2,10 @@ Menu uses set of items and the template to display it, so it is possible to have
 
 Menu is any set of some links or actions, for example menu can be links in site's footer or actions in profile view.
 
+## DB Structure
+
+![UNA Menu DB Structure](images/dev-menu-db-structure.png)
+
 ## Creating the Menu object
 
 **1.** Add record to `sys_objects_menu` table:
