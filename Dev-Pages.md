@@ -72,6 +72,8 @@ Page can select appropriate menu automatically if `module` and `object` fields i
     * **rss** - URL to RSS with number of displayed items, for example: `http://www.example.com/rss#4`
     * **menu** - menu object name.
     * **service** - serialized array of service call parameters: `module` - module name, `method` - service method name, `params` - array of parameters.
+* **text** - text to index for search functionality.
+* **text_updated** - unix timestamp when text was updated.
 * **deletable** - is block deletable from page builder.
 * **copyable** - is block can be copied to any other page from page builder.
 * **order** - block order in particular cell.
