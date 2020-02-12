@@ -7,6 +7,10 @@ The new system has the following main features:
 * **Cache** - page can be cached on the server.
 * **Access control** - page access can be controlled using member levels.
 
+### **DB Structure**
+
+![UNA Pages DB Structure](images/dev-pages-db-structure.png)
+
 ### **Creating the Page object**
 
 **1.** Add record to `sys_objects_page` table:
