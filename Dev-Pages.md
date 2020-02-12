@@ -18,8 +18,11 @@ The new system has the following main features:
 * **object** - name of the page object, in the format: vendor prefix, underscore, module prefix, underscore, internal identifier or nothing; for example: `bx_profiles_view` - profile view page.
 * **title** - name to display as page title.
 * **module** - the module this page belongs to.
+* **cover** - cover visibility.
+* **cover_image** - cover image ID.
 * **type_id** - page type, this is ID of the record from `sys_pages_types` table.
 * **layout_id** - page layout to use, this is ID of the record from `sys_pages_layouts` table.
+* **submenu** - submenu object to show as page menu.
 * **visibile_for_levels** - bit field with set of member level ids. To use member level id in bit field - the level id minus 1 as power of 2 is used, for example:
 
     * user level id = 1 -> 2^(1-1) = 1
