@@ -40,7 +40,7 @@ Get the access token for future communication with private API. To get access to
 - `client_id` - client ID from `bx_oauth_clients` table
 - `scope` - scope field value from `bx_oauth_clients` table   
 
-**Request params to het token using refresh_token:**
+**Request params to get token using refresh_token:**
 - `grant_type` - `refresh_token`
 - `refresh_token` - refresh token which was generated before
 - `client_id` - client ID from `bx_oauth_clients` table
