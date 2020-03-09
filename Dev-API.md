@@ -30,13 +30,19 @@ All requests to the URIs specified below must be HTTP GET, unless different meth
 
 ### `/m/oauth2/token` (POST) - all scopes
 
-Get the token for future communication with private API.
+Get the access token for future communication with private API. To get access token using refresh token the key must have `refresh_token` grant type. It can be several grant types for the same key as comma separated string.
 
 **Request params:**
 
 - `grant_type` - for API it's better to use 'password' grant type
 - `username` - login email 
 - `password` - login password 
+- `client_id` - client ID from `bx_oauth_clients` table
+- `scope` - scope field value from `bx_oauth_clients` table   
+
+**Request params to het token using refresh_token:**
+- `grant_type` - `refresh_token`
+- `refresh_token` - refresh token which was generated before
 - `client_id` - client ID from `bx_oauth_clients` table
 - `scope` - scope field value from `bx_oauth_clients` table   
 
