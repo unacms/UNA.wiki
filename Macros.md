@@ -6,6 +6,14 @@ Constructions have the following syntax `{{~module:action:class[params]~}}` wher
 - `params` JSON encoded string of parameters to pass to the call, which also matches parameters for the service call, params can be omitted if there is no parameters for the service call or parameters are optional
 - `class` class name, in most cases it can be omitted
 
+## Permissions
+
+Using macros is available for Administrators and Moderators only, but can be enabled for other levels by enabling `Use Macros` action in Studio > Permissions
+
+## Known issues
+
+Sometimes content which is inserted via macros need to load additional CSS and JS files, so it could not work correctly in some places where content is loaded dynamically, for example in Timeline. So it's better to not use macros in regular posts, the better place to use macros is in page builder blocks. Also it can be used in Wiki blocks, but Wiki blocks sometimes are reloaded dynamically when editing, so it maybe issues during Wiki editing. So editor need to know this, this is the reason it's enabled for Admins and Moderators by default.
+
 ## Sample macros calls
 
 **Show join form and online users count.**   
