@@ -10,6 +10,7 @@
 - [[Language Apps|Language-Apps]]
 - [[Tailored Apps|Tailored-Apps]]
 - [[Hashtags|Hashtags]]
+- [[Macros|Macros]]
 
 ## Getting Started
 - [[Requirements|Requirements]]
