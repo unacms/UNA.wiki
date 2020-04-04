@@ -24,7 +24,12 @@ Add HTML block via Studio > Pages with the following content:
 
 ```
 
-
+**Publicly show site stats.**
+Make a forum post with the following content:
+```
+Hi, look at my site stats:
+{{~system:get_chart_stats:TemplChartServices~}} 
+```
 
 
 ## List of macros for UNA 11.0.0
