@@ -32,7 +32,7 @@ Hi, look at my site stats:
 ```
 Please note this post will not look correct if post is loaded in some dynamic content, like 2nd or more pagein Timeline.
 
-** List all albums from particular country.**  
+**List all albums from particular country.**  
 Add wiki block with the following content:
 ```
 Beautiful Australia
