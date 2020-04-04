@@ -24,13 +24,21 @@ Add HTML block via Studio > Pages with the following content:
 
 ```
 
-**Publicly show site stats.**
+**Publicly show site stats.**  
 Make a forum post with the following content:
 ```
 Hi, look at my site stats:
 {{~system:get_chart_stats:TemplChartServices~}} 
 ```
+Please note this post will not look correct if post is loaded in some dynamic content, like 2nd or more pagein Timeline.
 
+** List all albums from particular country.**  
+Add wiki block with the following content:
+```
+Beautiful Australia
+{{~system:keyword_search:TemplServices["bx_albums", {"meta_type": "location_country", "keyword": "AU"}, "unit.html"]~}} 
+```
+As previously noted it may not look good after block adding since it requires additional CSS/JS files, but after page reload it should look fine.
 
 ## List of macros for UNA 11.0.0
 
