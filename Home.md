@@ -47,6 +47,7 @@
 - [Map Show](https://github.com/unaio/una/wiki/Map-Show)
 - [Quote of the Day](https://github.com/unaio/una/wiki/Quote-of-the-Day)
 - [Timeline](https://github.com/unaio/una/wiki/Timeline)
+- [[Wiki|Wiki]]
 
 ## Premium Apps
 - [Market](https://github.com/unaio/una/wiki/Market)
