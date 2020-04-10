@@ -11,27 +11,27 @@ After wiki block is added you can perform the following actions with the block i
 
 ![Wiki block actions](images/wiki/block-actions.png)
 
-### Edit
+**Edit action**
 
 ![Wiki block edit](images/wiki/block-edit.png)
 
 Edit main language and translations. Main language - is language which was added first, it's always marked with the star. The date near translation shows latest update date, if it's red then translation is considered outdated - main language content update time is newer than translation update time. To edit translation - click on language radio button to switch to this language and edit it.
 
-### Delete version
+**Delete version action**
 
 Delete some revision from the history. Please note it shows revisions for current language only, to delete revision for some other language, you need to switch site language.
 
-### Delete block
+**Delete block action**
 
 Delete block with all translations and revisions, it can not be undone!
 
-### Translate
+**Translate action**
 
 ![Wiki block translate](images/wiki/block-translate.png)
 
 Edit all languages except main language. It similar to edit, but main language editing isn't possible, also main language is shown at the top as read-only field for easier translation. 
 
-### History
+**History action**
 
 Show changes history for current language, to see history for other language you need to switch site language.
 
