@@ -51,7 +51,7 @@ By default - system wiki blocks actions are enabled for Operators only, in Wiki 
 
 ## Wiki module
 
-To get more extended wiki functionality - install Wiki module, then more functionality will be available in user side, particularly adding new pages. 
+To get more extended wiki functionality - install Wiki module, then more functionality will be available in user side, particularly adding new pages and new wiki blocks. 
 
 To add new page just type in the the URL, for example if your site is on `http://example.com/`, then to add new Wiki page type in your browser address string the following URL `http://example.com/wiki/new-page`, where `new-page` is unique identifier of new page. If permissions to add page is enabled for you then it will ask you to create new wiki page.  
 ![Wiki block translate](images/wiki/add-new-page-1.png)  
