@@ -6,7 +6,7 @@ The simple Wiki functionality is available by default (without installing Wiki m
 
 ## Wiki block actions
 
-Wiki blocks are special types of blocks which save all changes history and support [Markdown syntax](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet), macros, translations. 
+Wiki blocks are special types of blocks which save all changes history and support [Markdown syntax](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet), replacement markers, [macros](https://github.com/unaio/una/wiki/Macros), translations. 
 After wiki block is added you can perform the following actions with the block if permissions allow:
 - Edit - edit main language and translations
 - Delete version - delete some revision from the history
