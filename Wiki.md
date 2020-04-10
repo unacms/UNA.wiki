@@ -10,13 +10,30 @@ The simple Wiki functionality is available by default (without installing Wiki m
 
 Wiki blocks are special types of blocks which save all changes history and support [Markdown syntax](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet), replacement markers, [macros](https://github.com/unaio/una/wiki/Macros), translations. 
 After wiki block is added you can perform the following actions with the block if permissions allow:
-- Edit - edit main language and translations
-- Delete version - delete some revision from the history
-- Delete block - delete block with all translations and revisions
-- Translate - edit all languages except main language
-- History - show changes history for current language
 
-Main language - is language which was added first. 
+### Edit
+
+![Wiki block edit](images/wiki/block-edit.png)
+
+Edit main language and translations. Main language - is language which was added first, it's always marked with the star. The date near translation shows latest update date, if it's red then translation is considered outdated - main language content update time is newer than translation update time. To edit translation - click on language radio button to switch to this language and edit it.
+
+### Delete version
+
+Delete some revision from the history. Please note it shows revisions for current language only, 
+
+### Delete block
+
+Delete block with all translations and revisions.
+
+### Translate
+
+![Wiki block translate](images/wiki/block-translate.png)
+
+Edit all languages except main language.
+
+### History
+
+Show changes history for current language.
 
 ## Permissions
 
