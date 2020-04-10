@@ -39,7 +39,7 @@ Show changes history for current language, to see history for other language you
 
 There are different permissions available. These permissions are different for the system and for Wiki module.
 - `Add Page` - ability to add new wiki pages from user side (isn't available for system)
-- `Add Block` - ability to add new block
+- `Add Block` - ability to add new block (isn't available for system)
 - `Edit Block` - ability to edit block content and translations
 - `Translate Block` - ability to translate block content, i.e. edit translation for all languages except main language
 - `Delete Block` - ability to delete block with all translations and revisions
