@@ -19,21 +19,21 @@ Edit main language and translations. Main language - is language which was added
 
 ### Delete version
 
-Delete some revision from the history. Please note it shows revisions for current language only, 
+Delete some revision from the history. Please note it shows revisions for current language only, to delete revision for some other language, you need to switch site language.
 
 ### Delete block
 
-Delete block with all translations and revisions.
+Delete block with all translations and revisions, it can not be undone!
 
 ### Translate
 
 ![Wiki block translate](images/wiki/block-translate.png)
 
-Edit all languages except main language.
+Edit all languages except main language. It similar to edit, but main language editing isn't possible, also main language is shown at the top as read-only field for easier translation. 
 
 ### History
 
-Show changes history for current language.
+Show changes history for current language, to see history for other language you need to switch site language.
 
 ## Permissions
 
@@ -53,9 +53,16 @@ By default - system wiki blocks actions are enabled for Operators only, in Wiki 
 
 To get more extended wiki functionality - install Wiki module, then more functionality will be available in user side, particularly adding new pages. 
 
-To add new page just type in the the URL, for example if your site is on `http://example.com/`, then to add new Wiki page type in your browser address string the following URL `http://example.com/wiki/new-page`, where `new-page` is unique identifier of new page. If permissions to add page is enabled for you then it will ask you to create new wiki page. Please note that `new-page` must be unique identifier systemwide, including regular pages. For example if `http://example.com/page/about` page already exists then you can't add `http://example.com/wiki/about`. When page is added it uses default layout with one cell, changing wiki page layout is possible in Studio > Pages only for now.
+To add new page just type in the the URL, for example if your site is on `http://example.com/`, then to add new Wiki page type in your browser address string the following URL `http://example.com/wiki/new-page`, where `new-page` is unique identifier of new page. If permissions to add page is enabled for you then it will ask you to create new wiki page.  
+![Wiki block translate](images/wiki/add-new-page-1.png)  
+Please note that `new-page` must be unique identifier systemwide, including regular pages. For example if `http://example.com/page/about` page already exists then you can't add `http://example.com/wiki/about`.   
+If you decide to add page, then you need to enter page title in several languages, which you can switch by clicking on language name with flag.  
+![Wiki block translate](images/wiki/add-new-page-2.png)  
+When page is added it uses default layout with one cell, changing wiki page layout is possible in Studio > Pages only for now.
 
-Wiki module also allows to add new blocks from user side, if you are on wiki page and `Add Block` permission is enabled for you then you can add wiki blocks to each cell on the page. When block is added it's empty and can be changed by editing it. Added block uses default block's design box - without title, borders and background, but it can be changed in Studio > Wiki > Settings. After block is added block's design box can be changed in Studio > Pages only for now.
+Wiki module also allows to add new blocks from user side, if you are on wiki page and `Add Block` permission is enabled for you then you can add wiki blocks to each cell on the page.   
+![Wiki block translate](images/wiki/add-new-block.png)  
+When block is added it's empty and can be changed by editing it. Added block uses default block's design box - without title, borders and background, but it can be changed in Studio > Wiki > Settings. After block is added block's design box can be changed in Studio > Pages only for now. 
 
 
 
