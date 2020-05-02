@@ -82,7 +82,7 @@ Copy paste the below lines into the conf file
 
        CustomLog ${APACHE_LOG_DIR}/access.log combined
        
-       <Directory /var/www/cs.coarde.com>
+       <Directory /var/www/your_site_url>
 
         Options Indexes FollowSymLinks MultiViews
 
