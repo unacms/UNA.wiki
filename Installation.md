@@ -59,3 +59,7 @@ Click “Submit” button to finalise installation.
 2. Delete “install” folder. Using your FTP client, find the “install” folder among the files you previously uploaded and delete it. **This critical for your site security!**
  
 3. Go to UNA Studio (yoursite.com/studio), log-in with your admin username and password (the ones you created on Installation stage) and start adding apps, adjusting site settings, setting membership levels and changing permissions. 
+
+
+## UNA on ubuntu aws  installation
+[Click here](https://github.com/unaio/una/wiki/INSTALLATION-ON-UBUNTU-DEBIAN)
