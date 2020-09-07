@@ -71,3 +71,7 @@ In comparison with app's language file update's language file may have three typ
 	<string_del name="_my_app_txt_delete_me"><![CDATA[I'll be deleted]]></string_del>
 </resources>
 ```
+
+## Market app
+
+Refer to [Market App docs](https://github.com/unaio/una/wiki/Market) for the additional info on how to upload update.
