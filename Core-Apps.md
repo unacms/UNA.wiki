@@ -48,9 +48,13 @@ Timeline is a content posting, sharing and aggregating app, associated with a Pe
 
 ## Notifications
 
+This application allows the users to get instant updates about their profiles, content and activity of the connected profiles. There are 3 types of notifications: on site (information via UNA navigation menus), Email and Push (requires the setup tools like One Signal). The actions of notifications can be regulated on the admin and user sides.
+
 ## Invitations
 
 ## Contact
+
+Contact provides the way to write a direct email to the person who is responsible for the site. There is available the possibility to use the specific email if the site email isn't good for similar purpose.
 
 ## Developer
 
