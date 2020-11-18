@@ -1,14 +1,14 @@
-Core Apps cover most common use-cases in a community site. They serve as prototypes for vatious Premium and Tailored Apps. 
+Core Apps cover most common use-cases in a community site. They serve as prototypes for various Premium and Tailored Apps. 
 
 ## People
 _Members, Customers, Profiles._
 
-Profile App. Individual profiles, working as an on-site identification, member information page and aggregator or the user content. Only one session can be established for a Person profile at any given time (one logged-in user). People can establish social connections with other profiles, groups or content (become friends, subscribe, join, sign up, buy, etc). People can be given membership levels and assigned permissions for various actions.
+Profile App. Individual profiles, working as an on-site identification, member information page and aggregator of the user content. Only one session can be established for a Person profile at any given time (one logged-in user). People can establish social connections with other profiles, groups or content (become friends, subscribe, join, sign up, buy, etc). People can be given membership levels and assigned permissions for various actions.
 
 ## Orgs
 _Companies, Brands, Celebrities._
 
-Profile App. Individual profiles, working as an on-site identification, information page and aggregator or the user content. Multiple sessions can be established for an Org profile at any given time (many logged-in users acting as one Organisation). Orgs can establish social connections with other profiles, groups or content (become friends, subscribe, join, sign up, buy, etc). Orgs can be given membership levels and assigned permissions for various actions. Publicly all logged-in users are presented as a single entity and they share same login credentials.
+Profile App. Individual profiles, working as an on-site identification, information page and aggregator of the user content. Multiple sessions can be established for an Org profile at any given time (many logged-in users acting as one Organisation). Orgs can establish social connections with other profiles, groups or content (become friends, subscribe, join, sign up, buy, etc). Orgs can be given membership levels and assigned permissions for various actions. Publicly all logged-in users are presented as a single entity and they share same login credentials.
 
 ## Groups
 _Teams, Clubs, Departments._
@@ -54,10 +54,12 @@ This application allows the users to get instant updates about their profiles, c
 
 ## Contact
 
-Contact provides the way to write a direct email to the person who is responsible for the site. There is available the possibility to use the specific email if the site email isn't good for similar purpose.
+Contact provides the way to write a direct email to the person who is responsible for the site. There is available the possibility to use the specific email if the site email isn't good for a similar purpose.
 
 ## Developer
 
 ## Antispam
+
+This tool allows to limit the unbidden visitors and their content on the site. There is possible to work with the visitors' IPs (manual in _IP tables_ section and automatic in _DNSBL_ area), regulate the spam URLs in the content, replace the forbidden words via _Profanity Filter_. Also, there were integrated _Akismet_ and _StopForumSpam_ automatic spam content blocking services (the API keys are required). The various measures for the intruders: block, limited permissions, reports to the admin, save records in the log.
 
 ## SMTP Mailer
