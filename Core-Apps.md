@@ -52,7 +52,7 @@ This application allows the users to get instant updates about their profiles, c
 
 ## Invitations
 
-The admin(s) may close the registration on site with this app and leave it for the special guests only. It's possible to set the different options (number of invitations per one user, timeframe of the invitation key, emails to send invitation requests and others) and manage the sent requests and taken invites to join).
+The admin(s) may close the registration on site with this app and leave it for the special guests only. It's possible to set the different options (number of invitations per one user, timeframe of the invitation key, emails to send invitation requests, and others) and manage the sent requests and taken invites to join).
 
 ## Contact
 
