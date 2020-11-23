@@ -24,5 +24,5 @@ Not all storage providers works with all storage engines, here is a table to sho
 | ------------- |:----------------------:|:-----------:|:----------------------:| :----------:|
 | Amazon        | OK (some regions FAIL) | OK          | OK (some regions FAIL) | OK          |
 | Google        | OK                     | FAIL        | FAIL                   | FAIL        |
-| Wasabi        | OK                     | FAIL        | OK                     | FAIL        |
+| Wasabi        | OK                     | OK          | OK                     | FAIL        |
 
