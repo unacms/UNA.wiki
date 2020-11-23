@@ -24,3 +24,7 @@ Not all storage providers works with all storage engines, here is a table to sho
 | Google        | OK                     | FAIL        | FAIL                   | FAIL        |
 | Wasabi        | OK                     | OK          | OK                     | FAIL        |
 
+
+How to generate keys:
+- [Wasabi](https://wasabi-support.zendesk.com/hc/en-us/articles/360019677192-Creating-a-Wasabi-API-Access-Key-Set)
+- [Google](https://cloud.google.com/storage/docs/authentication/managing-hmackeys#console)
