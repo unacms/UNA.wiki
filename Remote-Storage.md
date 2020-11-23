@@ -20,9 +20,9 @@ Storage engine can be changed in Studio > Settings > Storage:
 
 Not all storage providers works with all storage engines, here is a table to show which one to use:
 
-| Provider      | S3                     | S3v4(v2)               | S3v4(v4)  |
-| ------------- |:----------------------:| :---------------------:| :--------:|
-| Amazon        | OK (some regions FAIL) | OK (some regions FAIL) | OK        |
-| Google        | OK                     | FAIL                   | FAIL      |
-| Wasabi        | OK                     | OK                     | FAIL      |
+| Provider      | S3                     | S3v4alt(v4) | S3v4alt(v2)            | S3v4alt(v4) |
+| ------------- |:----------------------:|:-----------:|:----------------------:| :----------:|
+| Amazon        | OK (some regions FAIL) | OK          | OK (some regions FAIL) | OK          |
+| Google        | OK                     | FAIL        | FAIL                   | FAIL        |
+| Wasabi        | OK                     | FAIL        | OK                     | FAIL        |
 
