@@ -11,7 +11,7 @@ Storage engine can be changed in Studio > Settings > Storage:
 - **AWS secret key** - secret key provided by storage engine, for `S3`, `S3v4` and `S3v4alt` only.
 - **AWS bucket** - bucket name, for `S3`, `S3v4` and `S3v4alt` only.
 - **AWS custom domain** - custom domain to use for file URLs, requires proper DNS setup on your custom domain, leave empty for default domain from particular storage engine, for `S3` and `S3v4` only.
-- **Endpoint** - particular storage endpoint, for Amazon leave empty, for Google storage use `storage.googleapis.com` for Wasabi storage use `s3.wasabisys.com`, for `S3`, `S3v4` and `S3v4alt` only.
+- **Endpoint** - particular storage endpoint domain, for Amazon leave empty, for Google storage use `storage.googleapis.com` for Wasabi storage use `s3.wasabisys.com`, for `S3`, `S3v4` and `S3v4alt` only.
 - **Signature version** - signature version, for `S3v4alt` only, `S3` supports only `v2`, `S3v4` supports only `v4`.
 - **Region** - region, such as `us-east-1`, for `S3v4` and `S3v4alt` only.
 
