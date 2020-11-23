@@ -3,6 +3,7 @@ Remote storage engine allows to store files on remote storage. For now the follo
 - `S3` - Amazon S3 compatible storage with signature v2 authorisation
 - `S3v4` - Amazon S3 compatible storage with signature v2 and v4 authorisation
 
+
 Storage engine can be changed in Studio > Settings > Storage:
 - **Default storage engine** - storage engine to use by default, when changing this setting, then storage engine is changed for storage objects which don't have any files uploaded, if storage object has some files uploaded then manual files transfer to the new storage engine is required, after manual transfer is completed then manually change engine for the storage object in `engine` field in `sys_objects_storage` table. Note that when transferring data from `Local` to  `S3` or `S3v4` you need to make all files public to make it accessible, however all newly uploaded files will be marked as private for private ones.
 - **AWS access key** - access key provided by storage engine, for `S3` and `S3v4` only.
@@ -10,6 +11,16 @@ Storage engine can be changed in Studio > Settings > Storage:
 - **AWS bucket** - bucket name, for `S3` and `S3v4` only.
 - **AWS custom domain** - custom domain to use for file URLs, requires proper DNS setup on your custom domain, leave empty for default domain from particular storage engine, for `S3` and `S3v4` only.
 - **Endpoint** - particular storage endpoint, for Amazon leave empty, for Google storage use `storage.googleapis.com` for Wasabi storage use `s3.wasabisys.com`, for `S3` and `S3v4` only.
+
+
 - **Signature version** - signature version, for `S3v4` only, `S3` supports only `v2`.
 - **Region** - region, such as `us-east-1`, for `S3v4` only.
 
+
+Not all storage providers works with all storage engines, here is a table to show which one to use:
+
+| Provider      | S3                     | S3v4(v2)  | S3v4(v4)  |
+| ------------- |:----------------------:| ---------:| ---------:|
+| Amazon        | OK (some regions FAIL) | OK        | OK        |
+| Google        | OK                     | FAIL      | FAIL      |
+| Wasabi        | OK                     | OK        | FAIL      |
