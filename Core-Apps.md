@@ -67,8 +67,11 @@ In the _Settings_, it's possible to change the time of Last Cron Execution, Inst
 _Polyglot_ area provides the recompilation steps of the language file for all content or for a single module only. Also, there is available the "Restore all" button which generates a lang file from the installation XML files.
 
 In the _Forms_ section admin may edit important form settings like Action, Submit Name, Table (for the saving records), Key Field (usually - autoincremented Id), URI and URI Source fields. With Forms Attrs field it's possible to set enctype and specific CSS class and in Params - control the form's checker. Class Name and Class File fields are responsible for the form's processing / displaying code (see more details in the [Dev Forms manual](https://github.com/unaio/una/wiki/Dev-Forms)).
+
 _Navigation_ block gives an opportunity to set the specific class (and file with this class) for the menu and correct the options like Submenu Options, Addon and Custom Menu visibility for the menu items (more details [about it](https://github.com/unaio/una/wiki/Menus)).
+
 _Pages_ area adds the class options for the pages and the different parameters in the Code field for every block there like module, method and given method's arguments (explained more in [Dev Pages](https://github.com/unaio/una/wiki/Dev-Pages) guide).
+
 The _Forms_, _Navigation_ and _Pages_ sections contain the export buttons which provide the ready MySQL code to insert / delete the object to the UNA database.
 
 ## Antispam
