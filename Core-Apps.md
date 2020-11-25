@@ -60,6 +60,9 @@ Contact provides the way to write a direct email to the person who is responsibl
 
 ## Developer
 
+The place where the admin may operate with the Settings, Polyglot, Forms, Navigation and Pages in "advanced mode".
+In the _Settings_, it's possible to change the time of Last Cron Execution, Installation date, switch the upgrade channel ("stable" for releases and "beta" if you want to test new features), set the default player and default media quality, change the available HTML editor or 
+
 ## Antispam
 
 This tool allows to limit the unbidden visitors and their content on the site. There is possible to work with the visitors' IPs (manual in _IP tables_ section and automatic in _DNSBL_ area), regulate the spam URLs in the content, replace the forbidden words via _Profanity Filter_. Also, there were integrated _Akismet_ and _StopForumSpam_ automatic spam content blocking services (the API keys are required). The various measures for the intruders: block, limited permissions, reports to the admin, save records in the log.
