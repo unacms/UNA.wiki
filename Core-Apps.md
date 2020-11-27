@@ -79,3 +79,5 @@ The _Forms_, _Navigation_ and _Pages_ sections contain the export buttons which 
 This tool allows to limit the unbidden visitors and their content on the site. There is possible to work with the visitors' IPs (manual in _IP tables_ section and automatic in _DNSBL_ area), regulate the spam URLs in the content, replace the forbidden words via _Profanity Filter_. Also, there were integrated _Akismet_ and _StopForumSpam_ automatic spam content blocking services (the API keys are required). The various measures for the intruders: block, limited permissions, reports to the admin, save records in the log.
 
 ## SMTP Mailer
+
+The powerful module to connect an external email infrastructure service such as Mandrill or Sendgrid to ensure that emails from your site don't get blocked by Spam Filters. It has options like SMTP username, password, port, secure connections types and the possibility to change "from" name and emails.
