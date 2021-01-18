@@ -27,3 +27,11 @@ to:
 define('BX_FORCE_AUTOUPDATE_MAX_CHANGED_FILES_PERCENT', 1.00);
 ```
 Then try to upgrade UNA or modules as usual.
+
+---
+
+There are several update channels - **stable** and **beta**. By default **stable** is used. It's possible to change in Studio > Developer > Settings > Update channel. If Developer module can't be installed then it's possible to change update channel by running the following SQL query:
+```sql
+UPDATE `sys_options` SET `value` = 'beta' WHERE `name` = 'sys_upgrade_channel';
+```
+Then clear DB cache in Studio > Dashboard > Cache block
