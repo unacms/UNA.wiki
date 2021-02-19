@@ -15,6 +15,25 @@ Open the PayPal slider and take a look at the form parts:
 
 **Note.** Current PayPal integration allows to accept Single Time payments only.
 
+## Configuring PayPal API:
+Open the PayPal slider and take a look at the form parts:
+* **Mode.** You may use PayPal in 2 modes (_live_ and _test_). If you want to test payments on your site before going live you need to select _test_ mode and enter your test **Account**, **Client ID** and  **Secret**. If you are ready to go live, select _live_ mode and enter your live credentials in similar fields.
+* **Webhooks URL** has URL auto generated for your profile (as seller). You should use it configuring your PayPal account. This is needed to allow UNA to receive notifications about payments and some other actions which where happened on PayPal end.
+
+In your PayPal account you need to do the following:
+* Get API credentials
+
+    1. [Log in to the Developer Dashboard](https://www.paypal.com/signin?returnUri=https%3A%2F%2Fdeveloper.paypal.com%2Fdeveloper%2Fapplications) with your PayPal account.
+    2. Under the DASHBOARD menu, select My Apps & Credentials.
+    3. Make sure you're on the Sandbox tab to get the API credentials you'll use while you're testing payments on your site. After you test and before you go live, switch to the Live tab to get live credentials.
+    4. Under the App Name column, select Default Application, which PayPal creates with a new Developer Dashboard account. Select Create App if you don't see the default app.
+
+The Default Application (or newly created application) page displays your API credentials, including your client ID and secret. You need to copy them accordingly to UNA user end -> Account popup -> Settings -> Payments -> PayPal API form -> **Account**, **Client ID** and **Secret** fields.
+
+* Configure Webhook URL
+
+While you are on a newly created application's page you need to configure webhooks to notify UNA when certain events occur. To configure a webhook scroll down to Webhooks block and click 'Add Webhook'. Then you need to enter the URL, which is provided in UNA user end -> Account popup -> Settings -> Payments -> PayPal API -> **Webhooks URL**, and select 'Payment sale completed', 'Payment capture refunded' and 'Billing subscription cancelled' events. 
+
 ## Configuring Stripe:
 Open the Stripe slider and take a look at the form parts:
 * **Mode.** You may use Stripe in 2 modes (_live_ and _test_). If you want to test payments on your site before going live you need to select _test_ mode and enter your Public and Secret test keys in **Public Key (test)** and **Secret Key (test)** fields accordingly. If you are ready to go live, select _live_ mode and fill in **Public Key (live)** and **Secret Key (live)** fields. In this mode test keys are not needed.
