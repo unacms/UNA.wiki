@@ -24,6 +24,6 @@ define('BX_DATABASE_ENGINE', 'MYISAM'); ///< db engine
 
 So instead of one value for each constant we specify several values, 1st item is always read/write DB node, and all other nodes are considered as read-only nodes.
 It's better to convert DB from MyISAM to InnoDB engine, it works better for high concurrency, then after converting the following line need to be changed as well:
-```
+```php
 define('BX_DATABASE_ENGINE', 'INNODB'); ///< db engine
 ```
