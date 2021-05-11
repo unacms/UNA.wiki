@@ -28,6 +28,11 @@ Video conversion can be performed on separate server or multiple servers, to do 
     ```php
     define('BX_TRANSCODER_NO_TRANSCODING', '');
     ```
+- if you have UNA 12.0.2 or newer then add the following line to `inc/header.inc.php` on the server which is setup for transcoding only:
+    ```php
+    define('BX_CRON_FILTER', array('sys_transcoder')); 
+    ```
+    It's needed to make transcoder server to process videos only, without this line all other transcoder job s will be run, which will lead to some undesired effects.
 - all servers must have different host name
 - only main server must be used as site, additional sites are just for video conversion, don't perform any action on these sites
 
