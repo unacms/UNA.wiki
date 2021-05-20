@@ -12,7 +12,7 @@ The aim of storage objects in UNA is to unify files storage. As the result there
 
 * **object** - your storage object name, usually it is in the following format - vendor prefix, underscore, module prefix; for example for BoonEx Forum module it can be bx_forum
 * **engine** - storage engine, for now the following engines are supported:  
-1.**Local** - local storage, by default files are stored in `/storage/` subfolder in Dolphin root directory  
+1.**Local** - local storage, by default files are stored in `/storage/` subfolder in UNA root directory  
 2.**S3** - Amazon S3 storage with signature v2 authorisation, files are stored on Amazon S3 compatible storage, you need to point `Access Key`, `Secret Key`, `Bucket` and other options in the settings   
 3.**S3v4** - Amazon S3 storage with signature v2 and v4 authorisation, files are stored on Amazon S3 compatible storage, you need to point `Access Key`, `Secret Key`, `Bucket` and other options in the settings
 * **params** - custom storage engine params as php serialized string
