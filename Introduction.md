@@ -14,4 +14,4 @@ The hosting server needs to be configured correctly for UNA, which means that fu
 
 Once installed on a hosting server UNA creates a fully operational website, ready for customisation. Over time you can activate various UNA apps, install new ones, update them and adjust site settings. 
 
-Administration and ownership rights offered by UNA make up one of the key advantages of choosing it over other solutions. The operator retains full control over the site, database, hosting server, collected data and user profiles. There are no restrictions on how many members or how much content the site can have.
+Administration and ownership rights offered by [UNA](https://una.io) make up one of the key advantages of choosing it over other solutions. The operator retains full control over the site, database, hosting server, collected data and user profiles. There are no restrictions on how many members or how much content the site can have.
