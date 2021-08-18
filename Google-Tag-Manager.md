@@ -12,7 +12,7 @@ Refer to [Google Tag Manager user's guide](https://support.google.com/tagmanager
     [[/images/gtm-02-install-module.png|alt=Install UNA GTM module]]
 - Get your Google Tag Manager ID and insert it in your UNA Studio > Google Tag Manager > Settings  
     [[/images/gtm-03-get-id.png|alt=]]
-- Follow [this guide on how to add Google Analytics to Google Tag Manager](https://support.google.com/analytics/answer/6163791?hl=en).
+- Follow [this guide on how to add Google Analytics to Google Tag Manager](https://support.google.com/tagmanager/answer/6107124?hl=en).
 
 ## Custom events and variables
 
