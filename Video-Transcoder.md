@@ -18,7 +18,7 @@ To generate video which plays in all moders browsers along with video poster, yo
 ## Remote video transcoding
 
 Video conversion can be performed on separate server or multiple servers, to do it:
-- Remote transcoding can be used only with remote storage enabled
+- remote transcoding can be used only with **remote storage** enabled
 - install UNA on separate server(s), but connect to the same DB which your main site is using
 - enable 'Remote video transcoding' option (when it is enabled it takes a little longer to convert videos)
 - add the following code to the begining of inc/header.inc.php file on the main site, where your actual site in installed:
