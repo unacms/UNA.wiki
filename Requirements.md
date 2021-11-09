@@ -4,7 +4,7 @@
     - **short_open_tag** must be on
     - **memory_limit** >= 128Mb
     - **disable_functions** shouldn't contain shell_exec,eval,assert,phpinfo,getenv,ini_set,mail,fsockopen,chmod,parse_ini_file
-    - **curl, gd, mbstring, json, fileinfo, zip, openssl, exif** modulest must be enabled
+    - **curl, gd, mbstring, json, fileinfo, zip, openssl, exif** modules must be enabled
 - **MySQL 5.5.3** (starting from 9.0.0-RC5)
 - Apache compatible or Nginx web-server (other web-servers may require special setup for rewrite rules)
 - **Ffmpeg** binary must be allowed to be run
