@@ -4,10 +4,14 @@ Streams module allows to create live video stream for a wide audience.
 
 ### Streaming section
 
-* **Server Software** - live streaming server, for now only [Nginx](https://github.com/arut/nginx-rtmp-module) and [OvenMediaEngine](https://www.ovenmediaengine.com/ome) are supported
+* **Server Software** - live streaming server, for now only [Nginx](https://github.com/arut/nginx-rtmp-module) and [OvenMediaEngine](https://www.ovenmediaengine.com/ome) are supported. Nginx doesn't support WebRTC, so you can't broadcast from the browser, for now only OvenMediaEngine supports WebRTC and streaming from the browser. 
 * **Server Hostname** - server hostname without protocol, for example: live.example.com
 * **Application Name** - application name defined in your streaming server configuration
-* **Sources Pattern** - JSON string with possible sources suitable for [OvenMediaPlayer](https://www.ovenmediaengine.com/ovenplayer), there are the following substitution markers are supported: `{host}`, `{app}`, `{key}`, `{params}`
+* **Sources Pattern** - JSON string with possible sources suitable for [OvenMediaPlayer](https://www.ovenmediaengine.com/ovenplayer), there are the following substitution markers are supported: 
+  * `{host}` - Server Hostname
+  * `{app}` - Application Name
+  * `{key}` - Streaming Key
+  * `{params}` - Additional Params 
 * **Enable MPEG-DASH streaming** - enable this options if there is MPEG-DASH sources are specified in Sources Pattern
 * **Enable HLS streaming** - enable this options if there is HLS sources are specified in Sources Pattern
 
