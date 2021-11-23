@@ -4,7 +4,7 @@ Stream module allows to create live video stream for a wide audience.
 
 ### Streaming section
 
-* **Server Software** - live streaming server, for now only Nginx and OvenMediaEngine are supported
+* **Server Software** - live streaming server, for now only [Nginx](https://github.com/arut/nginx-rtmp-module) and [OvenMediaEngine](https://www.ovenmediaengine.com/ome) are supported
 * **Server Hostname** - server hostname without protocol, for example: live.example.com
 * **Application Name** - application name defined in your streaming server configuration
 * **Sources Pattern** - JSON string with possible sources suitable for [OvenMediaPlayer](https://www.ovenmediaengine.com/ovenplayer), there are the following substitution markers are supported: `{host}`, `{app}`, `{key}`, `{params}`
@@ -189,7 +189,7 @@ Enable WebRTC in `VirtualHost > Application > Publishers` section:
 
 Configuration for [NGINX RTMP module](https://github.com/arut/nginx-rtmp-module)
 
-	- **NGINX Stats URL** - URL to get statistics about current streaming such as number of viewers
+* **NGINX Stats URL** - URL to get statistics about current streaming such as number of viewers
 
 Sample NGINX configuration:
 ```
