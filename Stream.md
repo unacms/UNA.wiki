@@ -13,7 +13,7 @@ Stream module allows to create live video stream for a wide audience.
 
 ### OvenMediaEngine
 
-Configuration for (OvenMediaEngine)[https://www.ovenmediaengine.com/ome] server.
+Configuration for [OvenMediaEngine](https://www.ovenmediaengine.com/ome) server.
 
 * **OvenMediaEngine API Key** - base64 string of API key defined in config files
 * **OvenMediaEngine API Protocol** - protocol for API requests
@@ -187,7 +187,7 @@ Enable WebRTC in `VirtualHost > Application > Publishers` section:
 
 ### NGINX
 
-Configuration for (NGINX RTMP module)[https://github.com/arut/nginx-rtmp-module]
+Configuration for [NGINX RTMP module](https://github.com/arut/nginx-rtmp-module)
 
 	- **NGINX Stats URL** - URL to get statistics about current streaming such as number of viewers
 
