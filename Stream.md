@@ -4,21 +4,21 @@ Stream module allows to create live video stream for a wide audience.
 
 ### Streaming section
 
-	- **Server Software** - live streaming server, for now only Nginx and OvenMediaEngine are supported
-	- **Server Hostname** - server hostname without protocol, for example: live.example.com
-	- **Application Name** - application name defined in your streaming server configuration
-	- **Sources Pattern** - JSON string with possible sources suitable for [OvenMediaPlayer](https://www.ovenmediaengine.com/ovenplayer), there are the following substitution markers are supported: `{host}`, `{app}`, `{key}`, `{params}`
-	- **Enable MPEG-DASH streaming** - enable this options if there is MPEG-DASH sources are specified in Sources Pattern
-	- **Enable HLS streaming** - enable this options if there is HLS sources are specified in Sources Pattern
+* **Server Software** - live streaming server, for now only Nginx and OvenMediaEngine are supported
+* **Server Hostname** - server hostname without protocol, for example: live.example.com
+* **Application Name** - application name defined in your streaming server configuration
+* **Sources Pattern** - JSON string with possible sources suitable for [OvenMediaPlayer](https://www.ovenmediaengine.com/ovenplayer), there are the following substitution markers are supported: `{host}`, `{app}`, `{key}`, `{params}`
+* **Enable MPEG-DASH streaming** - enable this options if there is MPEG-DASH sources are specified in Sources Pattern
+* **Enable HLS streaming** - enable this options if there is HLS sources are specified in Sources Pattern
 
 ### OvenMediaEngine
 
 Configuration for (OvenMediaEngine)[https://www.ovenmediaengine.com/ome] server.
 
-	- **OvenMediaEngine API Key** - base64 string of API key defined in config files
-	- **OvenMediaEngine API Protocol** - protocol for API requests
-	- **OvenMediaEngine API Port** - API port defined in config files 
-	- **OvenMediaEngine Signed Policy Secret Key** - secret key defined in config files, this is optional, but needed to restrict to allow to use streaming server only for users which have permission to stream in UNA
+* **OvenMediaEngine API Key** - base64 string of API key defined in config files
+* **OvenMediaEngine API Protocol** - protocol for API requests
+* **OvenMediaEngine API Port** - API port defined in config files 
+* **OvenMediaEngine Signed Policy Secret Key** - secret key defined in config files, this is optional, but needed to restrict to allow to use streaming server only for users which have permission to stream in UNA
 
 Sample OvenMediaEngine configuration for WebRTC streaming in Server.xml file. If Origin and Edge model is used then specify below configurations for Origin server. 
 
@@ -158,7 +158,7 @@ Enable WebRTC in `VirtualHost > Application > Publishers` section:
 ```
 
 **Sources pattern** for above configuration with transcoding would be the following:
-```json
+```js
 [
     {
         type: "webrtc",
@@ -174,13 +174,13 @@ Enable WebRTC in `VirtualHost > Application > Publishers` section:
 ```
 
 **Sources pattern** for above configuration with bypass stream:
-```json
+```js
 [
     {
         type: "webrtc",
         file: "wss://{host}:3334/{app}/{key}{params}",
         label: "bypass_stream"
-    },
+    }
 ]
 ```
 
