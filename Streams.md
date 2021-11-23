@@ -11,6 +11,10 @@ Streams module allows to create live video stream for a wide audience.
 * **Enable MPEG-DASH streaming** - enable this options if there is MPEG-DASH sources are specified in Sources Pattern
 * **Enable HLS streaming** - enable this options if there is HLS sources are specified in Sources Pattern
 
+
+***
+
+
 ### OvenMediaEngine
 
 Configuration for [OvenMediaEngine](https://www.ovenmediaengine.com/ome) server.
@@ -183,6 +187,9 @@ Enable WebRTC in `VirtualHost > Application > Publishers` section:
     }
 ]
 ```
+
+
+***
 
 
 ### NGINX
