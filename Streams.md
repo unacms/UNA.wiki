@@ -1,4 +1,4 @@
-Stream module allows to create live video stream for a wide audience.
+Streams module allows to create live video stream for a wide audience.
 
 ## Configuration
 
