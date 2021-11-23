@@ -191,7 +191,53 @@ Configuration for [NGINX RTMP module](https://github.com/arut/nginx-rtmp-module)
 
 * **NGINX Stats URL** - URL to get statistics about current streaming such as number of viewers
 
-Sample NGINX configuration:
+Sample NGINX configuration for HLS streaming (note this configuration will expose your streaming service for everyone):
+```
+rtmp {
+    server {
+        listen 1935;
+
+        application app {
+            live on;
+
+            record off;
+
+            exec ffmpeg -i rtmp://localhost/app/$name
+              -preset ultrafast -c:a aac -s 1280:720  -b:a 128k -c:v libx264 -x264-params keyint=24:no-scenecut=1 -r 24 -b:v 1536k -f flv rtmp://localhost/hls/$name_mid
+              -preset ultrafast -c:a aac -s 1920:1080 -b:a 128k -c:v libx264 -x264-params keyint=24:no-scenecut=1 -r 24 -b:v 2048K -f flv rtmp://localhost/hls/$name_hi;
+
+            deny play all;
+        }
+
+        application hls {
+            live on;
+
+            hls on;
+            hls_path /tmp/hls;
+            hls_nested on;
+            hls_fragment 2s;
+            hls_playlist_length 10s;
+
+            hls_variant _low BANDWIDTH=608000;
+            hls_variant _mid BANDWIDTH=1664000;
+            hls_variant _hi  BANDWIDTH=2176000;
+        }
+    }
+}
 ```
 
+**Sources pattern** for above configuration:
+```js
+[
+    {
+        type: "hls",
+        file: "http://{host}/{app}/{key}_hi/index.m3u8{params}",
+        label: "HD 1080"
+    },
+    {
+        type: "hls",
+        file: "http://{host}/{app}/{key}_mid/index.m3u8{params}",
+        label: "HD 720"
+    }
+]
 ```
