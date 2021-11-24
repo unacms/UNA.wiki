@@ -110,7 +110,7 @@ Specify application name in `Application` section, or leave it as it is, the sam
 <Type>live</Type>
 ```
 
-Specify desired output profiles in `VirtualHost > Application > OutputProfiles` section, please note that the following configuration enabled transcoding which require considerable server resources, so probably at least 8 CPU cores are need for the configuration below:
+Specify desired output profiles in `VirtualHost > Application > OutputProfiles` section, please note that the following configuration enables transcoding which require considerable server resources, so probably 8 CPU cores are need for the configuration below:
 ```xml
 <OutputProfile>
     <Name>1080p30</Name>
