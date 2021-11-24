@@ -34,6 +34,7 @@
 - [[Dashboard|Dashboard]]
 - [Payments](https://github.com/unaio/una/wiki/Payments)
 - [Paid Levels](https://github.com/unaio/una/wiki/Paid-Levels-App)
+- [[Streams|Streams]]
 - [[Remote Storage|Remote-Storage]]
 - [[DB cluster|MySQL-cluster]]
 
