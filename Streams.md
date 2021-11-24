@@ -92,7 +92,7 @@ Modern browsers require secure connection for WebRTC, so OvenMediaEngine need to
 </Host>
 ```
 
-Enable signed policy by specifying `SecretKey` in `SignedPolicy` section, so special signed policy will be required for broadcasting, for consuming stream no policy is needed according to the configuration below:
+Enable signed policy by specifying `SecretKey` in `SignedPolicy` section, so special signed policy will be required for broadcasting, for consuming stream no policy is needed according to the configuration below, you also need to specify `SecretKey` from here in **OvenMediaEngine Signed Policy Secret Key** setting:
 ```xml
 <SignedPolicy>
 	<PolicyQueryKeyName>policy</PolicyQueryKeyName>
