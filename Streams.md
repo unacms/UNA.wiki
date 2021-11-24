@@ -78,8 +78,7 @@ Specify API access token in `Managers` section, base64 string of this key need t
 </API>
 ```
 
-Modern browsers require secure connection for WebRTC, so OvenMediaEngine need to be configured to use secure TLS protocol.
-. Specify paths to certificates in `VirtualHost` section:
+Modern browsers require secure connection for WebRTC, so OvenMediaEngine need to be configured to use secure TLS protocol. Specify paths to certificates in `VirtualHost` section:
 ```xml
 <Host>
     <Names>
