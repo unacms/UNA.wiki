@@ -12,8 +12,8 @@ Streams module allows to create live video stream for a wide audience.
   * `{app}` - Application Name
   * `{key}` - Streaming Key
   * `{params}` - Additional Params 
-* **Enable MPEG-DASH streaming** - enable this options if there is MPEG-DASH sources are specified in Sources Pattern
-* **Enable HLS streaming** - enable this options if there is HLS sources are specified in Sources Pattern
+* **Enable MPEG-DASH streaming** - enable this options if MPEG-DASH sources are specified in Sources Pattern
+* **Enable HLS streaming** - enable this options if HLS sources are specified in Sources Pattern
 
 
 ***
