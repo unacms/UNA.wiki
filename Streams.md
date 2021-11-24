@@ -235,6 +235,30 @@ rtmp {
 }
 ```
 
+Then add virtual host:
+```
+        server {
+            listen 80;
+            server_name  live.example.com;
+            index index.html index.htm;
+
+            root /var/www/html;
+
+            location /app {
+                types {
+                    application/vnd.apple.mpegurl m3u8;
+                    video/mp2t ts;
+                }
+                add_header Access-Control-Allow-Origin *;
+                add_header Cache-Control no-cache;
+                alias /tmp/hls;
+            }
+            location /stat {
+                rtmp_stat all;
+            }
+        }
+```
+
 **Sources pattern** for above configuration:
 ```js
 [
