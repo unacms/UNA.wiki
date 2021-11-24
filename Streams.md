@@ -228,7 +228,6 @@ rtmp {
             hls_fragment 2s;
             hls_playlist_length 10s;
 
-            hls_variant _low BANDWIDTH=608000;
             hls_variant _mid BANDWIDTH=1664000;
             hls_variant _hi  BANDWIDTH=2176000;
         }
