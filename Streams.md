@@ -105,7 +105,7 @@ Enable signed policy by specifying `SecretKey` in `SignedPolicy` section, so spe
 ```
 
 Specify application name in `Application` section, or leave it as it is, the same app name need to be specified in **Application Name** configuration:
-```
+```xml
 <Name>app</Name>
 <Type>live</Type>
 ```
