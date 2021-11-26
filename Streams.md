@@ -30,15 +30,17 @@ Configuration for [OvenMediaEngine](https://www.ovenmediaengine.com/ome) server.
 
 Sample OvenMediaEngine configuration for WebRTC streaming in Server.xml file. If Origin and Edge model is used then specify below configurations for Origin server. 
 
-Enable API Server in `Managers` section:
+Enable API Server in `Bind` section:
 ```xml
-<API>
+<Managers>
+    <API>
 	<Port>${env:OME_API_PORT:8081}</Port>
 	<WorkerCount>1</WorkerCount>
-</API>
+    </API>
+<Managers>
 ```
 
-Enable WebRTC in `Providers` section:
+Enable WebRTC in `Bind > Providers` section:
 ```xml
 <WebRTC>
     <Signalling>
