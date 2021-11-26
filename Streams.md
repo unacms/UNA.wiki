@@ -168,7 +168,7 @@ Make API access token by token only by adding the following section just before 
         </Names>
     </Host>
     <API>
-        <AccessToken>cEC7OUCTXoec</AccessToken>
+        <AccessToken>qwerty12345_change_to_your_own</AccessToken>
     </API>
 </Managers>
 ```
