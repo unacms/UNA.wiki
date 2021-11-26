@@ -73,13 +73,6 @@ Enable WebRTC in `Bind > Publishers` section:
 </WebRTC>
 ```
 
-Specify API access token in `Managers` section, base64 string of this key need to be specified in **OvenMediaEngine API Key** setting:
-```xml
-<API>
-	<AccessToken>qwerty123456789_change_to_your_own</AccessToken>
-</API>
-```
-
 Modern browsers require secure connection for WebRTC, so OvenMediaEngine need to be configured to use secure TLS protocol. Specify paths to certificates in `VirtualHost` section:
 ```xml
 <Host>
@@ -166,7 +159,21 @@ Enable WebRTC in `VirtualHost > Application > Publishers` section:
 </WebRTC>
 ```
 
-**Sources pattern** for above configuration with transcoding would be the following:
+Make API access token by token only by adding the following section just before closing `</Server>` tag, base64 string of this key need to be specified in **OvenMediaEngine API Key** setting:
+```xml
+<Managers>
+    <Host>
+        <Names>
+                <Name>*</Name>
+        </Names>
+    </Host>
+    <API>
+        <AccessToken>cEC7OUCTXoec</AccessToken>
+    </API>
+</Managers>
+```
+
+**Sources pattern** setting in UNA for above configuration with transcoding would be the following:
 ```js
 [
     {
