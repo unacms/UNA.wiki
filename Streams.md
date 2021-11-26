@@ -57,7 +57,7 @@ Enable WebRTC in `Bind > Providers` section:
 </WebRTC>
 ```
 
-Enable WebRTC in `Publishers` section:
+Enable WebRTC in `Bind > Publishers` section:
 ```xml
 <WebRTC>
     <Signalling>
