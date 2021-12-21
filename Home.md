@@ -42,7 +42,7 @@
 - [[Accounts Manager|Accounts]]
 - [Accounts Settings](https://github.com/unaio/una/wiki/Accounts-Settings)
 - [[Content|Content-management-(Administration-Moderation)]]
-- [2FA (two factor) authentication][2FA-authentication]
+- [[2FA (two factor) authentication|2FA-authentication]]
 
 ## Core Apps
 - [Charts](https://github.com/unaio/una/wiki/Charts)
