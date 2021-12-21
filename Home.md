@@ -79,7 +79,7 @@
 - [[Creating an Integration App|Creating-instragration]]
 - [[Creating a Payment Provider Integration App|https://github.com/unaio/una/wiki/Payment-Provider-Integration-App]]
 - [[Creating an App Auto-update Script|Creating-app-auto-update-script]]
-- [[Studio Apps|https://github.com/boonex/trident/wiki/How-to-work-with-Studio-Apps]]
+- [[Studio Apps|https://github.com/boonex/una/wiki/How-to-work-with-Studio-Apps]]
 - [[Handling Date and Time|Date-time-handling]]
 - [[Browseable categories|Browseable-categories]]
 - [[Search Forms|Search-Forms]]
