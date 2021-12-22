@@ -20,7 +20,7 @@ Live demo site is installed upon each new code push to **GitHub**. So if you don
 
 Code is continuously tested for any duplicated code. We already cleaned the code to get rid of any duplicates:
 
-![UNA duplicate code trend](/unaio/una/wiki/images/code-quality-duplicate-code-trend.png)
+![UNA duplicate code trend](images/code-quality-duplicate-code-trend.png)
 
 and watching for any new ones, if it is occasionally added.
 
