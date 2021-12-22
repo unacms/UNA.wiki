@@ -8,9 +8,9 @@ Then go to Studio > Developer > Forms > Search Forms > Select module where you w
 In appeared popup you will see the list of the next fields:
 
 * **Name** - unique name of the search form. Let's call it bx_persons_search_adv.
-* **Content Info object*** - the "source" for searched info (Persons in our case).
-* **Module*** - module where the search will be performed (Persons too).
-* **Title*** - the language key for the caption of the search form (_bx_persons_search_adv).
+* **Content Info object** - the "source" for searched info (Persons in our case).
+* **Module** - module where the search will be performed (Persons too).
+* **Title** - the language key for the caption of the search form (_bx_persons_search_adv).
 The mentioned 4 fields are required, it's impossible to create any search form with missing any from this list.
 
 Fields **"Class Name"** and **"Class File"** are necessary for advanced customization of search form (see details below).
