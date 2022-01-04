@@ -299,7 +299,7 @@ Then add virtual host:
 ]
 ```
 
-Optional reverse proxy for `on_publish` URL, in case if it need to be enabled on `http` address and other subdomain:
+**Optional reverse proxy** for `on_publish` and `on_record_done` URLs, in case if it need to be enabled on `http` address and/or other subdomain:
 ```
     location /on_publish/ { # or /on_record_done/
         proxy_http_version 1.1;
