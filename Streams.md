@@ -201,6 +201,14 @@ Make API access token by token only by adding the following section just before 
 ]
 ```
 
+**For recording functionality** add the following code to `VirtualHost > Applications > Application > Publishers` section:
+```xml
+<FILE>
+    <RootPath>/path/to/recorded/videos</RootPath>
+    <FilePath>/${Stream}_${Id}_${TransactionId}.ts</FilePath>
+    <InfoPath>/${Stream}_${Id}_${TransactionId}.xml</InfoPath>
+</FILE>
+```
 
 ***
 
