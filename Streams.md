@@ -209,6 +209,7 @@ Make API access token by token only by adding the following section just before 
     <InfoPath>/${Stream}_${Id}_${TransactionId}.xml</InfoPath>
 </FILE>
 ```
+<u>NOTE</u>: recording in OvenMediaEngine is still in Beta and it may result in unpredictable result, for best result use `Bypass` mode for recording source.
 
 ***
 
