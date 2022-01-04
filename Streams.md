@@ -249,6 +249,16 @@ rtmp {
 }
 ```
 
+
+To enable recording replace `record off;` with the following:
+```
+record all; 
+record_path /path/to/recorded/videos;
+record_unique on;
+on_record_done http://example.com/m/stream/on_record_done/;
+``` 
+
+
 Then add virtual host:
 ```
         server {
@@ -309,4 +319,12 @@ on_publish http://some.example.com/on_publish/;
 or
 ```
 on_record_done http://some.example.com/on_record_done/;
+```
+
+**Additional notes regarding recording** actual for both NGINX RTMP module and OvenMediaEngine
+
+- Recording folder need to be configured in your web-server to be publicly accessible
+- Recorder videos need to be pruned manually, since videos are copied to UNA so it can be deleted shortly after recording, you can setup the following cronjob to delete recording older that 1 day:
+```
+45 * * * * find /path/to/recorded/videos/ -mtime +0 -exec rm -f {} \+
 ```
