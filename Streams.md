@@ -14,7 +14,7 @@ Streams module allows to create live video stream for a wide audience.
   * `{params}` - Additional Params 
 * **Enable MPEG-DASH streaming** - enable this options if MPEG-DASH sources are specified in Sources Pattern
 * **Enable HLS streaming** - enable this options if HLS sources are specified in Sources Pattern
-
+* **Base URL for recordings (experimental)** - when recording enabled set base URL where recorded videos can be accessed
 
 ***
 
@@ -210,6 +210,8 @@ Configuration for [NGINX RTMP module](https://github.com/arut/nginx-rtmp-module)
 
 * **NGINX Stats URL** - URL to get statistics about current streaming such as number of viewers
 * **NGINX Authentication** - authentication for publishing the stream, `on_publish` setting need to be configured in NGINX, this setting doesn't support `https` URLs.
+* **NGINX recording folder path** - when recording enabled, set absolute path to folder where recorded videos are stored, `on_record_done` setting need to be configured in NGINX, this setting doesn't support `https` URLs.
+
 
 Sample NGINX configuration for HLS streaming (note this configuration will expose your streaming service for everyone):
 ```
@@ -220,7 +222,7 @@ rtmp {
         application app {
             live on;
 
-            record off;
+            record off; # disable recording
 
             exec ffmpeg -i rtmp://localhost/app/$name
               -preset ultrafast -c:a aac -s 1280:720  -b:a 128k -c:v libx264 -x264-params keyint=24:no-scenecut=1 -r 24 -b:v 1536k -f flv rtmp://localhost/hls/$name_mid
