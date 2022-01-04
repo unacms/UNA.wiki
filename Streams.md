@@ -316,7 +316,7 @@ for example if you configure reverse proxy on some.example.com domain then need 
 ```
 on_publish http://some.example.com/on_publish/;
 ```
-or
+and
 ```
 on_record_done http://some.example.com/on_record_done/;
 ```
