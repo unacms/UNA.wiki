@@ -27,6 +27,7 @@ Configuration for [OvenMediaEngine](https://www.ovenmediaengine.com/ome) server.
 * **OvenMediaEngine API Protocol** - protocol for API requests
 * **OvenMediaEngine API Port** - API port defined in config files 
 * **OvenMediaEngine Signed Policy Secret Key** - secret key defined in config files, this is optional, but needed to restrict to allow to use streaming server only for users which have permission to stream in UNA
+* **Recording source** - `OutputStreamName` from `OutputProfile` section to use for recording, if different from `${OriginStreamName}`, `{key}` replacement marker is supported here
 
 Sample OvenMediaEngine configuration for WebRTC streaming in Server.xml file. If Origin and Edge model is used then specify below configurations for Origin server. 
 
