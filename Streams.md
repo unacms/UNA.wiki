@@ -324,7 +324,7 @@ on_record_done http://some.example.com/on_record_done/;
 **Additional notes regarding recording** actual for both NGINX RTMP module and OvenMediaEngine
 
 - Recording folder need to be configured in your web-server to be publicly accessible
-- Recorded videos need to be pruned manually, since videos are copied to UNA so it can be deleted shortly after recording, you can setup the following cronjob to delete recording older than 1 day:
+- Recorded videos need to be pruned manually, since videos are copied to UNA so it can be deleted shortly after recording, you can setup the following cronjob to delete recordings older than 1 day:
 ```
 45 * * * * find /path/to/recorded/videos/ -mtime +0 -exec rm -f {} \+
 ```
