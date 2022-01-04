@@ -291,18 +291,22 @@ Then add virtual host:
 
 Optional reverse proxy for `on_publish` URL, in case if it need to be enabled on `http` address and other subdomain:
 ```
-    location /on_publish/ {
+    location /on_publish/ { # or /on_record_done/
         proxy_http_version 1.1;
         proxy_set_header Upgrade $http_upgrade;
         proxy_set_header Connection "upgrade";
 
         proxy_set_header X-Real-IP $remote_addr;
 
-        proxy_pass https://example.com/m/stream/nginx_on_publish/;
+        proxy_pass https://example.com/m/stream/nginx_on_publish/; # or https://example.com/m/stream/on_record_done/
         proxy_redirect   off;
     }
 ```
 for example if you configure reverse proxy on some.example.com domain then need to change `on_publish` setting:
 ```
 on_publish http://some.example.com/on_publish/;
+```
+or
+```
+on_record_done http://some.example.com/on_record_done/;
 ```
