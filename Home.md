@@ -69,7 +69,6 @@
 - [[Code Convention|Code-Convention]]
 - [[Code Quality|Code-Quality]]
 - [[Common Mistakes|Common-Mistakes]]
-- [[Security|Dev-Security]]
 - [[Architecture|Architecture]]
 - [[Directories|Directories-structure]]
 - [[Profiles structure|User-Profiles]]
