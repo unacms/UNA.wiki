@@ -1,4 +1,4 @@
-
+This info is for all standard UNA modules, if you have custom modules or modules from 3rd-party providers then such info can be in other tables as well.
 
 ## Personal data
 - `sys_accounts` table, `name`, `email`, `phone`, `password` fields
