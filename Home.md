@@ -90,6 +90,7 @@
 - [[Pagination|Dev-Pagination]]
 - [[Uploaders|Dev-Uploaders]]
 - [[Storage|Dev-Storage]]
+- [[List of personal data and sensitive content in the DB|List-of-personal-data-and-sensitive-content-in-the-DB]]
 - [[API|Dev-API]]
 - [[Auto generated documentation|http://ci.una.io/docs/index.html]]
 - [[Docker|https://hub.docker.com/u/unaio]]
