@@ -199,7 +199,7 @@ This info is for all standard UNA modules, if you have custom modules or modules
 - `bx_albums_files2albums` table, `exif` table
 - `bx_photos_entries` table, `exif` table
 
-- Profiles IDs from other sites:
+## Profiles IDs from other sites:
 - `bx_dolcon_accounts` table, `remote_profile` field, Dolphin based sites, Dolphin site URL is stored in `sys_options` table, record where `name` = 'bx_dolcon_url'
 - `bx_facebook_accounts` table, `fb_profile` field, Facebook profile ID
 - `bx_googlecon_accounts` table, `remote_profile` field, Google profile ID	- `bx_linkedin_accounts` table, `remote_profile` field, LinkedIn profile ID
