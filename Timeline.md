@@ -42,3 +42,10 @@ Timeline administration in Studio has different settings which alloews to enable
 * _Videos autoplay_ is _Disabled_ by default, the other choices are _Enabled without sound_ and _Enabled with sound_. This feature is availble in Timeline representation only. When enabled, the video is automatically started to play when it's displayed during page scrolling.
 * _Number of preloaded comments_ is disabled (0) by default, maximum value is 7 items. When some number greater then 0 is used timeline will preload selected number of latest comments for each event.
 * _Enable Hot list aggregation_ and _Interval of time (in hours) to get Hot events_ are needed to aggrigate hot events for **Hot Feed** described earlier. 
+
+In UNA 13 **Timeline** app has got a new feature, so called **Dynamic Browsing**. It allows to browse different Timeline feeds on one page.
+To activate it you need to go to Studio -> Pages, select some existent page or create a new one. Then you need to add **Dynamic Browsing: Menu** and **Dynamic Browsing: Views** Timeline blocks. So, the page will look like the following.
+![изображение](https://user-images.githubusercontent.com/3894360/160370945-32bfa04c-0c58-430a-9d93-92cfa8cbdefb.png)
+1. **Dynamic Browsing: Menu** block in the left has a list of all default feeds, like Feed, Public and Hot. Also you may find feeds from all contexts (Persons, Organizations, Events, Groups, etc) followed by you. So, it allows to check on the same page what's new in contexts you are interesting.
+2. **Dynamic Browsing: Views** block dynamically loads the feed selected in **Dynamic Browsing: Menu** block. Also it allows to use Filters. Filters is also a new feature in **Timeline** app. For example, you are viewing some Feed and want to see only Videos (posts related to **Videos** app) from this feed. Filters will allow you to do this.
+![изображение](https://user-images.githubusercontent.com/3894360/160373263-03034fd3-2cf5-4c7b-80f9-9e049a0465cb.png)
