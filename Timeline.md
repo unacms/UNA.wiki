@@ -43,6 +43,7 @@ Timeline administration in Studio has different settings which alloews to enable
 * _Number of preloaded comments_ is disabled (0) by default, maximum value is 7 items. When some number greater then 0 is used timeline will preload selected number of latest comments for each event.
 * _Enable Hot list aggregation_ and _Interval of time (in hours) to get Hot events_ are needed to aggrigate hot events for **Hot Feed** described earlier. 
 
+### Dynamic Browsing
 In UNA 13 **Timeline** app has got a new feature, so called **Dynamic Browsing**. It allows to browse different Timeline feeds on one page.
 To activate it you need to go to Studio -> Pages, select some existent page or create a new one. Then you need to add **Dynamic Browsing: Menu** and **Dynamic Browsing: Views** Timeline blocks. So, the page will look like the following.
 ![изображение](https://user-images.githubusercontent.com/3894360/160370945-32bfa04c-0c58-430a-9d93-92cfa8cbdefb.png)
