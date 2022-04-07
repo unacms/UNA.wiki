@@ -1,4 +1,4 @@
-Streams module allows to create live video stream for a wide audience.
+Streams module allows to create live video stream for a wide audience. This module requires separate media server to be setup, currently [Nginx](https://github.com/arut/nginx-rtmp-module) and [OvenMediaEngine](https://www.ovenmediaengine.com/ome) are supported
 
 ## Configuration
 
