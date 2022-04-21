@@ -8,3 +8,4 @@
 - **MySQL 5.5.3** (starting from 9.0.0-RC5)
 - Apache compatible or Nginx web-server (other web-servers may require special setup for rewrite rules)
 - **Ffmpeg** binary must be allowed to be run
+- Ability to setup **cron jobs** with one minute interval
