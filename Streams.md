@@ -205,8 +205,8 @@ Make API access token by token only by adding the following section just before 
 ```xml
 <FILE>
     <RootPath>/path/to/recorded/videos</RootPath>
-    <FilePath>/${Stream}_${Id}_${TransactionId}.ts</FilePath>
-    <InfoPath>/${Stream}_${Id}_${TransactionId}.xml</InfoPath>
+    <FilePath>/${Stream}_${Id}.ts</FilePath>
+    <InfoPath>/${Stream}_${Id}.xml</InfoPath>
 </FILE>
 ```
 <u>NOTE</u>: recording in OvenMediaEngine is still in Beta and it may result in unpredictable result, for best result use `Bypass` mode for recording source and `.ts` file format.
