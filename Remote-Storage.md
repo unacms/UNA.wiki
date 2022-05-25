@@ -2,7 +2,7 @@ Remote storage engine allows to store files on remote storage. For now the follo
 - `Local` - files are stored locally in `storage` folder
 - `S3` - Amazon S3 compatible storage with signature v2 authorisation
 - `S3v4` - Amazon S3 compatible storage with signature v4 authorisation 
-- `S3v4alt` - Amazon S3 compatible storage with signature v2 or v4 authorisation, use this storage only when others don't work, since it reuploads file to the storage when file privacy is changed
+- `S3v4alt` - Amazon S3 compatible storage with signature v2 or v4 authorisation, use this storage only when others don't work, since it reuploads file to the storage when file privacy is changed, when v4 signature is used then it will work with Amazon S3 storage only, if other than Amazon S3 storage is used then it will switch to v2 anyway.
 
 
 Storage engine can be changed in Studio > Settings > Storage:
