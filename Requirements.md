@@ -3,7 +3,7 @@
     - **allow_url_include** must be off
     - **short_open_tag** must be on
     - **memory_limit** >= 128Mb
-    - **disable_functions** shouldn't contain shell_exec,eval,assert,phpinfo,getenv,ini_set,mail,fsockopen,chmod,parse_ini_file
+    - **disable_functions** shouldn't contain shell_exec,eval,assert,phpinfo,getenv,ini_set,fsockopen,chmod,parse_ini_file,readfile,escapeshellcmd,fput,popen
     - **curl, gd, mbstring, json, fileinfo, zip, openssl, exif** modules must be enabled
 - **MySQL 5.5.3** (starting from 9.0.0-RC5)
 - Apache compatible or Nginx web-server (other web-servers may require special setup for rewrite rules)
