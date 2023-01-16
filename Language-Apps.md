@@ -42,6 +42,7 @@ All the suggested values here are optional. The goal here is to use something di
    * **_install -> sql -> uninstall.sql_**, **_install -> sql -> enable.sql_**, **_install -> sql -> disable.sql_**
       * search for _bx_en_ and replace all the occurencies with _johndoe_en_
       * search for _'en'_ and replace all the occurencies with _'en1'_
+
    Also change the module's installation file _install -> installer.php_
       * replace _BxEngInstaller_ with _JohnDoeEngInstaller_
 	  
@@ -114,6 +115,7 @@ All the suggested values here are optional. The goal here is to use something di
    * **_install -> sql -> uninstall.sql_**, **_install -> sql -> enable.sql_**, **_install -> sql -> disable.sql_**
       * search for _bx_en_ and replace all the occurencies with _jeandubois_fr_
       * search for _'en'_ and replace all the occurencies with _'fr'_
+
    Also change the module's installation file _install -> installer.php_
       * replace _BxEngInstaller_ with _JeanDuboisFrInstaller_
 	  
