@@ -89,7 +89,7 @@ All the suggested values here are optional. The goal here is to use something di
    
    Save the file.
 
-3. Edit the file **_install -> langs -> en_**:
+3. Edit the file **_install -> langs -> en_** (use some editor which supports UTF-8 without BOM, such as [Notepad++](https://notepad-plus-plus.org/downloads/)):
    * inside the **resources** tag change the following attribute value:
       * **title** -> change the value to _French_
    * "_bx_eng_wgt_cpt" -> change to "_jeandubois_fr_wgt_cpt"
@@ -98,7 +98,11 @@ All the suggested values here are optional. The goal here is to use something di
 
    In other words, you will need to replace the default db_prefix "bx_eng_" with your custom one "jeandubois_fr_".
 
-   You may also want to change the string values inside the **![CDATA[]]** tags in this file but it is not necessary.
+   Also change the string values inside the **![CDATA[]]** tags in this file, for example:
+   
+   old string: `<![CDATA[French]]>`
+
+   new string: `<![CDATA[Français]]>`
 
    Save the file.
    
@@ -115,7 +119,7 @@ All the suggested values here are optional. The goal here is to use something di
 	  
    Save the files.
 
-5. Now it's time to edit the language strings themselves. Rename the file **_data -> langs -> system -> en_** to **_fr_** and edit it:
+5. Now it's time to edit the language strings themselves. Rename the file **_data -> langs -> system -> en_** to **_fr_** and edit it (use some editor which supports UTF-8 without BOM, such as [Notepad++](https://notepad-plus-plus.org/downloads/)):
    * inside the **resources** tag change the following attribute values:
       * **name** -> change the value to _fr_
       * **title** -> change the value to _French_
@@ -124,7 +128,7 @@ All the suggested values here are optional. The goal here is to use something di
 
       old string: `<![CDATA[Message was successfully sent.]]>`
 
-      new string: `<![CDATA[Hooray! Message was successfully sent.]]>`
+      new string: `<![CDATA[Le message a été envoyé avec succès.]]>`
    
    Save the file.
    
