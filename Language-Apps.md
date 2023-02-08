@@ -1,3 +1,5 @@
+https://github.com/unaio/una/wiki/Language-Apps
+
 The purpose of the Language Apps is to translate all customizable interface text strings into a different language. Such text strings include buttons, menu items, alerts, forms, page block titles, email templates and so forth. Every installed language in UNA is under control of the [Polyglot](https://github.com/unaio/una/wiki/Polyglot) system app where you can add new language keys or edit the existing ones. By default, the English and Russian language apps are available in UNA.
 
 ## Creating a copy of the English app
@@ -5,9 +7,9 @@ The purpose of the Language Apps is to translate all customizable interface text
 While you can use the Polyglot to make small edits, but when it comes to editing hundreds of language strings, working in the Polygot will become tedious and time consuming. So, in this case, creating a copy of an existing language app will be a more straightforward process.
 Let's create a copy of the English app as an example.
 
-1. Use your favorite FTP manager to navigate to the English app location, which is **_modules -> boonex -> english_**. Download the whole folder to your local computer. Alternatively, you can download the zipped version of the app from the [UNA Market](https://una.io/download-product/english) (if you know the exact app version), then unzip it.
+1. Use your favorite FTP manager to navigate to the English app location, which is **modules/boonex/english**. Download the whole folder to your local computer. Alternatively, you can download the zipped version of the app from the [UNA Market](https://una.io/download-product/english) (if you know the exact app version), then unzip it.
 
-2. Edit the file **_install -> config.php_**. Here you will have to change some member values of the **_$aConfig_** array.
+2. Edit the file **install/config.php**. Here you will have to change some member values of the **$aConfig** array.
 All the suggested values here are optional. The goal here is to use something different and unique
    * 'vendor' -> change the value to your own name, for example 'John Doe'
    * 'name' -> change the value to 'johndoe_en'
@@ -21,7 +23,7 @@ All the suggested values here are optional. The goal here is to use something di
    
    Save the file.
 
-3. Edit the file **_install -> langs -> en_**:
+3. Edit the file **install/langs/en.xml**:
    * inside the **resources** tag change the following attribute value:
       * **title** -> change the value to _John Doe English_
    * "_bx_eng_wgt_cpt" -> change to "_johndoe_eng_wgt_cpt"
@@ -35,7 +37,7 @@ All the suggested values here are optional. The goal here is to use something di
    Save the file.
    
 4. Now you need to edit the module's utility SQL files which will be used to install, uninstall, enable and disable your module in the Studio. Edit the following file and their contents:
-   * **_install -> sql -> install.sql_**
+   * **install/sql/install.sql**
       * search for _bx_en_ and replace all the occurencies with _johndoe_en_
       * search for _'en'_ and replace all the occurencies with _'en1'_	  
       * search for _modules/boonex/english_ and replace all the occurencies with _modules/johndoe/english_
@@ -48,7 +50,7 @@ All the suggested values here are optional. The goal here is to use something di
 	  
    Save the files.
 
-5. Now it's time to edit the language strings themselves. Rename the file **_data -> langs -> system -> en_** to **_en1_** and edit it:
+5. Now it's time to edit the language strings themselves. Rename the file **data/langs/system/en.xml** to **en1.xml** and edit it:
    * inside the **resources** tag change the following attribute values:
       * **name** -> change the value to _en1_
       * **title** -> change the value to _John Doe English_
@@ -60,10 +62,10 @@ All the suggested values here are optional. The goal here is to use something di
    
    Save the file.
    
-6. If you want to provide translations for modules other than system, create folders in the folder **_data -> langs_** with the names corresponding to the modules names, for example **_data -> langs -> bx_accounts_**. Copy the English language file for the module and put it inside the newly created folder with the new name _en1_.
-Module's language files are usually located in the folder _install -> langs_.
+6. If you want to provide translations for modules other than system, create folders in the folder **data/langs** with the names corresponding to the modules names, for example **data/langs/bx_accounts**. Copy the English language file for the module and put it inside the newly created folder with the new name _en1_.
+Module's language files are located in folder _install/langs_ inside a module's folder, for example **modules/boonex/accounts/install/langs/en.xml**.
 Return to the step 5) to change the contents of the new file.
-   
+
 7. Now you can upload the results on the server.
    * Create the folder **johndoe** inside the *modules* folder
    * Upload the whole **english** folder from your local computer to the **johndoe** folder on the server.
@@ -79,13 +81,13 @@ When creating a new language app, you can slightly modify the steps used for the
 2. Edit the file **_install -> config.php_**. Here you will have to change some member values of the **_$aConfig_** array.
 All the suggested values here are optional. The goal here is to use something different and unique
    * 'vendor' -> change the value to your own name, for example 'Jean Dubois'
-   * 'name' -> change the value to 'jeandubois_fr'
+   * 'name' -> change the value to 'vendor_fr'
    * 'title' -> change the value to 'French'
    * 'help_url' -> change the value to your own URL, for example 'http://mysite.com'
-   * 'home_dir' -> change the value to 'jeandubois/french/'
+   * 'home_dir' -> change the value to 'vendor/french/'
    * 'home_uri' -> change the value to 'fr'
-   * 'db_prefix' -> change the value to 'jeandubois_fr_'
-   * 'class_prefix' -> change the value to 'JeanDuboisFr'
+   * 'db_prefix' -> change the value to 'vendor_fr_'
+   * 'class_prefix' -> change the value to 'VendorFr'
    * 'language_category' -> change the value to 'French'
    
    Save the file.
@@ -93,11 +95,11 @@ All the suggested values here are optional. The goal here is to use something di
 3. Edit the file **_install -> langs -> en_** (use some editor which supports UTF-8 without BOM, such as [Notepad++](https://notepad-plus-plus.org/downloads/)):
    * inside the **resources** tag change the following attribute value:
       * **title** -> change the value to _French_
-   * "_bx_eng_wgt_cpt" -> change to "_jeandubois_fr_wgt_cpt"
-   * "_bx_eng_stg_cpt_type" -> change to "_jeandubois_fr_stg_cpt_type"
-   * "_bx_eng_stg_cpt_category_system" -> change to "_jeandubois_fr_stg_cpt_category_system"
+   * "_bx_eng_wgt_cpt" -> change to "_vendor_fr_wgt_cpt"
+   * "_bx_eng_stg_cpt_type" -> change to "_vendor_fr_stg_cpt_type"
+   * "_bx_eng_stg_cpt_category_system" -> change to "_vendor_fr_stg_cpt_category_system"
 
-   In other words, you will need to replace the default db_prefix "bx_eng_" with your custom one "jeandubois_fr_".
+   In other words, you will need to replace the default db_prefix "bx_eng_" with your custom one "vendor_fr_".
 
    Also change the string values inside the **![CDATA[]]** tags in this file, for example:
    
@@ -109,19 +111,19 @@ All the suggested values here are optional. The goal here is to use something di
    
 4. Now you need to edit the module's utility SQL files which will be used to install, uninstall, enable and disable your module in the Studio. Edit the following file and their contents:
    * **_install -> sql -> install.sql_**
-      * search for _bx_en_ and replace all the occurencies with _jeandubois_fr_
+      * search for _bx_en_ and replace all the occurencies with _vendor_fr_ - for 2 letters code use [ISO 639-1 standard](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) and some abbreviation for your or your organization name
       * search for _'en'_ and replace all the occurencies with _'fr'_
-      * search for _modules/boonex/english_ and replace all the occurencies with _modules/jeandubois/french_
+      * search for _modules/boonex/english_ and replace all the occurencies with _modules/vendor/french_
    * **_install -> sql -> uninstall.sql_**, **_install -> sql -> enable.sql_**, **_install -> sql -> disable.sql_**
-      * search for _bx_en_ and replace all the occurencies with _jeandubois_fr_
+      * search for _bx_en_ and replace all the occurencies with _vendor_fr_
       * search for _'en'_ and replace all the occurencies with _'fr'_
 
-   Also change the module's installation file _install -> installer.php_
-      * replace _BxEngInstaller_ with _JeanDuboisFrInstaller_
+   Also change the module's installation file _install/installer.php_
+      * replace _BxEngInstaller_ with _VendorFrInstaller_
 	  
    Save the files.
 
-5. Now it's time to edit the language strings themselves. Rename the file **_data -> langs -> system -> en_** to **_fr_** and edit it (use some editor which supports UTF-8 without BOM, such as [Notepad++](https://notepad-plus-plus.org/downloads/)):
+5. Now it's time to edit the language strings themselves. Rename the file **data/langs/system/en.xml** to **fr.xml** and edit it (use some editor which supports UTF-8 without BOM, such as [Notepad++](https://notepad-plus-plus.org/downloads/)):
    * inside the **resources** tag change the following attribute values:
       * **name** -> change the value to _fr_
       * **title** -> change the value to _French_
@@ -134,14 +136,32 @@ All the suggested values here are optional. The goal here is to use something di
    
    Save the file.
    
-6. If you want to provide translations for modules other than system, create folders in the folder **_data -> langs_** with the names corresponding to the modules names, for example **_data -> langs -> bx_accounts_**. Copy the English language file for the module and put it inside the newly created folder with the new name _fr_.
-Module's language files are usually located in the folder _install -> langs_.
+6. If you want to provide translations for modules other than system, create folders in the folder **data/langs** with the names corresponding to the modules names, for example **data/langs/bx_accounts**. Copy the English language file for the module and put it inside the newly created folder with the new name _fr_.
+Module's language files are usually located in the folder _install/langs_.
 Return to the step 5) to change the contents of the new file.
 
-7. As soon as the icon for the module you're creating will differ from the English one, you need to edit the SVG icon located here _template -> images -> icons -> std-icon.svg_.
+**NOTE**: Most of these steps can be automated with the special script which copies all english xml files to one place. In your server's console, navigate to the UNA installation folder and type **phing package_all_langs** ([phing](https://www.phing.info/) binary must be installed). This way you will have all language files in **packages/en** folder. Then copy files from **packages/en** folder to **french/data/langs/** folder. Then you will need to repeat the step 6) to translate all the files.
+
+**NOTE**: to get translations for all modules refer to the [UNA GitHub repository](https://github.com/unaio/una).
+
+**NOTE**: it's possible to rename all files in **data/langs** folder using the following MAC OSX command: **find . -name en.xml | while read f; do mv -v "$f" "$(echo "$f" | sed -e 's/en.xml/fr.xml/')"; done**
+
+**NOTE**: it's possible to search and replace strings in **data/langs** folder files using the following MAC OSX commands:
+**find . -name fr.xml -exec sed -i '' 's/name="en"/name="fr"/g' {} \;**
+**find . -name fr.xml -exec sed -i '' 's/flag="gb"/flag="fr"/g' {} \;**
+**find . -name fr.xml -exec sed -i '' 's/title="English"/title="French"/g' {} \;
+
+7. Change images in **template/images/icons** folder, use the following guide and PSD template to create new one, please use flag picture - [instructions on how to create module icon](https://github.com/unaio/una-vendor-test/wiki/Module-Icon).
    
 8. Now you can upload the results on the server.
-   * Create the folder **jeandubois** inside the *modules* folder
-   * Upload the whole **french** folder from your local computer to the **jeandubois** folder on the server.
+   * Create the folder **vendor** inside the *modules* folder
+   * Upload the whole **french** folder from your local computer to the **vendor** folder on the server.
    
 9. Go to _Studio -> Apps Market -> Downloaded_ and install your new language app from there.
+
+10. When new version of UNA is released you need to update module and add/remove/change some language keys. The list of changed language keys can be found in English module update files, also you can also use it as a template to create own language module update. For example the here is [the list of changes from 9.0.0 to 9.0.1 for English language](https://github.com/unaio/una/blob/master/modules/boonex/english/updates/9.0.0_9.0.1/install/langs/en.xml).
+How to write upgrade script for the module refer to the following doc:
+[Creating app auto update script](https://una.io/wiki/Creating-app-auto-update-script).
+
+11. To package the module, run the following from your UNA root folder (it requires _build.xml_ file which is in the UNA repository): **/path/to/phing package_module -Dvendor=your_vendor_folder_name -Dmodule=your_module_folder_name**
+ZIP file for the module will appear in **/packages/** folder in your UNA root directory.
