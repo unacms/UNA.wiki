@@ -144,12 +144,17 @@ Return to the step 5) to change the contents of the new file.
 
 **NOTE**: to get translations for all modules refer to the [UNA GitHub repository](https://github.com/unaio/una).
 
-**NOTE**: it's possible to rename all files in **data/langs** folder using the following MAC OSX command: **find . -name en.xml | while read f; do mv -v "$f" "$(echo "$f" | sed -e 's/en.xml/fr.xml/')"; done**
+**NOTE**: it's possible to rename all files in **data/langs** folder using the following MAC OSX command:
+
+**find . -name en.xml | while read f; do mv -v "$f" "$(echo "$f" | sed -e 's/en.xml/fr.xml/')"; done**
 
 **NOTE**: it's possible to search and replace strings in **data/langs** folder files using the following MAC OSX commands:
+
 **find . -name fr.xml -exec sed -i '' 's/name="en"/name="fr"/g' {} \;**
+
 **find . -name fr.xml -exec sed -i '' 's/flag="gb"/flag="fr"/g' {} \;**
-**find . -name fr.xml -exec sed -i '' 's/title="English"/title="French"/g' {} \;
+
+**find . -name fr.xml -exec sed -i '' 's/title="English"/title="French"/g' {} \;**
 
 7. Change images in **template/images/icons** folder, use the following guide and PSD template to create new one, please use flag picture - [instructions on how to create module icon](https://github.com/unaio/una-vendor-test/wiki/Module-Icon).
    
