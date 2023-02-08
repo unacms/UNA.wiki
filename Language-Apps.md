@@ -171,4 +171,7 @@ How to write upgrade script for the module refer to the following doc:
 11. To package the module, run the following from your UNA root folder (it requires _build.xml_ file which is in the UNA repository):
 
    **/path/to/phing package_module -Dvendor=your_vendor_folder_name -Dmodule=your_module_folder_name**
+   
    ZIP file for the module will appear in **/packages/** folder in your UNA root directory.
+   
+
