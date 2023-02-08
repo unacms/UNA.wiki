@@ -168,9 +168,6 @@ Return to the step 5) to change the contents of the new file.
 How to write upgrade script for the module refer to the following doc:
 [Creating app auto update script](https://una.io/wiki/Creating-app-auto-update-script).
 
-11. To package the module, run the following from your UNA root folder (it requires _build.xml_ file which is in the UNA repository):
-   **/path/to/phing package_module -Dvendor=your_vendor_folder_name -Dmodule=your_module_folder_name**
-   
-   ZIP file for the module will appear in **/packages/** folder in your UNA root directory.
-   
-
+11. To package the module, run the following from your UNA root folder (it requires _build.xml_ file which is in the UNA repository):   
+   * **/path/to/phing package_module -Dvendor=your_vendor_folder_name -Dmodule=your_module_folder_name**   
+   * ZIP file for the module will appear in **/packages/** folder in your UNA root directory.
