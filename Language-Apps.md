@@ -1,16 +1,13 @@
-https://github.com/unaio/una/wiki/Language-Apps
-
-The purpose of the Language Apps is to translate all customizable interface text strings into a different language. Such text strings include buttons, menu items, alerts, forms, page block titles, email templates and so forth. Every installed language in UNA is under control of the [Polyglot](https://github.com/unaio/una/wiki/Polyglot) system app where you can add new language keys or edit the existing ones. By default, the English and Russian language apps are available in UNA.
+The purpose of Language Apps is to translate all customizable interface text strings into a different language. Such text strings include buttons, menu items, alerts, forms, page block titles, email templates and so forth. Every installed language in UNA is under control of the [Polyglot](https://github.com/unaio/una/wiki/Polyglot) system app where you can add new language keys or edit the existing ones. By default, the English and Russian language apps are available in UNA.
 
 ## Creating a copy of the English app
 
-While you can use the Polyglot to make small edits, but when it comes to editing hundreds of language strings, working in the Polygot will become tedious and time consuming. So, in this case, creating a copy of an existing language app will be a more straightforward process.
-Let's create a copy of the English app as an example.
+You can use the Polyglot app to make small edits, but when it comes to editing hundreds of language strings, working in Polyglot will become tedious and time consuming. In this case, creating a copy of an existing language app will be a more straightforward process. Follow these steps to create a copy of the English app:
 
-1. Use your favorite FTP manager to navigate to the English app location, which is **modules/boonex/english**. Download the whole folder to your local computer. Alternatively, you can download the zipped version of the app from the [UNA Market](https://una.io/download-product/english) (if you know the exact app version), then unzip it.
+1. Use your favorite FTP manager to navigate to the English app location, which is **modules/boonex/english**. Download the whole folder to your local computer. Alternatively, you can download the zipped version of the app from the [UNA Market](https://una.io/download-product/english) (if you know the exact app version), and then unzip it.
 
 2. Edit the file **install/config.php**. Here you will have to change some member values of the **$aConfig** array.
-All the suggested values here are optional. The goal here is to use something different and unique
+All the suggested values here are optional. The goal here is to use something different and unique.
    * 'vendor' -> change the value to your own name, for example 'John Doe'
    * 'name' -> change the value to 'johndoe_en'
    * 'title' -> change the value to 'English (Custom)'
@@ -36,14 +33,14 @@ All the suggested values here are optional. The goal here is to use something di
 
    Save the file.
    
-4. Now you need to edit the module's utility SQL files which will be used to install, uninstall, enable and disable your module in the Studio. Edit the following file and their contents:
+4. Now you need to edit the module's utility SQL files which will be used to install, uninstall, enable and disable your module in the Studio. Edit the following files and their contents:
    * **install/sql/install.sql**
-      * search for _bx_en_ and replace all the occurencies with _johndoe_en_
-      * search for _'en'_ and replace all the occurencies with _'en1'_	  
-      * search for _modules/boonex/english_ and replace all the occurencies with _modules/johndoe/english_
+      * search for _bx_en_ and replace all the occurences with _johndoe_en_
+      * search for _'en'_ and replace all the occurences with _'en1'_	  
+      * search for _modules/boonex/english_ and replace all the occurences with _modules/johndoe/english_
    * **_install -> sql -> uninstall.sql_**, **_install -> sql -> enable.sql_**, **_install -> sql -> disable.sql_**
-      * search for _bx_en_ and replace all the occurencies with _johndoe_en_
-      * search for _'en'_ and replace all the occurencies with _'en1'_
+      * search for _bx_en_ and replace all the occurences with _johndoe_en_
+      * search for _'en'_ and replace all the occurences with _'en1'_
 
    Also change the module's installation file _install -> installer.php_
       * replace _BxEngInstaller_ with _JohnDoeEngInstaller_
@@ -63,7 +60,7 @@ All the suggested values here are optional. The goal here is to use something di
    Save the file.
    
 6. If you want to provide translations for modules other than system, create folders in the folder **data/langs** with the names corresponding to the modules names, for example **data/langs/bx_accounts**. Copy the English language file for the module and put it inside the newly created folder with the new name _en1_.
-Module's language files are located in folder _install/langs_ inside a module's folder, for example **modules/boonex/accounts/install/langs/en.xml**.
+Module's language files are located in the folder _install/langs_ inside a module's folder, for example **modules/boonex/accounts/install/langs/en.xml**.
 Return to the step 5) to change the contents of the new file.
 
 7. Now you can upload the results on the server.
@@ -74,9 +71,9 @@ Return to the step 5) to change the contents of the new file.
 
 ## Creating a new language app
 
-When creating a new language app, you can slightly modify the steps used for the custom English language with some additions. I will provide all the steps again and take the French language file as an example.
+When creating a new language app, you can slightly modify the steps used for the custom English language with some additions. Follow the steps below using the French language file as an example.
 
-1. Use your favorite FTP manager to navigate to the English app location, which is **_modules -> boonex -> english_**. Download the whole folder to your local computer. Alternatively, you can download the zipped version of the app from the [UNA Market](https://una.io/download-product/english) (if you know the exact app version), then unzip it. Rename the folder _english_ to _french_.
+1. Use your favorite FTP manager to navigate to the English app location, which is **_modules/boonex/english_**. Download the whole folder to your local computer. Alternatively, you can download the zipped version of the app from the [UNA Market](https://una.io/download-product/english) (if you know the exact app version), and then unzip it. Rename the folder _english_ to _french_.
 
 2. Edit the file **_install -> config.php_**. Here you will have to change some member values of the **_$aConfig_** array.
 All the suggested values here are optional. The goal here is to use something different and unique
@@ -109,14 +106,14 @@ All the suggested values here are optional. The goal here is to use something di
 
    Save the file.
    
-4. Now you need to edit the module's utility SQL files which will be used to install, uninstall, enable and disable your module in the Studio. Edit the following file and their contents:
+4. Now you need to edit the module's utility SQL files which will be used to install, uninstall, enable and disable your module in the Studio. Edit the following files and their contents:
    * **_install -> sql -> install.sql_**
-      * search for _bx_en_ and replace all the occurencies with _vendor_fr_ - for 2 letters code use [ISO 639-1 standard](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) and some abbreviation for your or your organization name
+      * search for _bx_en_ and replace all the occurences with _vendor_fr_ - for 2 letters code use [ISO 639-1 standard](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) and some abbreviation for your or your organization name
       * search for _'en'_ and replace all the occurencies with _'fr'_
-      * search for _modules/boonex/english_ and replace all the occurencies with _modules/vendor/french_
+      * search for _modules/boonex/english_ and replace all the occurences with _modules/vendor/french_
    * **_install -> sql -> uninstall.sql_**, **_install -> sql -> enable.sql_**, **_install -> sql -> disable.sql_**
-      * search for _bx_en_ and replace all the occurencies with _vendor_fr_
-      * search for _'en'_ and replace all the occurencies with _'fr'_
+      * search for _bx_en_ and replace all the occurences with _vendor_fr_
+      * search for _'en'_ and replace all the occurences with _'fr'_
 
    Also change the module's installation file _install/installer.php_
       * replace _BxEngInstaller_ with _VendorFrInstaller_
@@ -137,7 +134,7 @@ All the suggested values here are optional. The goal here is to use something di
    Save the file.
    
 6. If you want to provide translations for modules other than system, create folders in the folder **data/langs** with the names corresponding to the modules names, for example **data/langs/bx_accounts**. Copy the English language file for the module and put it inside the newly created folder with the new name _fr_.
-Module's language files are usually located in the folder _install/langs_.
+A module's language files are usually located in the folder _install/langs_.
 Return to the step 5) to change the contents of the new file.
 
    **NOTE**: Most of these steps can be automated with the special script which copies all english xml files to one place. In your server's console, navigate to the UNA installation folder and type **phing package_all_langs** ([phing](https://www.phing.info/) binary must be installed). This way you will have all language files in **packages/en** folder. Then copy files from **packages/en** folder to **french/data/langs/** folder. Then you will need to repeat the step 6) to translate all the files.
