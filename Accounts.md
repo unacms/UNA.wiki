@@ -7,7 +7,7 @@ You can Activate / Suspend account by using switcher.
 
 ![](https://raw.githubusercontent.com/wiki/unaio/una/images/app-accounts-manager/002.png)
 
-To show action menu for selected assount  need to click the icon in the far right column:
+To show action menu for selected account  need to click the icon in the far right column:
 
 ![](https://raw.githubusercontent.com/wiki/unaio/una/images/app-accounts-manager/004.PNG)
 
