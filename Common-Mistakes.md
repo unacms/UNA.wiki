@@ -1,4 +1,4 @@
-**During wring the code always keep in mind the following things:**
+**During writing the code always keep in mind the following things:**
 - this is Open Source product and the code is visible to anyone, we have to always show quality, readable, consistent code. In the future your code can be used for copy&paste, and be the base for other modules.
 - check if your code have no unused parts, so it will not confuse other developers.
 - make sure that the code is executed the most effective way, since UNA can be used for heavy loaded sites.
