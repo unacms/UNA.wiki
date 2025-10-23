@@ -72,7 +72,7 @@ It allows us to solve any problems quickly, thanks to modern technologies which 
   - User can delete all his data,  right to be forgotten - standards compliance
   - Multilevel ACL (users, admins, operators) - fine grained permissions
 - Code 
-  - Input validation (HTMLPurifier) - there is no any potentially dangerous code is submitted
+  - HTML/SVG Input validation (HTMLPurifier & svg-sanitizer) - there is no any potentially dangerous code is submitted
   - Output escaping - prevent XSS attacks
   - No evals in PHP code
   - Proper file inclusion check - so there are only several "entry" php files, other code isn't directly accessible
