@@ -65,3 +65,35 @@ It allows us to solve any problems quickly, thanks to modern technologies which 
 **15. Testing issues on almost every possible device using [BrowserStack](http://browserstack.com/)**
 
 ![BrowserStack](images/browserstack-logo-300x158.png)
+
+**16. UNA security practices**
+
+- Users
+  - User can delete all his data,  right to be forgotten - standards compliance
+  - Multilevel ACL (users, admins, operators) - fine grained permissions
+- Code 
+  - Input validation (HTMLPurifier) - there is no any potentially dangerous code is submitted
+  - Output escaping - prevent XSS attacks
+  - No evals in PHP code
+  - Proper file inclusion check - so there are only several "entry" php files, other code isn't directly accessible
+- DB
+  - Prepared statements are always used to prevent SQL injections attacks
+  - Hashed  passwords - no clear passwords are stored
+  - Hashed personal data (like IPs) - minimal personal data is stored , no users tacking
+- Forms
+  - CSRF tokens to prevent forms auto submission and double submissions
+  - Form leave notifications - to prevent accidental data loss
+- Cookies
+  - HTTP only & secure flags - it's impossible so steal sensitive cookies
+  - Cookies consent (optional) - it's complies with standards
+- CI/CD
+  - Unit tests - PHP code testing
+  - UI Tests - frontend functionality  testing
+  - Duplicate code scans 
+- Code scans
+  - Dependabot - early notification of vulnerabilities in 3rd-party libraries
+  - Coderabbit - smart code review
+  - Snyk, Sonarcube - code scan for potential problems
+
+
+
