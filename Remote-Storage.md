@@ -6,7 +6,7 @@ Remote storage engine allows to store files on remote storage. For now the follo
 
 
 Storage engine can be changed in Studio > Settings > Storage:
-- **Default storage engine** - storage engine to use by default, when changing this setting, then storage engine is changed for storage objects which don't have any files uploaded, if storage object has some files uploaded then manual files transfer to the new storage engine is required, after manual transfer is completed then manually change engine for the storage object in `engine` field in `sys_objects_storage` table. Note that when transferring data from `Local` to  `S3` or `S3v4` you need to make all files public to make it accessible, however all newly uploaded files will be marked as private for private ones.
+- **Default storage engine** - storage engine to use by default, when changing this setting, then storage engine is changed for storage objects which don't have any files uploaded, if storage object has some files uploaded then manual files transfer to the new storage engine is required, after manual transfer is completed then manually change engine for the storage object in `engine` field in `sys_objects_storage` table. Note that when transferring data from `Local` to  `S3` or `S3v4` you need to make all files public to make it accessible (existing private files will be marked as public, only newly uploaded files will be marked as private).
 - **AWS access key** - access key provided by storage engine, for `S3`, `S3v4` and `S3v4alt` only.
 - **AWS secret key** - secret key provided by storage engine, for `S3`, `S3v4` and `S3v4alt` only.
 - **AWS bucket** - bucket name, for `S3`, `S3v4` and `S3v4alt` only.
