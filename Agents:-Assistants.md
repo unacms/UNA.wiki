@@ -34,7 +34,7 @@ You can manage all of the assistant's chats here, and add new chats as well. Tra
 - Edit - rename the chat; most useful for permanent chats.
 - Delete - delete the chat. If the chat transcript was uploaded as knowledge for the assistant, it remains untouched.
 
-_Tip: Building an Assistant's Knowledge Base_
+### Tip: Building an Assistant's Knowledge Base
 The recommended workflow for feeding an assistant custom knowledge is:
 - Open a permanent chat with the assistant
 - Send messages containing the information you want the assistant to learn (facts, policies, FAQs, etc.)
