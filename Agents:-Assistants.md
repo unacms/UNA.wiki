@@ -20,4 +20,16 @@ In Agents > Assistants you can create assistants for different purposes to be us
 - Edit - edit assistant, usually you can edit Prompt here to make assistant to behave as needed.
 - Delete - delete an assistant.
 
+## Assistant Chats
 
+<img width="1090" height="392" alt="agents-assistants-chats" src="https://github.com/user-attachments/assets/22c0ec28-27b4-4b15-bc2b-175fc5e58469" />
+
+You can manage all assistant's chats here. Also it's possible to add new chats as well. Transient chats are chats which will be deleted daily. 
+
+### Chat actions
+- Chat - open and continue chat
+- Store for future usage - it saves conversation transcript as base knowledge for the assistant, it's stored as new json file in Files section of the assistant.
+- Edit - rename chat, mostly useful for permanent chats.
+- Delete - delete chat, if chat transcript was uploaded as a knowledge for the assistant, it remains untouched.
+
+Example of usage: add new permanent chat where you can add information for the assistant then you can upload chat transcript as new knowledge for the assistant.
