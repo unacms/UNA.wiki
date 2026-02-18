@@ -1,35 +1,35 @@
-In Agents > Assistants you can create assistants for different purposes to be used in Studio Helpers, Ask AI block and/or Ask AI in live search. Created assistants can be set assigned to different chats in Studio > Agents > Settings > Usage.
+In Agents > Assistants you can create assistants for different purposes to be used in Studio Helpers, the Ask AI block, and/or Ask AI in Live Search. Created assistants can be assigned to different chats in Studio > Agents > Settings > Usage.
 
-## Creating a new assistant
+## Creating a New Assistant
 
 <img width="524" height="546" alt="agents-assistants-add" src="https://github.com/user-attachments/assets/9601ef70-454a-49c6-a124-8b26c24f2329" />
 
 - Name - name of the assistant
-- Model - AI model to use 
-- Profile - profile to act as assistant representative in the chats
+- Model - AI model to use
+- Profile - profile to act as the assistant's representative in chats
 - Description - assistant description, informational for Operators
-- Prompt - describe assistance behavior, limitation, etc for AI model
+- Prompt - describe the assistant's behavior, limitations, etc. for the AI model
 
-## Assistant actions
+## Assistant Actions
 
 <img width="1086" height="244" alt="agents-assistants-actions" src="https://github.com/user-attachments/assets/de046907-954c-43d5-b06d-f742b09d11ff" />
 
-- Chats - all chats created in any of the chats Ask AI block, Live Search or Studio Helper
-- Files - additional knowledge for the assistant as files or chat transcripts, files are converted to vector store and stored in OpenAI, you can upload pdf, markdown, txt, and other text format files here, you can also sync files with the vector DB.
-- Get codes - HTML embeds to insert somewhere on UNA site, you can use it as a link or button, upon clicking on it users can add additional knowledge for the assistant, for example it can be used by site admins to provide additional knowledge directly from the site.
-- Edit - edit assistant, usually you can edit Prompt here to make assistant to behave as needed.
-- Delete - delete an assistant.
+- Chats - all chats created in the Ask AI block, Live Search, or Studio Helper
+- Files - additional knowledge for the assistant as files or chat transcripts; files are converted to a vector store and stored in OpenAI. You can upload PDF, Markdown, TXT, and other text format files here, and sync them with the vector DB.
+- Get Codes - HTML embeds to insert anywhere on the UNA site; can be used as a link or button. Upon clicking, users can add additional knowledge for the assistant. For example, it can be used by site admins to provide additional knowledge directly from the site.
+- Edit - edit the assistant; typically used to update the Prompt to adjust the assistant's behavior.
+- Delete - delete the assistant.
 
 ## Assistant Chats
 
 <img width="1090" height="392" alt="agents-assistants-chats" src="https://github.com/user-attachments/assets/22c0ec28-27b4-4b15-bc2b-175fc5e58469" />
 
-You can manage all assistant's chats here. Also it's possible to add new chats as well. Transient chats are chats which will be deleted daily (if this option enabled). 
+You can manage all of the assistant's chats here, and add new chats as well. Transient chats are chats that will be deleted daily (if this option is enabled).
 
-### Chat actions
-- Chat - open and continue chat
-- Store for future usage - it saves conversation transcript as base knowledge for the assistant, it's stored as new json file in Files section of the assistant.
-- Edit - rename chat, mostly useful for permanent chats.
-- Delete - delete chat, if chat transcript was uploaded as a knowledge for the assistant, it remains untouched.
+### Chat Actions
+- Chat - open and continue the chat
+- Store for Future Use - saves the conversation transcript as base knowledge for the assistant; stored as a new JSON file in the Files section of the assistant.
+- Edit - rename the chat; most useful for permanent chats.
+- Delete - delete the chat. If the chat transcript was uploaded as knowledge for the assistant, it remains untouched.
 
-Example of usage: add new permanent chat where you can add information for the assistant then you can upload chat transcript as new knowledge for the assistant.
+Example of use: add a new permanent chat where you can provide information for the assistant, then upload the chat transcript as new knowledge for the assistant.
