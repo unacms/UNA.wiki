@@ -10,4 +10,14 @@ In Agents > Assistants you can create assistants for different purposes to be us
 - Description - assistant description, informational for Operators
 - Prompt - describe assistance behavior, limitation, etc for AI model
 
+## Assistant actions
+
+<img width="1086" height="244" alt="agents-assistants-actions" src="https://github.com/user-attachments/assets/de046907-954c-43d5-b06d-f742b09d11ff" />
+
+- Chats - all chats created in any of the chats Ask AI block, Live Search or Studio Helper
+- Files - additional knowledge for the assistant as files or chat transcripts, files are converted to vector store and stored in OpenAI, you can upload pdf, markdown, txt, and other text format files here.
+- Get codes - HTML embeds to insert somewhere on UNA site, you can use it as a link or button, upon clicking on it users can add additional knowledge for the assistant, for example it can be used by site admins to provide additional knowledge directly from the site.
+- Edit - edit assistant, usually you can edit Prompt here to make assistant to behave as needed.
+- Delete - delete an assistant.
+
 
