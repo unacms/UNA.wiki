@@ -17,7 +17,7 @@ In Agents > Assistants you can create assistants for different purposes to be us
 <img width="1086" height="244" alt="agents-assistants-actions" src="https://github.com/user-attachments/assets/de046907-954c-43d5-b06d-f742b09d11ff" />
 
 - Chats - all chats created in the Ask AI block, Live Search, or Studio Helper
-- Files - additional knowledge for the assistant as files or chat transcripts; files are converted to a vector store and stored in OpenAI. You can upload PDF, Markdown, TXT, and other text format files here, and sync them with the vector DB.
+- Files - additional knowledge for the assistant as files or chat transcripts; this allows the assistant to search through your documents when answering questions.
 - Get Codes - HTML embeds to insert anywhere on the UNA site; can be used as a link or button. Upon clicking, users can add additional knowledge for the assistant. For example, it can be used by site admins to provide additional knowledge directly from the site.
 - Edit - edit the assistant; typically used to update the Prompt to adjust the assistant's behavior.
 - Delete - delete the assistant.
