@@ -1,4 +1,4 @@
-Agents is app for UNA with various AI usage.
+Agents is build-in app for UNA with various AI usage.
 
 It includes:
 - Assistants
