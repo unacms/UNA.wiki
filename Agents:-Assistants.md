@@ -10,7 +10,7 @@ In Agents > Assistants you can create assistants for different purposes to be us
 - Model - AI model to use
 - Profile - profile to act as the assistant's representative in chats
 - Description - assistant description, informational for Operators
-- Prompt - describe the assistant's behavior, limitations, etc. for the AI model
+- Prompt - it is the most important field — it defines how the assistant behaves, what it knows, and what it should or shouldn't do.
 
 ## Assistant Actions
 
