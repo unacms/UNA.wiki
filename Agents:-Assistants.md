@@ -24,7 +24,7 @@ In Agents > Assistants you can create assistants for different purposes to be us
 
 <img width="1090" height="392" alt="agents-assistants-chats" src="https://github.com/user-attachments/assets/22c0ec28-27b4-4b15-bc2b-175fc5e58469" />
 
-You can manage all assistant's chats here. Also it's possible to add new chats as well. Transient chats are chats which will be deleted daily. 
+You can manage all assistant's chats here. Also it's possible to add new chats as well. Transient chats are chats which will be deleted daily (if this option enabled). 
 
 ### Chat actions
 - Chat - open and continue chat
