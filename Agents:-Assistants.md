@@ -1,3 +1,5 @@
+Assistants are AI-powered chat agents that can be configured to serve specific roles across your UNA site. They can be embedded in various locations to interact with users or operators.
+
 In Agents > Assistants you can create assistants for different purposes to be used in Studio Helpers, the Ask AI block, and/or Ask AI in Live Search. Created assistants can be assigned to different chats in Studio > Agents > Settings > Usage.
 
 ## Creating a New Assistant
