@@ -1,18 +1,18 @@
-Agents is a built-in app for UNA with various AI uses.
+Agents is a built-in UNA app that brings AI capabilities to your site. It allows you to configure AI assistants, connect AI providers, set up automated workflows, and extend functionality with custom helpers — all from one place.
 
 It includes:
-- Assistants
+- **Assistants** - AI-powered chat agents that can be configured for specific roles and embedded across your site (Studio, Live Search, custom pages)
 - Providers
 - Helpers
-- Automators
+- Automators - automated AI workflows triggered by events or schedules
 
 ### Settings - General:
 - "Default API key" - API key to use with the default model
 - "Default Model" - default model to use in different places, such as Assistants, Automators, etc.
-- Profile - select the profile which will be used to act as an AI representative
+- Profile - select user profile which will be used to act as an AI representative
 
 ### Settings - Usage (used in Assistants):
-- "Auto delete transient chats everyday" - automatically deletes chats which were created in "transient" assistant chats, so the conversation context is erased as well.
+- "Auto delete transient chats every day" - automatically deletes transient chats (transient chat is special type of chat with AI Assistant).
 - "Assistant for Studio" - assistant to use in Studio; this chat is the same for all Studio Operators.   
   <img width="338" height="307" alt="agents-settings-usage1" src="https://github.com/user-attachments/assets/73c003a8-29f7-4d5e-bc64-e4ca60daf87d" />   
 - "Assistant for Live Search" - assistant to use for users in Live Search; upon clicking "Ask:..." a new chat is created. The chat is unique for each user.   
