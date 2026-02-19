@@ -1,7 +1,7 @@
 Agents is a built-in UNA app that brings AI capabilities to your site. It allows you to configure AI assistants, connect AI providers, set up automated workflows, and extend functionality with custom helpers — all from one place.
 
 It includes:
-- **Assistants** - AI-powered chat agents that can be configured for specific roles and embedded across your site (Studio, Live Search, custom pages)
+- **[[Assistants|Agents:-Assistants]]** - AI-powered chat agents that can be configured for specific roles and embedded across your site (Studio, Live Search, custom pages)
 - **Providers** - [Experimental] needed for Automators
 - **Helpers** - [Experimental] needed for Automators
 - **Automators** - [Experimental] automated AI workflows triggered by events or schedules, it writes code which can be executed upon some events - Event (UNA alert), Schedule or Webhook
