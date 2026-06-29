@@ -8,8 +8,8 @@ UNA uses the following classes to separate icons into several categories:
 - `fas` - solid icons, this is default icons style and this class can be omitted
 - `far` - regular icons
 - `fab` - brands icons
-- `fal` - light icons, only available when [FontAwesome Pro](https://una.io/page/view-product?id=128) module is installed
-- `fad` - duotone icons, only available when [FontAwesome Pro](https://una.io/page/view-product?id=128) module is installed
+- `fal` - light icons, only available when [FontAwesome Pro](https://unacms.com/page/view-product?id=128) module is installed
+- `fad` - duotone icons, only available when [FontAwesome Pro](https://unacms.com/page/view-product?id=128) module is installed
 
 ### Icon colors
 
@@ -17,7 +17,7 @@ UNA has some predefined classes for colours so it's possible to change icon colo
 ```
 globe-asia col-green-3
 ``` 
-[List of available colour classes](https://una.io/samples/palette.php)
+[List of available colour classes](https://unacms.com/samples/palette.php)
 
 ### Using icons in Studio
 
