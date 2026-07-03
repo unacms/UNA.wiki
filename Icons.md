@@ -54,3 +54,10 @@ To change colors for duotone icons system wide add something like this to your m
   --fa-secondary-opacity: 1.0;
 }
 ```
+
+### Overriding colors
+
+To give menu icon a different color in template where all icons have the same color add sys-colored class to Icon field in menu builder, for example:
+```
+user col-green3 sys-colored
+```
