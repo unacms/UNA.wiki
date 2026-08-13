@@ -18,10 +18,10 @@ Project deployment is driven by the **Deployment** block on the project page. Su
 ## Prerequisites
 Do these before the **Deploy** button appears.
 
-** 1. Create a project **
+**1. Create a project**  
 Create a project as usual. On create, the system also creates an OAuth **key & secret** (K&S) used as UNA Key / UNA Secret. While project isn't deployed, the project is considered as self managed and you can enter Domain where you manually installed UNA is hosted and get UNA Key & UNA Secret for this installation. For automated install proceed with the deployment below.
 
-** 2. Add a server provider **
+**2. Add a server provider**  
 Open **Account dashboard → Server Providers**. Add at least one provider owned by the project author:
 | Provider | Credentials |
 |---|---|
@@ -32,12 +32,12 @@ A **Custom** type is not wired into deploy zones or instance sizes. Use DigitalO
 If none are configured, the block asks you to add one. 
 
 
-** 2.1 Creating DigitalOcean API key **
+**2.1 Creating DigitalOcean API key**  
 
 [Following this guide on how to create new API Key](https://docs.digitalocean.com/reference/api/create-personal-access-token/). 
 Prefer restricted key with all Droplet scopes.
 
-** 2.2 Creating AWS API key **
+**2.2 Creating AWS API key**  
 
 [Retrieve your access key ID and secret access key](https://docs.aws.amazon.com/general/latest/gr/aws-sec-cred-types.html#access-keys-and-secret-access-keys)
 
