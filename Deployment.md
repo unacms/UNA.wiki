@@ -1,6 +1,20 @@
 # How to deploy a project
 Project deployment is driven by the **Deployment** block on the project page. Submitting the deploy form provisions a cloud VM on your own cloud through the deployment jobs API.
 
+
+## TL;DR
+
+1. Create the project.
+2. Add DigitalOcean or AWS under **Server Providers**.
+3. Open the project → **Deployment** → **Deploy**.
+4. Choose provider, zone, instance (≥ 2 GB for NEO).
+5. Pick services (not UNA + NEO together).
+6. Fill UNA admin credentials / NEO branding.
+7. Wait until status is **Running** (NEO needs longer time).
+8. Optionally attach a custom domain it will switch to HTTS.
+9. Tear down when the instance is no longer needed.
+
+
 ## Prerequisites
 Do these before the **Deploy** button appears.
 
@@ -70,86 +84,80 @@ If you skip UNA / UNA API, the UNA details section is not required. If you skip 
 
 ### UNA details
 
-Shown when UNA or UNA API is selected:
+Specify  when UNA or UNA API is selected:
+
 | Field | Notes |
 |---|---|
 | **Site name** | Defaults to the project name |
 | **Site email** | Defaults to the owner account email |
 | **Admin email** | Operator login email |
 | **Admin password** | At least 8 characters. Also used as Grafana password |
-| **Starter Kit** | `UNA 15.0.0-RC1` or `Spacenook 15.0.0-RC1` |
-The job also generates MySQL passwords, a NEO API key, and a Soketi secret. UNA is downloaded from the matching GitHub release zip.
+| **Starter Kit** | `UNA` or `Spacenook` based images |
+
+The job also generates MySQL passwords, a NEO API key, and a Soketi secret. UNA is downloaded and installed from the matching GitHub release zip.
+
 ### NEO details
-Shown when NEO is selected:
+
+Specify  when NEO is selected:
 | Field | Notes |
 |---|---|
 | **Accent color** | `rgb(r, g, b)`. Avoid very light/dark values; a color scale is generated from it |
-| **NEO logo** | HTML or SVG; height should be 36px. Live preview in the form |
-| **NEO splash** | HTML with Tailwind classes. Live preview |
+| **NEO logo** | HTML or SVG; height should be 36px. Emoji can be used as well. |
+| **NEO splash** | RAW HTML. |
+
+
+NOTE: You cannot delete a project while a deployment record exists.
+
 ---
-## What happens after you click Deploy
-1. The form POSTs to `/projects/deploy_form/{id}`.
-2. Options are sent to `{deployment_api_url}/deploy`.
-3. A row is stored in `bx_projects_deployments` with the job id.
-4. The popup closes and the block polls every **2 seconds**.
-Statuses:
-| Status | What you see |
-|---|---|
-| **inprogress** | Progress text, auto-refresh |
-| **success / Running** | Live URLs and actions |
-| **error** | Redeploy + log |
-| **failed** | Redeploy, Tear down, log |
-| **unknown** | Something went wrong… |
-You cannot delete a project while a deployment record exists.
----
+
 ## After it is running
+
 The success view shows links for the containers you chose:
-- **NEO** → site root
-- **UNA** → root, or `/una/` if UNA API was used with NEO
-- **phpMyAdmin** → `/phpmyadmin/`
+
+- **NEO** → site root, use the same crenedials as in UNA to login.
+- **UNA** → root, or `/una/` if UNA API was used with NEO.
+- **phpMyAdmin** → `/phpmyadmin/`, for developer purposes only, you can also start this container temporary, when needed
 - **Jot** → site root; set this in UNA Studio → Messenger → Jot Server URL
 - **Grafana** → `/grafana` — login `admin`, password = UNA admin password
+
 ### Change domain
-Available if UNA, UNA API, or NEO is deployed.
+
 1. Point a DNS **A record** at the shown IP.
 2. Enter the hostname (no `https://`; the form adds it).
 3. The name must resolve to that IP.
-4. Submit runs `enable-ssl` (Let’s Encrypt) and switches the site to HTTPS.
+4. Submit switches the site to HTTPS.
+
 ### Edit
+
 Change instance size, containers, and NEO branding (logo, splash, accent). Submits `edit` without tearing the VM down.
+
 ### Tear down
-Confirms: *Server will be removed with all data!* Then calls `destroy`. When that job succeeds, the deployment record is deleted and you can deploy again.
+
+Confirms: *Server will be removed with all data!* Then calls `destroy`. When that job succeeds, the deployment record is deleted and you can deploy again. 
+
+IMPORTANT: don't delete resources manually in cloud provider, it may leave some resources still using you budget. Always use "Tear Down" to remove all related resources completely.
+
 ### Log
-Raw job JSON from `/status`, with Pulumi URLs stripped.
+
+Raw job output.
+
 ---
+
 ## Redeploy after error or failure
+
 **Redeploy** is allowed only if the last deploy job is `error` or `failed`. It deletes the local deployment row and reopens the same deploy form. Active (successful) deployments cannot be redeployed this way — tear down first.
 On **failed**, you can tear down leftover cloud resources, then deploy again.
+
 ---
+
 ## Recommended combinations
+
 | Goal | Select |
 |---|---|
-| Classic UNA site | UNA + phpMyAdmin + Messenger Server |
-| NEO site with UNA backend | NEO + UNA API (+ phpMyAdmin, Messenger as needed) |
-| Observability | Logs Collector + Metrics Collector + Logs/Metrics Viewer |
-Minimum RAM: **2 GB** if NEO is included.
+| Classic UNA site | UNA + Messenger Server + Logs Collector + Metrics Collector |
+| NEO site with UNA backend | NEO + UNA API (Messenger as needed) + Logs Collector + Metrics Collector |
+
+Grafana and phpMyAdmin can be run only when needed.
+
 ---
-## API (mobile / headless)
-Same flow via module services:
-- `bx_projects/entity_deployment/{id}` — current status
-- `bx_projects/get_deploy_form/{id}` — form; pick provider first, then full form
-- `bx_projects/get_redeploy_form/{id}`
-- `bx_projects/get_deploy_edit/{id}`
-- `bx_projects/get_deploy_change_domain/{id}`
-- `bx_projects/deploy_teardown/{id}`
----
-## Typical end-to-end path
-1. Create the project.
-2. Add DigitalOcean or AWS under **Server Providers**.
-3. Open the project → **Deployment** → **Deploy**.
-4. Choose provider, zone, instance (≥ 2 GB for NEO).
-5. Pick services (not UNA + NEO together).
-6. Fill UNA admin credentials / NEO branding.
-7. Wait until status is **Running**.
-8. Optionally attach a custom domain and enable SSL.
-9. Tear down when the instance is no longer needed.
+
