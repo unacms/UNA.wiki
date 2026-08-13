@@ -18,10 +18,10 @@ Project deployment is driven by the **Deployment** block on the project page. Su
 ## Prerequisites
 Do these before the **Deploy** button appears.
 
-### 1. Create a project
+** 1. Create a project **
 Create a project as usual. On create, the system also creates an OAuth **key & secret** (K&S) used as UNA Key / UNA Secret. While project isn't deployed, the project is considered as self managed and you can enter Domain where you manually installed UNA is hosted and get UNA Key & UNA Secret for this installation. For automated install proceed with the deployment below.
 
-### 2. Add a server provider
+** 2. Add a server provider **
 Open **Account dashboard → Server Providers**. Add at least one provider owned by the project author:
 | Provider | Credentials |
 |---|---|
@@ -32,16 +32,15 @@ A **Custom** type is not wired into deploy zones or instance sizes. Use DigitalO
 If none are configured, the block asks you to add one. 
 
 
-### 2.1 Creating DigitalOcean API key
+** 2.1 Creating DigitalOcean API key **
 
 [Following this guide on how to create new API Key](https://docs.digitalocean.com/reference/api/create-personal-access-token/). 
 Prefer restricted key with all Droplet scopes.
 
-### 2.2 Creating AWS API key
+** 2.2 Creating AWS API key **
 
 [Retrieve your access key ID and secret access key](https://docs.aws.amazon.com/general/latest/gr/aws-sec-cred-types.html#access-keys-and-secret-access-keys)
 
----
 
 ## Start a deployment
 
@@ -106,7 +105,8 @@ Specify  when NEO is selected:
 | **NEO splash** | RAW HTML. |
 
 
-NOTE: You cannot delete a project while a deployment record exists.
+NOTE: You cannot delete a project while a deployment record exists.  
+NOTE: NEO needs more time to start, while it's building you will see "Starting..." where NEO is deployed.
 
 ---
 
@@ -114,7 +114,7 @@ NOTE: You cannot delete a project while a deployment record exists.
 
 The success view shows links for the containers you chose:
 
-- **NEO** → site root, use the same crenedials as in UNA to login.
+- **NEO** → site root, use the same credentials as in UNA to login.
 - **UNA** → root, or `/una/` if UNA API was used with NEO.
 - **phpMyAdmin** → `/phpmyadmin/`, for developer purposes only, you can also start this container temporary, when needed
 - **Jot** → site root; set this in UNA Studio → Messenger → Jot Server URL
@@ -158,6 +158,4 @@ On **failed**, you can tear down leftover cloud resources, then deploy again.
 | NEO site with UNA backend | NEO + UNA API (Messenger as needed) + Logs Collector + Metrics Collector |
 
 Grafana and phpMyAdmin can be run only when needed.
-
----
 
