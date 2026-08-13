@@ -61,14 +61,13 @@ Your saved DigitalOcean or AWS account. Changing it reloads zones and instance t
 
 **Instance type** (required)
 
-- AWS: `t3a` / `t3` from 2 CPU / 2 GiB (`t3a.small`) up to 8 CPU / 32 GiB
-- DigitalOcean: live sizes from the DO API — Basic droplets, **≥ 2 GB RAM**, **≤ 4 vCPUs**
+Select AWS or DigitalOcean instance type. Can be changed later.
 
-NEO needs **at least 2 GB RAM**.
+NEO needs **at least 2 GB RAM**, **4 GB RAM** is recommended.
 
 ### Services to deploy
 
-Select at least UNA or UNA API + any other combination except UNA + NEO together. When UNA + NEO needs to be deployed together then select UNA API + NEO.
+Select at least UNA or UNA API + any other combination except UNA + NEO together. When UNA and NEO needs to be deployed together then select UNA API + NEO.
 
 | Service | What it installs |
 |---|---|
@@ -120,7 +119,7 @@ The success view shows links for the containers you chose:
 - **UNA** → root, or `/una/` if UNA API was used with NEO.
 - **phpMyAdmin** → `/phpmyadmin/`, for developer purposes only, you can also start this container temporarily, when needed
 - **Jot** → site root; set this in UNA Studio → Messenger → Jot Server URL
-- **Grafana** → `/grafana` — login `admin`, password = UNA admin password
+- **Grafana** → `/grafana/` — login `admin`, password = UNA admin password
 
 ### Change domain
 
