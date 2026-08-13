@@ -19,7 +19,9 @@ Project deployment is driven by the **Deployment** block on the project page. Su
 Do these before the **Deploy** button appears.
 
 **1. Create a project**  
-Create a project as usual. Project name is unique, use only alphanumeric characters, dots and dash, no more than 16 chars. On create, the system also creates an OAuth **key & secret** (K&S) used as UNA Key / UNA Secret. While project isn't deployed, the project is considered as self managed and you can enter Domain where you manually installed UNA is hosted and get UNA Key & UNA Secret for this installation. For automated install proceed with the deployment below.
+Create a project as usual. Project name is unique, use only alphanumeric characters, dots and dash, no more than 16 chars. On create, the system also creates an OAuth **key & secret** (K&S) used as UNA Key / UNA Secret. 
+
+While project isn't deployed, the project is considered as self managed. You can enter Domain where you manually installed UNA is hosted and get UNA Key & UNA Secret for this installation. For automated install proceed with the deployment flow below.
 
 **2. Add a server provider**  
 Open **Account dashboard → Server Providers**. Add at least one provider owned by the project author:
