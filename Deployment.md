@@ -11,7 +11,7 @@ Project deployment is driven by the **Deployment** block on the project page. Su
 5. Pick services (not UNA + NEO together).
 6. Fill UNA admin credentials / NEO branding.
 7. Wait until status is **Running** (NEO needs longer time).
-8. Optionally attach a custom domain it will switch to HTTS.
+8. Optionally attach a custom domain; it will switch to HTTPS.
 9. Tear down when the instance is no longer needed.
 
 
@@ -19,15 +19,15 @@ Project deployment is driven by the **Deployment** block on the project page. Su
 Do these before the **Deploy** button appears.
 
 **1. Create a project**  
-Create a project as usual. Project name is unique, use only alphanumeric characters, dots and dash, no more than 16 chars. On create, the system also creates an OAuth **key & secret** (K&S) used as UNA Key / UNA Secret. 
+Create a project as usual. Project name is unique, use only alphanumeric characters, dots and dashes, no more than 16 chars. On create, the system also creates an OAuth **key & secret** (K&S) used as UNA Key / UNA Secret. 
 
-While project isn't deployed, the project is considered as self managed. You can enter Domain where you manually installed UNA is hosted and get UNA Key & UNA Secret for this installation. For automated install proceed with the deployment flow below.
+While project isn't deployed, the project is considered as self managed. You can enter Domain where your manually installed UNA is hosted and get UNA Key & UNA Secret for this installation. For automated install proceed with the deployment flow below.
 
 **2. Add a server provider**  
 Open **Account dashboard → Server Providers**. Add at least one provider owned by the project author:
 | Provider | Credentials |
 |---|---|
-| **Digital Ocean** | Access token |
+| **DigitalOcean** | Access token |
 | **AWS** | Access key + secret access key |
 
 A **Custom** type is not wired into deploy zones or instance sizes. Use DigitalOcean or AWS.
@@ -75,7 +75,7 @@ Select at least UNA or UNA API + any other combination except UNA + NEO together
 | **NEO** | NEO frontend at the site root |
 | **UNA** | Full UNA at the site root |
 | **UNA API** | UNA in `/una/` subfolder (use this with NEO) |
-| **phpMyAdmin** | `/phpmyadmin/` for DB manage (only for delvelopers) |
+| **phpMyAdmin** | `/phpmyadmin/` for DB manage (only for developers) |
 | **Messenger Server** | Jot server |
 | **Logs Collector** | Logs collector stack |
 | **Metrics Collector** | Metrics collector stack |
@@ -85,7 +85,7 @@ If you skip UNA / UNA API, the UNA details section is not required. If you skip 
 
 ### UNA details
 
-Specify  when UNA or UNA API is selected:
+Specify when UNA or UNA API is selected:
 
 | Field | Notes |
 |---|---|
@@ -118,7 +118,7 @@ The success view shows links for the containers you chose:
 
 - **NEO** → site root, use the same credentials as in UNA to login.
 - **UNA** → root, or `/una/` if UNA API was used with NEO.
-- **phpMyAdmin** → `/phpmyadmin/`, for developer purposes only, you can also start this container temporary, when needed
+- **phpMyAdmin** → `/phpmyadmin/`, for developer purposes only, you can also start this container temporarily, when needed
 - **Jot** → site root; set this in UNA Studio → Messenger → Jot Server URL
 - **Grafana** → `/grafana` — login `admin`, password = UNA admin password
 
@@ -137,7 +137,7 @@ Change instance size, containers, and NEO branding (logo, splash, accent). Submi
 
 Confirms: *Server will be removed with all data!* Then calls `destroy`. When that job succeeds, the deployment record is deleted and you can deploy again. 
 
-IMPORTANT: don't delete resources manually in cloud provider, it may leave some resources still using you budget. Always use "Tear Down" to remove all related resources completely.
+IMPORTANT: don't delete resources manually in cloud provider, it may leave some resources still using your budget. Always use "Tear Down" to remove all related resources completely.
 
 ### Log
 
