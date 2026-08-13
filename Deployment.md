@@ -7,7 +7,7 @@ Project deployment is driven by the **Deployment** block on the project page. Su
 1. Create the project.
 2. Add DigitalOcean or AWS under **Server Providers**.
 3. Open the project → **Deployment** → **Deploy**.
-4. Choose provider, zone, instance (≥ 2 GB for NEO).
+4. Choose provider, zone, instance (≥ 2 GB for NEO, 4+ GB is recommended).
 5. Pick services (not UNA + NEO together).
 6. Fill UNA admin credentials / NEO branding.
 7. Wait until status is **Running** (NEO needs longer time).
