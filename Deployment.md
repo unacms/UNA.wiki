@@ -29,7 +29,7 @@ Open **Account dashboard → Server Providers**. Add at least one provider owned
 | Provider | Credentials |
 |---|---|
 | **DigitalOcean** | Access token |
-| **AWS** | Access key + secret access key |
+| **AWS** | Access key and secret access key |
 
 A **Custom** type is not wired into deploy zones or instance sizes. Use DigitalOcean or AWS.
 If none are configured, the block asks you to add one. 
@@ -57,8 +57,7 @@ Your saved DigitalOcean or AWS account. Changing it reloads zones and instance t
 
 **Zone** (required)
 
-- AWS: regions such as `us-east-1`, `eu-west-1`, `ap-southeast-1`
-- DigitalOcean: `nyc1`, `sfo3`, `ams3`, `fra1`, `syd1`
+Geographical region, choose closest to the location of site users.
 
 **Instance type** (required)
 
