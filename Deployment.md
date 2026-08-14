@@ -10,7 +10,7 @@ Project deployment is driven by the **Deployment** block on the project page. Su
 4. Choose provider, zone, instance (≥ 2 GB for NEO, 4+ GB is recommended).
 5. Pick services (not UNA + NEO together).
 6. Fill UNA admin credentials / NEO branding.
-7. Wait until status is **Running** (NEO needs longer time).
+7. Wait until status is **Running** (NEO needs longer time 7+ minutes).
 8. Optionally attach a custom domain; it will switch to HTTPS.
 9. Tear down when the instance is no longer needed.
 
@@ -107,7 +107,7 @@ Specify  when NEO is selected:
 
 
 NOTE: You cannot delete a project while a deployment record exists.  
-NOTE: NEO needs more time to start, while it's building you will see "Starting..." where NEO is deployed.
+NOTE: NEO needs more time to start (7+ minutes), while it's building you will see "Starting..." where NEO is deployed.
 
 ---
 
